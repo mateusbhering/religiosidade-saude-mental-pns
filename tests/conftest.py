@@ -28,7 +28,7 @@ def config_temporaria(tmp_path_factory):
     """
     pasta = tmp_path_factory.mktemp("pasta com espaço")
     config = carregar_config()
-    for nome in ("brutos", "warehouse", "metastore", "manifesto", "contagens", "temporarios"):
+    for nome in ("brutos", "warehouse", "metastore", "manifesto", "contagens", "resultados", "temporarios"):
         config["caminhos"][nome] = pasta / nome
     # Esquemas próprios: mesmo por engano, um teste não escreve nas tabelas do projeto.
     config["esquemas"] = {camada: f"teste_{camada}" for camada in config["esquemas"]}
