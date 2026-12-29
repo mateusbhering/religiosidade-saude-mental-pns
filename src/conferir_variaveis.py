@@ -20,7 +20,6 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-import xlrd
 import yaml
 
 from src.config import carregar_config
@@ -44,6 +43,16 @@ ITENS_PHQ9 = {
 REGRAS = {
     "idade_minima": 18,
     "idade_minima_amostra": {2013: 18, 2019: 15},
+    "faixas_etarias": {
+        "15 a 17 anos": [15, 17], "18 a 24 anos": [18, 24], "25 a 39 anos": [25, 39],
+        "40 a 59 anos": [40, 59], "60 anos ou mais": [60, 130],
+    },
+    "escolaridade_grupo": {
+        "Sem instrução e fundamental incompleto": ["1", "2"],
+        "Fundamental completo e médio incompleto": ["3", "4"],
+        "Médio completo e superior incompleto": ["5", "6"],
+        "Superior completo": ["7"],
+    },
     "regiao": {
         "Norte": ["11", "12", "13", "14", "15", "16", "17"],
         "Nordeste": ["21", "22", "23", "24", "25", "26", "27", "28", "29"],
@@ -183,6 +192,9 @@ def _comparar(caminho, no_yaml, esperado, erros):
 
 def ler_dicionario(arquivo, aba):
     """Lê o dicionário .xls e devolve {código: descrição da variável}."""
+    # Importado aqui: o pipeline usa este módulo sem precisar do leitor de .xls.
+    import xlrd
+
     planilha = xlrd.open_workbook(arquivo).sheet_by_name(aba)
     return interpretar_dicionario(
         planilha.row_values(linha) for linha in range(planilha.nrows)

@@ -960,6 +960,22 @@ derivadas:
   # Menor idade que podia ser sorteada para a entrevista individual em cada ano.
   idade_minima_amostra: {2013: 18, 2019: 15}
 
+  # Menor e maior idade de cada faixa. A partir de 18, são as faixas que o IBGE usa
+  # para calibrar o peso (V00293). Quem tem de 15 a 17 fica fora da análise.
+  faixas_etarias:
+    15 a 17 anos: [15, 17]
+    18 a 24 anos: [18, 24]
+    25 a 39 anos: [25, 39]
+    40 a 59 anos: [40, 59]
+    60 anos ou mais: [60, 130]
+
+  # Agrupamento de escolaridade das tabelas da PNS no SIDRA (tabela 4690, por exemplo).
+  escolaridade_grupo:
+    Sem instrução e fundamental incompleto: ["1", "2"]
+    Fundamental completo e médio incompleto: ["3", "4"]
+    Médio completo e superior incompleto: ["5", "6"]
+    Superior completo: ["7"]
+
   # Regiões conforme a tabela 3 do plano amostral de 2013 (p. 8).
   regiao:
     Norte: ["11", "12", "13", "14", "15", "16", "17"]
@@ -1026,3 +1042,21 @@ derivadas:
     alguma_vez:
       participa: ["1", "2", "3", "4", "5"]
       nao_participa: ["6"]
+
+# Textos para exibição. Não mudam nenhuma conta.
+rotulos:
+  # O dicionário diz Masculino/Feminino em 2013 e Homem/Mulher em 2019.
+  sexo: {"1": "Homem", "2": "Mulher"}
+  participacao_principal:
+    frequente: "Pelo menos uma vez por semana"
+    infrequente: "De 2 a 3 vezes por mês ou menos"
+  participacao_alternativo:
+    frequente: "Pelo menos 2 a 3 vezes por mês"
+    infrequente: "Algumas vezes no ano ou menos"
+  participacao_alguma_vez:
+    participa: "Pelo menos uma vez no ano"
+    nao_participa: "Nenhuma vez no ano"
+  quem_respondeu:
+    proprio: "A própria pessoa"
+    outra_pessoa: "Outra pessoa"
+    indeterminado: "Não dá para saber"

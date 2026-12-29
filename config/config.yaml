@@ -9,10 +9,17 @@ caminhos:
   fontes: config/fontes_ibge.yaml  # endereços oficiais dos arquivos
   variaveis: config/variaveis.yaml  # posição e categorias de cada variável
   manifesto: manifesto/downloads_ibge.json  # origem e hash (versionado)
+  contagens: resultados/contagens.csv  # linhas por camada e ano (versionado)
   warehouse: data/warehouse        # tabelas Delta
   metastore: data/metastore_db     # catálogo local das tabelas (Derby)
   ivy: .ivy2                       # cache dos JARs do Delta
   temporarios: .cache/spark        # arquivos temporários do Spark
+
+# Esquema de cada camada. No Databricks, inclua o catálogo: workspace.bronze.
+esquemas:
+  bronze: bronze
+  prata: prata
+  ouro: ouro
 
 # Usado só na execução local. No Databricks a sessão já vem pronta.
 spark_local:

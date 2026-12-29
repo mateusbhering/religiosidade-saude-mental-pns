@@ -64,4 +64,8 @@ def _criar_sessao_local(config):
         # Metastore persistente: as tabelas continuam registradas entre execuções.
         .enableHiveSupport()
     )
-    return configure_spark_with_delta_pip(builder).getOrCreate()
+    spark = configure_spark_with_delta_pip(builder).getOrCreate()
+    # O Hive imprime avisos longos e inofensivos a cada tabela Delta. Os erros do
+    # Spark continuam aparecendo e interrompem o programa.
+    spark.sparkContext.setLogLevel("ERROR")
+    return spark

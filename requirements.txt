@@ -4,6 +4,8 @@ anyio==4.16.0
     # via
     #   starlette
     #   streamlit
+arro3-core==0.9.1
+    # via deltalake
 attrs==26.1.0
     # via
     #   jsonschema
@@ -24,6 +26,10 @@ cycler==0.12.1
     # via matplotlib
 delta-spark==4.3.1
     # via -r requirements.in
+deltalake==1.7.0
+    # via -r requirements.in
+deprecated==3.0.1
+    # via deltalake
 fonttools==4.69.1
     # via matplotlib
 h11==0.16.0
@@ -157,6 +163,8 @@ watchdog==7.1.1 ; sys_platform != 'emscripten'
     # via streamlit
 websockets==17.4
     # via streamlit
+wrapt==2.5.2
+    # via deprecated
 xlrd==2.0.2
     # via -r requirements.in
 zipp==4.1.2
