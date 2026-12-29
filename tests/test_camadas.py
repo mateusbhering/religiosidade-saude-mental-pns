@@ -247,7 +247,8 @@ def test_ouro_agrupa_participacao_regiao_e_escolaridade(base):
 def test_contagens_por_camada(executado, spark, config_temporaria):
     with open(config_temporaria["caminhos"]["contagens"], encoding="utf-8") as arquivo:
         linhas = list(csv.DictReader(arquivo))
-    valores = {(x["camada"], x["ano"], x["medida"]): int(x["valor"]) for x in linhas}
+    valores = {(x["camada"], x["ano"], x["medida"]): int(x["valor"]) if x["valor"] else None
+               for x in linhas}
 
     assert valores["bronze", "2013", "registros"] == 6
     assert valores["bronze", "2013", "moradores selecionados"] == 4
@@ -256,7 +257,9 @@ def test_contagens_por_camada(executado, spark, config_temporaria):
         assert valores[camada, "2019", "entrevistas individuais"] == 4
     assert valores["prata", "2019", "menos de 18 anos"] == 1
     assert valores["ouro", "2019", "na análise: pessoas"] == 3
-    assert valores["ouro", "2019", "na análise: sem PHQ-9"] == 1
+    # Uma pessoa sem PHQ-9: de 1 a 9, a contagem fica em branco. Zero continua zero.
+    assert valores["ouro", "2019", "na análise: sem PHQ-9"] is None
+    assert valores["ouro", "2013", "na análise: sem PHQ-9"] == 0
     # A tabela da ouro e o CSV são a mesma coisa.
     tabela = ler(spark, config_temporaria, "ouro", ouro.CONTAGENS).collect()
     assert {(x["camada"], str(x["ano"]), x["medida"]): x["valor"] for x in tabela} == valores
@@ -356,6 +359,17 @@ def test_bronze_recusa_registro_faltando_ou_cortado(spark):
     cortado = inteiro.withColumn("registro", F.expr("left(registro, 1483)"))
     with pytest.raises(ErroPipeline, match="1483"):
         bronze.conferir(cortado, conteudo)
+
+
+def test_contagens_publicadas_nao_isolam_poucas_pessoas():
+    linhas = [("ouro", 2013, f"na análise: {medida}", valor) for medida, valor in (
+        ("pessoas", 60202), ("40 a 59 anos", 20435), ("sem cor ou raça informada", 3),
+        ("sem faixa de renda (não se aplica)", 11), ("sem PHQ-9", 0),
+        ("quem respondeu: outra pessoa", 292), ("quem respondeu: não dá para saber", 4))]
+    linhas.append(("bronze", 2013, "registros", 6))
+
+    publicadas = [linha[3] for linha in contagens.publicar(linhas, CONTEUDO)]
+    assert publicadas == [60202, 20440, None, 10, 0, 292, None, 6]
 
 
 def test_contagens_recusam_camadas_diferentes():

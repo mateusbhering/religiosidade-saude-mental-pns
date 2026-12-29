@@ -10,6 +10,7 @@ import pytest
 
 from src import bronze, conferir_variaveis as cv, ouro, prata
 from src.config import carregar_config
+from src.sigilo import contagem_publicavel
 from src.tabelas import ler_sem_spark, pasta_local
 
 CONFIG = carregar_config()
@@ -115,15 +116,17 @@ def test_linhas_por_camada(numero, entrevistas, base):
 def test_contagens_versionadas_estao_atualizadas(base):
     tabela = ler("ouro", ouro.CONTAGENS)
     with open(CAMINHOS["contagens"], encoding="utf-8") as arquivo:
-        linhas = [(x["camada"], int(x["ano"]), x["medida"], int(x["valor"]))
+        linhas = [(x["camada"], int(x["ano"]), x["medida"], int(x["valor"]) if x["valor"] else None)
                   for x in csv.DictReader(arquivo)]
 
-    assert sorted(linhas) == sorted(tabela.itertuples(index=False, name=None))
+    da_tabela = [(*linha[:3], None if pd.isna(linha[3]) else int(linha[3]))
+                 for linha in tabela.itertuples(index=False, name=None)]
+    assert sorted(linhas, key=lambda x: x[:3]) == sorted(da_tabela, key=lambda x: x[:3])
     valores = {linha[:3]: linha[3] for linha in linhas}
     for ano, grupo in base[base["na_analise"]].groupby("ano"):
         assert valores["ouro", ano, "na análise: pessoas"] == len(grupo)
         for faixa, total in grupo["faixa_etaria"].value_counts().items():
-            assert valores["ouro", ano, f"na análise: {faixa}"] == total
+            assert valores["ouro", ano, f"na análise: {faixa}"] == contagem_publicavel(total)
 
 
 # Pesos e desenho

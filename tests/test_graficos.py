@@ -47,6 +47,50 @@ def test_graficos_leem_apenas_tabelas_publicadas_da_ouro(monkeypatch):
     assert "analise_literatura" in tabelas
 
 
+def test_nenhum_intervalo_fica_cortado_nos_graficos(monkeypatch, tmp_path):
+    if not _tem_ouro_analise():
+        pytest.skip("falta a camada ouro.analise_*: rode python -m src.pipeline")
+    desenhados = []
+    original = graficos._desenhar_ponto_ic
+
+    def espiar(ax, x, ic_inf, ic_sup, *resto, **opcoes):
+        if x == x and ic_inf == ic_inf and ic_sup == ic_sup:  # sem os ausentes
+            desenhados.append((ax, ic_inf, ic_sup))
+        return original(ax, x, ic_inf, ic_sup, *resto, **opcoes)
+
+    monkeypatch.setattr(graficos, "_desenhar_ponto_ic", espiar)
+    cfg = carregar_config()
+    cfg["caminhos"]["resultados"] = tmp_path
+    graficos.executar(cfg)
+
+    assert len(desenhados) > 100
+    fora = [(ax.get_title(), inf, sup) for ax, inf, sup in desenhados
+            if inf < ax.get_xlim()[0] or sup > ax.get_xlim()[1]]
+    assert fora == []
+
+
+def test_p_do_titulo_e_da_medida_que_o_grafico_mostra(monkeypatch, tmp_path):
+    """O gráfico 01 mostra a RP ajustada; o 02, prevalências brutas."""
+    if not _tem_ouro_analise():
+        pytest.skip("falta a camada ouro.analise_*: rode python -m src.pipeline")
+    dados = graficos.carregar_dados_ouro(CONFIG)
+    titulos = []
+    original = graficos.plt.close
+
+    def guardar(fig=None):
+        if hasattr(fig, "axes"):
+            titulos.append(" | ".join(ax.get_title() for ax in fig.axes))
+        original(fig)
+
+    monkeypatch.setattr(graficos.plt, "close", guardar)
+    graficos.grafico_01_panorama_principal(dados, tmp_path / "1.png")
+    graficos.grafico_02_prevalencia_por_idade(dados, tmp_path / "2.png")
+    um, dois = titulos
+    assert "RP ajustada × idade: p = 0,008" in um and "RP ajustada × idade: p = 0,001" in um
+    assert "diferença bruta × idade: p = 0,027" in dois
+    assert "diferença bruta × idade: p = 0,005" in dois
+
+
 def test_executar_gera_todos_os_pngs_validos(tmp_path):
     if not _tem_ouro_analise():
         pytest.skip("falta a camada ouro.analise_*: rode python -m src.pipeline")

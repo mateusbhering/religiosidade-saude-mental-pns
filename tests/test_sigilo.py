@@ -157,3 +157,8 @@ def test_arredondar_nao_muda_os_testes_estatisticos(exatas, publicas):
     juntas = publicas["analise_associacao"].merge(exatas["analise_associacao"], on=chave)
     assert len(juntas) == len(publicas["analise_associacao"])
     assert ((juntas["p_valor_x"] < 0.05) == (juntas["p_valor_y"] < 0.05)).all()
+
+
+def test_contagem_publicavel_omite_de_1_a_9_e_arredonda_o_resto():
+    assert [sigilo.contagem_publicavel(v) for v in (0, 1, 9, 10, 14, 26, 88531)] == [
+        0, None, None, 10, 10, 30, 88530]

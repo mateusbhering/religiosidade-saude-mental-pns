@@ -2,7 +2,9 @@
 
 import ast
 
+import matplotlib.pyplot as plt
 import numpy as np
+import pandas as pd
 import pytest
 from streamlit.testing.v1 import AppTest
 
@@ -167,3 +169,126 @@ def test_dashboard_e_graficos_nao_importam_spark_nem_usam_base_analitica():
                 assert no.value != "base_analitica", arquivo.name
                 assert no.value not in ("bronze", "prata"), arquivo.name
 
+
+# Funções da camada de dados ---------------------------------------------------------------
+
+
+@pytest.fixture(scope="module")
+def dados():
+    _exigir_ouro()
+    return dashboard_dados.carregar_tabelas_dashboard(CONFIG)
+
+
+def test_alerta_de_precisao_segue_o_desfecho():
+    """Regressão: a média do PHQ-9 recebia o aviso da prevalência."""
+    prev = pd.DataFrame({
+        "ano": [2019, 2019], "grupo": ["A", "B"], "participacao": ["frequente"] * 2,
+        "motivo_sem_ic": [None, None],
+        "precisao": ["imprecisa", "boa"], "phq9_precisao": ["boa", "cautela"]})
+    vazia = pd.DataFrame()
+    assert dashboard_dados.alertas_precisao(prev, vazia, "sintomas") == {
+        "sem_ic": [], "imprecisa": ["2019 — A"], "cautela": []}
+    assert dashboard_dados.alertas_precisao(prev, vazia, "phq9") == {
+        "sem_ic": [], "imprecisa": [], "cautela": ["2019 — B"]}
+
+
+def test_app_usa_a_precisao_do_phq9(dados):
+    prev = dados["analise_prevalencia"]
+    prev = prev[(prev["amostra"] == "principal") & (prev["agrupamento"] == "principal")
+                & (prev["variavel"] == "cor_raca")]
+    so_da_prevalencia = prev[(prev["precisao"] == "imprecisa")
+                             & ~prev["phq9_precisao"].isin(["imprecisa"])]
+    assert len(so_da_prevalencia)  # senão, o teste não testa nada
+
+    at = AppTest.from_file(APP_PATH, default_timeout=30)
+    at.run()
+    at.sidebar.selectbox(key="filtro_variavel").select("cor_raca").run()
+    assert "< 30 casos" in " ".join(m.value for m in at.warning)
+    at.sidebar.selectbox(key="filtro_desfecho").select("phq9").run()
+    assert not at.exception
+    assert "< 30 casos" not in " ".join(m.value for m in at.warning)
+
+
+def test_eixo_da_rp_nao_corta_nenhum_intervalo(dados, monkeypatch):
+    """Regressão: com limites fixos, três intervalos saíam do gráfico."""
+    desenhados = []
+    monkeypatch.setattr(dashboard_dados, "_desenhar_ponto_ic",
+                        lambda ax, x, inf, sup, *a, **k: desenhados.append((ax, inf, sup)))
+    assoc = dados["analise_associacao"]
+    assoc = assoc[assoc["medida"] != "diferenca_pp"]
+    recortes = assoc[["amostra", "agrupamento", "variavel", "desfecho"]].drop_duplicates()
+    extremos = []
+    for recorte in recortes.itertuples(index=False):
+        desenhados.clear()
+        df = dashboard_dados.filtrar_associacao(dados, [2013, 2019], *recorte)
+        fig = dashboard_dados.grafico_interativo_associacao(
+            df, [2013, 2019], recorte.desfecho, recorte.variavel)
+        assert desenhados, recorte
+        for ax, inf, sup in desenhados:
+            if pd.notna(inf) and pd.notna(sup):
+                assert ax.get_xlim()[0] <= inf and sup <= ax.get_xlim()[1], recorte
+                if recorte.desfecho == "sintomas":
+                    extremos.append((inf, sup))
+        plt.close(fig)
+    assert min(inf for inf, _ in extremos) < 0.15 and max(sup for _, sup in extremos) > 4.5
+
+
+def test_limites_da_rp_tem_marcas_dentro_do_eixo():
+    minimo, maximo, marcas = dashboard_dados.limites_rp(
+        pd.DataFrame({"ic_inf": [0.13, 0.9], "ic_sup": [1.1, 4.55]}))
+    assert minimo < 0.13 and maximo > 4.55
+    assert 1.0 in marcas and len(marcas) >= 5
+
+
+def test_amostra_sem_testes_nao_mostra_os_da_principal(dados):
+    """Regressão: com o ajuste fino, a aba mostrava os testes do resultado principal."""
+    testes = dashboard_dados.filtrar_testes(dados, [2013, 2019], "ajuste_fino", "sintomas")
+    assert testes.empty
+    assert "Não há testes" in dashboard_dados.aviso_testes(dados["analise_testes"], "ajuste_fino")
+    proprio = dashboard_dados.filtrar_testes(dados, [2019], "so_proprio", "sintomas")
+    assert set(proprio["amostra"]) == {"so_proprio"} and set(proprio["ano"]) == {2019}
+    assert dashboard_dados.aviso_testes(dados["analise_testes"], "principal") is None
+
+    at = AppTest.from_file(APP_PATH, default_timeout=30)
+    at.run()
+
+    def tabelas_de_testes():
+        return [t.value for t in at.dataframe if "Escala" in t.value]
+
+    assert len(tabelas_de_testes()) == 1
+    at.sidebar.selectbox(key="filtro_amostra").select("ajuste_fino").run()
+    assert not at.exception
+    assert tabelas_de_testes() == []
+    assert "não há testes conjuntos" in " ".join(m.value for m in at.info).lower()
+
+
+def test_texto_das_comparacoes_vem_da_familia_exibida(dados):
+    principal = dashboard_dados.filtrar_comparacoes(dados, "principal", "sintomas")
+    texto = dashboard_dados.texto_comparacoes(principal)
+    for testes, esperados in {(int(t), e) for t, e in zip(
+            principal["testes"], principal["esperados_ao_acaso"])}:
+        assert f"em {testes} testes" in texto
+        assert f"cerca de {dashboard_dados.numero(esperados, 1)}" in texto
+    assert "em 54 testes" in texto and "cerca de 2,7" in texto
+    assert "em 40 testes" in texto and "cerca de 2,0" in texto
+
+
+def test_p_pequeno_nao_vira_igual_e_menor():
+    """Regressão: aparecia "p = < 0,001"."""
+    linha = {"n_modelo": 22720, "p_valor": 0.000002, "q_valor": 0.000129}
+    assert dashboard_dados.ajuda_rp_ajustada(linha).endswith("p < 0,001 | q < 0,001")
+    linha |= {"p_valor": 0.0116, "q_valor": np.nan}
+    assert dashboard_dados.ajuda_rp_ajustada(linha).endswith("p = 0,012")
+
+
+def test_app_diz_onde_cada_filtro_vale_e_que_o_corte_foi_inferido():
+    _exigir_ouro()
+    at = AppTest.from_file(APP_PATH, default_timeout=30)
+    at.run()
+    textos = " ".join(c.value for c in at.caption)
+    assert "Onde cada filtro vale" in textos
+    assert "Os filtros da barra lateral não mudam esta aba" in textos
+    assert "inferido pelo projeto" in textos and "= <" not in textos
+    assert "24 são iguais" in textos and "em 5 o IC" in textos
+    literatura = next(t.value for t in at.dataframe if "Estudo" in t.value)
+    assert "n do grupo (antes do ajuste)" in literatura and "n projeto" not in literatura
