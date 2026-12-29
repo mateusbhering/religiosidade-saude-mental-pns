@@ -1,0 +1,21 @@
+# Dependências diretas do projeto. O requirements.txt é gerado a partir deste
+# arquivo e fixa também as dependências indiretas.
+
+# Spark e Delta: o delta-spark 4.3.1 aceita o pyspark só até a versão 4.1.1.
+pyspark==4.1.1
+delta-spark==4.3.1
+
+# Dados e estatística: mesmas versões do ambiente serverless 6 do Databricks.
+numpy==2.3.4
+pandas==2.3.3
+pyarrow==21.0.0
+scipy==1.16.3
+statsmodels==0.14.5
+
+# Gráficos e dashboard
+matplotlib==3.10.6
+streamlit==1.69.0
+
+# Configuração e testes
+pyyaml==6.0.3
+pytest==8.4.2
