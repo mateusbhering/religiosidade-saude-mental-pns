@@ -1,0 +1,94 @@
+# Plano da análise (etapa 5). Fixado antes de cruzar religião com sintomas
+# depressivos nestes dados. Os motivos estão em DECISOES.md e docs/analise.md.
+
+nivel_confianca: 0.95
+
+# Variáveis que formam os subgrupos e também entram no ajuste. Todas categóricas,
+# com as categorias da tabela ouro.categorias.
+grupos: [faixa_etaria, sexo, faixa_renda, escolaridade_grupo, cor_raca, regiao]
+
+# Quem é comparado com quem (a referência fica no denominador da razão).
+exposicoes:
+  principal: {coluna: participacao_principal, referencia: infrequente}
+  alternativo: {coluna: participacao_alternativo, referencia: infrequente}
+  alguma_vez: {coluna: participacao_alguma_vez, referencia: nao_participa}
+  # Só no total e por idade: com seis respostas, os outros grupos ficam pequenos.
+  seis_categorias:
+    coluna: freq_religiao
+    referencia: Nenhuma vez
+    associacao_so_em: [total, faixa_etaria]
+
+desfechos:
+  sintomas: {coluna: sintomas_depressivos, tipo: proporcao}
+  phq9: {coluna: phq9_total, tipo: media}
+
+# Repetições do resultado principal (só o agrupamento principal), com uma mudança
+# de cada vez. Da última só sai a síntese: a diferença para o principal é uma pessoa
+# por ano (src/sigilo.py).
+sensibilidades:
+  so_proprio: "Só respostas da própria pessoa"
+  ajuste_fino: "Ajuste com idade em anos (e ao quadrado) e escolaridade em sete níveis"
+  sem_pos_estratificacao: "Erro-padrão sem a pós-estratificação"
+  sem_maior_peso: "Sem a entrevista de maior peso do ano"
+
+# Precisão de cada prevalência. Vale a pior das duas partes na comparação.
+precisao:
+  minimo_casos: 30       # menos casos na amostra do que isso: imprecisa
+  cv_imprecisa: 0.30     # coeficiente de variação acima disso: imprecisa
+  cv_cautela: 0.15       # acima disso: usar com cautela
+
+# Resultados publicados, copiados dos artigos (em % e razão). Só o corte
+# "alternativo" reproduz a distribuição da participação que eles informam.
+literatura:
+  idosos:
+    fonte: "PMC11805524, Tabelas 1 e 3"
+    exposicao: alternativo
+    filtro: {faixa_etaria: 60 anos ou mais}
+    so_proprio: []
+    ajuste: "sexo, idade, escolaridade, renda, exercício, fumo, saúde percebida e doenças"
+    publicado:
+      2019:
+        n: 22728
+        prevalencia:
+          - {participacao: total, valor: [10.7, 9.9, 11.5]}
+          - {participacao: frequente, valor: [9.3, 8.4, 10.3]}
+          - {participacao: infrequente, valor: [12.0, 11.0, 13.2]}
+          - {participacao: total, sexo: Homem, valor: [6.6, 5.7, 7.5]}
+          - {participacao: total, sexo: Mulher, valor: [13.9, 12.9, 15.0]}
+        # Infrequente dividido por frequente, como no artigo.
+        razao_infrequente_frequente:
+          rp_bruta: [1.29, 1.13, 1.47]
+          rp_ajustada: [1.20, 1.07, 1.35]
+  jovens:
+    fonte: "doi 10.1590/1980-549720240045.2, Tabelas 2 a 4"
+    exposicao: alternativo
+    filtro: {faixa_etaria: 18 a 24 anos}
+    # Em 2019, os 8.047 jovens do artigo são os que estavam aptos a responder.
+    so_proprio: [2019]
+    # Os anos do artigo têm filtros diferentes: mostra também o outro, em cada ano.
+    testar_outro_filtro: true
+    publicado:
+      2013:
+        n: 7823
+        prevalencia:
+          - {participacao: total, valor: [5.6, 4.8, 6.4]}
+          - {participacao: frequente, valor: [6.8, 5.8, 8.1]}
+          - {participacao: infrequente, valor: [4.8, 3.8, 5.4]}
+          - {participacao: total, sexo: Homem, valor: [2.9, 2.0, 3.8]}
+          - {participacao: frequente, sexo: Homem, valor: [3.5, 1.7, 5.3]}
+          - {participacao: infrequente, sexo: Homem, valor: [2.6, 1.7, 3.5]}
+          - {participacao: total, sexo: Mulher, valor: [8.3, 6.9, 9.6]}
+          - {participacao: frequente, sexo: Mulher, valor: [9.0, 7.1, 11.0]}
+          - {participacao: infrequente, sexo: Mulher, valor: [7.5, 5.7, 9.3]}
+      2019:
+        n: 8047
+        prevalencia:
+          - {participacao: total, valor: [10.9, 9.6, 12.2]}
+          - {participacao: frequente, valor: [10.8, 8.5, 13.1]}
+          - {participacao: infrequente, valor: [10.9, 9.3, 12.6]}
+          - {participacao: total, sexo: Homem, valor: [6.2, 4.7, 7.7]}
+          - {participacao: frequente, sexo: Homem, valor: [6.6, 3.5, 9.7]}
+          - {participacao: infrequente, sexo: Homem, valor: [6.0, 4.3, 7.8]}
+          - {participacao: total, sexo: Mulher, valor: [15.6, 13.5, 17.6]}
+          - {participacao: frequente, sexo: Mulher, valor: [14.3, 11.1, 17.5]}
+          - {participacao: infrequente, sexo: Mulher, valor: [16.5, 13.8, 19.3]}

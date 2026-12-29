@@ -1,0 +1,32 @@
+estudo,fonte,ano,medida,sexo,participacao,quem_respondeu,filtro_do_artigo,n_publicado,n_projeto,publicado,publicado_ic_inf,publicado_ic_sup,projeto,projeto_ic_inf,projeto_ic_sup,projeto_ic_simetrico_inf,projeto_ic_simetrico_sup,valor_igual,ic_igual
+jovens,"doi 10.1590/1980-549720240045.2, Tabelas 2 a 4",2013,prevalencia_pct,Todos,total,todos,True,7823,7823,5.6,4.8,6.4,5.6,4.9,6.5,4.8,6.4,True,False
+jovens,"doi 10.1590/1980-549720240045.2, Tabelas 2 a 4",2013,prevalencia_pct,Todos,frequente,todos,True,,3407,6.8,5.8,8.1,6.8,5.5,8.2,5.4,8.1,True,False
+jovens,"doi 10.1590/1980-549720240045.2, Tabelas 2 a 4",2013,prevalencia_pct,Todos,infrequente,todos,True,,4416,4.8,3.8,5.4,4.8,3.9,5.8,3.8,5.7,True,False
+jovens,"doi 10.1590/1980-549720240045.2, Tabelas 2 a 4",2013,prevalencia_pct,Homem,total,todos,True,,3467,2.9,2,3.8,2.9,2.2,3.9,2,3.8,True,False
+jovens,"doi 10.1590/1980-549720240045.2, Tabelas 2 a 4",2013,prevalencia_pct,Homem,frequente,todos,True,,1262,3.5,1.7,5.3,3.5,2.1,5.8,1.7,5.3,True,False
+jovens,"doi 10.1590/1980-549720240045.2, Tabelas 2 a 4",2013,prevalencia_pct,Homem,infrequente,todos,True,,2205,2.6,1.7,3.5,2.6,1.9,3.6,1.7,3.5,True,False
+jovens,"doi 10.1590/1980-549720240045.2, Tabelas 2 a 4",2013,prevalencia_pct,Mulher,total,todos,True,,4356,8.3,6.9,9.6,8.3,7.1,9.6,7,9.5,True,False
+jovens,"doi 10.1590/1980-549720240045.2, Tabelas 2 a 4",2013,prevalencia_pct,Mulher,frequente,todos,True,,2145,9,7.1,11,9,7.3,11.1,7.1,11,True,False
+jovens,"doi 10.1590/1980-549720240045.2, Tabelas 2 a 4",2013,prevalencia_pct,Mulher,infrequente,todos,True,,2211,7.5,5.7,9.3,7.5,5.9,9.5,5.7,9.3,True,False
+jovens,"doi 10.1590/1980-549720240045.2, Tabelas 2 a 4",2013,prevalencia_pct,Todos,total,proprio,False,7823,7774,5.6,4.8,6.4,5.5,4.8,6.4,4.7,6.3,False,True
+jovens,"doi 10.1590/1980-549720240045.2, Tabelas 2 a 4",2013,prevalencia_pct,Todos,frequente,proprio,False,,3390,6.8,5.8,8.1,6.8,5.6,8.3,5.5,8.1,True,False
+jovens,"doi 10.1590/1980-549720240045.2, Tabelas 2 a 4",2013,prevalencia_pct,Todos,infrequente,proprio,False,,4384,4.8,3.8,5.4,4.6,3.8,5.6,3.7,5.5,False,False
+idosos,"PMC11805524, Tabelas 1 e 3",2019,prevalencia_pct,Todos,total,todos,True,22728,22728,10.7,9.9,11.5,10.7,10,11.5,10,11.5,True,False
+idosos,"PMC11805524, Tabelas 1 e 3",2019,prevalencia_pct,Todos,frequente,todos,True,,10892,9.3,8.4,10.3,9.3,8.4,10.3,8.4,10.3,True,True
+idosos,"PMC11805524, Tabelas 1 e 3",2019,prevalencia_pct,Todos,infrequente,todos,True,,11836,12,11,13.2,12,11,13.2,11,13.1,True,True
+idosos,"PMC11805524, Tabelas 1 e 3",2019,prevalencia_pct,Homem,total,todos,True,,10193,6.6,5.7,7.5,6.6,5.7,7.5,5.7,7.5,True,True
+idosos,"PMC11805524, Tabelas 1 e 3",2019,prevalencia_pct,Mulher,total,todos,True,,12535,13.9,12.9,15,13.9,12.9,15,12.8,15,True,True
+idosos,"PMC11805524, Tabelas 1 e 3",2019,rp_bruta,Todos,infrequente / frequente,todos,True,,22728,1.29,1.13,1.47,1.29,1.13,1.47,,,True,True
+idosos,"PMC11805524, Tabelas 1 e 3",2019,rp_ajustada,Todos,infrequente / frequente,todos,True,,22728,1.2,1.07,1.35,1.47,1.3,1.67,,,False,False
+jovens,"doi 10.1590/1980-549720240045.2, Tabelas 2 a 4",2019,prevalencia_pct,Todos,total,proprio,True,8047,8047,10.9,9.6,12.2,10.9,9.7,12.2,9.6,12.1,True,False
+jovens,"doi 10.1590/1980-549720240045.2, Tabelas 2 a 4",2019,prevalencia_pct,Todos,frequente,proprio,True,,3159,10.8,8.5,13.1,10.8,8.8,13.2,8.6,13,True,False
+jovens,"doi 10.1590/1980-549720240045.2, Tabelas 2 a 4",2019,prevalencia_pct,Todos,infrequente,proprio,True,,4888,10.9,9.3,12.6,10.9,9.5,12.6,9.4,12.5,True,False
+jovens,"doi 10.1590/1980-549720240045.2, Tabelas 2 a 4",2019,prevalencia_pct,Homem,total,proprio,True,,3800,6.2,4.7,7.7,6.2,4.9,7.9,4.7,7.8,True,False
+jovens,"doi 10.1590/1980-549720240045.2, Tabelas 2 a 4",2019,prevalencia_pct,Homem,frequente,proprio,True,,1305,6.6,3.5,9.7,6.6,4.2,10.3,3.6,9.6,True,False
+jovens,"doi 10.1590/1980-549720240045.2, Tabelas 2 a 4",2019,prevalencia_pct,Homem,infrequente,proprio,True,,2495,6,4.3,7.8,6,4.5,8,4.3,7.8,True,False
+jovens,"doi 10.1590/1980-549720240045.2, Tabelas 2 a 4",2019,prevalencia_pct,Mulher,total,proprio,True,,4247,15.6,13.5,17.6,15.6,13.7,17.6,13.6,17.5,True,False
+jovens,"doi 10.1590/1980-549720240045.2, Tabelas 2 a 4",2019,prevalencia_pct,Mulher,frequente,proprio,True,,1854,14.3,11.1,17.5,14.3,11.4,17.7,11.1,17.4,True,False
+jovens,"doi 10.1590/1980-549720240045.2, Tabelas 2 a 4",2019,prevalencia_pct,Mulher,infrequente,proprio,True,,2393,16.5,13.8,19.3,16.5,14,19.4,13.9,19.2,True,False
+jovens,"doi 10.1590/1980-549720240045.2, Tabelas 2 a 4",2019,prevalencia_pct,Todos,total,todos,False,8047,8145,10.9,9.6,12.2,11.1,9.9,12.4,9.8,12.4,False,False
+jovens,"doi 10.1590/1980-549720240045.2, Tabelas 2 a 4",2019,prevalencia_pct,Todos,frequente,todos,False,,3200,10.8,8.5,13.1,10.8,8.8,13.2,8.6,12.9,True,False
+jovens,"doi 10.1590/1980-549720240045.2, Tabelas 2 a 4",2019,prevalencia_pct,Todos,infrequente,todos,False,,4945,10.9,9.3,12.6,11.3,9.8,13,9.7,12.9,False,False

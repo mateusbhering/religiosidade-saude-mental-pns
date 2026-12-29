@@ -1,0 +1,15 @@
+amostra,conjunto,medida,comparadas,maior_mudanca,cruzam_005
+so_proprio,total e faixas etárias,rp_bruta,10,0.08,1
+so_proprio,total e faixas etárias,rp_ajustada,10,0.05,0
+so_proprio,outros subgrupos,rp_bruta,46,0.5,3
+so_proprio,outros subgrupos,rp_ajustada,46,0.54,2
+ajuste_fino,total e faixas etárias,rp_ajustada,10,0.03,0
+ajuste_fino,outros subgrupos,rp_ajustada,46,0.4,2
+sem_pos_estratificacao,total e faixas etárias,rp_bruta,10,0,1
+sem_pos_estratificacao,total e faixas etárias,rp_ajustada,10,0,0
+sem_pos_estratificacao,outros subgrupos,rp_bruta,46,0,0
+sem_pos_estratificacao,outros subgrupos,rp_ajustada,46,0,1
+sem_maior_peso,total e faixas etárias,rp_bruta,10,0.01,1
+sem_maior_peso,total e faixas etárias,rp_ajustada,10,0.01,0
+sem_maior_peso,outros subgrupos,rp_bruta,46,0,0
+sem_maior_peso,outros subgrupos,rp_ajustada,46,0,0

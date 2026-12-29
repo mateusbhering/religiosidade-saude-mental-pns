@@ -1,4 +1,4 @@
-"""Executa o projeto do zero: download, conferência, bronze, prata e ouro.
+"""Executa o projeto do zero: download, conferência, bronze, prata, ouro e análise.
 
 Uso: python -m src.pipeline
 
@@ -9,8 +9,9 @@ substituída por inteiro. No primeiro erro o programa para e termina com código
 import sys
 import time
 
-from src import baixar_ibge, bronze, conferir_variaveis, contagens, ouro, prata
+from src import analise, baixar_ibge, bronze, conferir_variaveis, contagens, ouro, prata
 from src.config import carregar_config
+from src.desenho import ErroEstimacao
 from src.sessao_spark import obter_spark
 from src.tabelas import ErroPipeline, gravar, ler, nome_tabela
 
@@ -65,7 +66,8 @@ def main():
         conteudo = conferir_variaveis.carregar_variaveis(config["caminhos"]["variaveis"])
         for camada, ano, medida, valor in executar(spark, config, conteudo):
             print(f"{camada:<7} {ano}  {medida}: {valor}")
-    except ErroPipeline as erro:
+        analise.executar(spark, config, processos=2)
+    except (ErroPipeline, ErroEstimacao) as erro:
         print(f"ERRO: {erro}", file=sys.stderr)
         return 1
     finally:

@@ -21,6 +21,9 @@ pyarrow==21.0.0
 scipy==1.16.3
 statsmodels==0.14.5
 
+# Só para validar os cálculos com desenho amostral
+svy==2026.3
+
 # Gráficos e dashboard
 matplotlib==3.10.6
 streamlit==1.69.0

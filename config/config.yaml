@@ -8,8 +8,10 @@ caminhos:
   brutos: data/brutos              # arquivos baixados do IBGE
   fontes: config/fontes_ibge.yaml  # endereços oficiais dos arquivos
   variaveis: config/variaveis.yaml  # posição e categorias de cada variável
+  analise: config/analise.yaml    # plano da análise e resultados publicados
   manifesto: manifesto/downloads_ibge.json  # origem e hash (versionado)
   contagens: resultados/contagens.csv  # linhas por camada e ano (versionado)
+  resultados: resultados           # tabelas e resumo da análise (versionado)
   warehouse: data/warehouse        # tabelas Delta
   metastore: data/metastore_db     # catálogo local das tabelas (Derby)
   ivy: .ivy2                       # cache dos JARs do Delta

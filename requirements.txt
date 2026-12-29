@@ -58,6 +58,8 @@ markupsafe==3.0.4
     # via jinja2
 matplotlib==3.10.6
     # via -r requirements.in
+msgspec==0.23.0
+    # via svy
 narwhals==2.31.0
     # via altair
 numpy==2.3.4
@@ -71,6 +73,7 @@ numpy==2.3.4
     #   scipy
     #   statsmodels
     #   streamlit
+    #   svy
 packaging==26.4
     # via
     #   altair
@@ -92,6 +95,13 @@ pillow==13.0.0
     #   streamlit
 pluggy==1.7.0
     # via pytest
+polars==2.2.0
+    # via
+    #   svy
+    #   svy-io
+    #   svy-rs
+polars-runtime-32==2.2.0
+    # via polars
 protobuf==7.37.1
     # via streamlit
 py4j==0.10.9.9
@@ -99,6 +109,7 @@ py4j==0.10.9.9
 pyarrow==21.0.0
     # via
     #   -r requirements.in
+    #   polars
     #   streamlit
 pydeck==0.9.4
     # via streamlit
@@ -138,12 +149,19 @@ scipy==1.16.3
     # via
     #   -r requirements.in
     #   statsmodels
+    #   svy
 starlette==1.11.2
     # via streamlit
 statsmodels==0.14.5
     # via -r requirements.in
 streamlit==1.69.0
     # via -r requirements.in
+svy==2026.3
+    # via -r requirements.in
+svy-io==0.10.0
+    # via svy
+svy-rs==0.24.0
+    # via svy
 typing-extensions==4.16.0
     # via
     #   altair

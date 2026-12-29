@@ -1,0 +1,893 @@
+ano,amostra,agrupamento,participacao,variavel,grupo,n,casos,populacao,participacao_pct,participacao_ic_inf,participacao_ic_sup,prevalencia_pct,erro_padrao_pp,ic_inf,ic_sup,cv,precisao,motivo_sem_ic,phq9_media,phq9_erro_padrao,phq9_ic_inf,phq9_ic_sup,phq9_precisao
+2013,principal,nenhum,total,total,Todos,60200,5050,145570000,100,,,7.9,0.2,7.5,8.3,0.03,boa,,2.7,0.035,2.63,2.76,boa
+2013,principal,nenhum,total,faixa_etaria,18 a 24 anos,7820,530,23190000,100,,,5.6,0.4,4.9,6.5,0.07,boa,,2.29,0.071,2.15,2.42,boa
+2013,principal,nenhum,total,faixa_etaria,25 a 39 anos,20770,1640,46250000,100,,,6.8,0.29,6.2,7.3,0.04,boa,,2.44,0.049,2.34,2.54,boa
+2013,principal,nenhum,total,faixa_etaria,40 a 59 anos,20440,1880,49850000,100,,,9.2,0.37,8.5,10,0.04,boa,,2.96,0.06,2.84,3.08,boa
+2013,principal,nenhum,total,faixa_etaria,60 anos ou mais,11180,1000,26280000,100,,,9.3,0.48,8.4,10.3,0.05,boa,,3.01,0.075,2.86,3.15,boa
+2013,principal,nenhum,total,sexo,Homem,25920,1270,68570000,100,100,100,4.7,0.23,4.2,5.1,0.05,boa,,1.95,0.042,1.87,2.04,boa
+2013,principal,nenhum,total,sexo,Mulher,34280,3780,77000000,100,,,10.7,0.3,10.2,11.3,0.03,boa,,3.36,0.048,3.26,3.45,boa
+2013,principal,nenhum,total,faixa_renda,Até ¼ salário mínimo,5040,520,9600000,100,,,10.2,0.78,8.8,11.8,0.08,boa,,3.16,0.131,2.9,3.41,boa
+2013,principal,nenhum,total,faixa_renda,Mais de ¼ até ½ salário mínimo,9200,940,20100000,100,100,100,9.6,0.55,8.6,10.7,0.06,boa,,3.04,0.087,2.87,3.21,boa
+2013,principal,nenhum,total,faixa_renda,Mais de ½ até 1 salário mínimo,17510,1610,42690000,100,,,8.8,0.35,8.1,9.5,0.04,boa,,2.94,0.06,2.82,3.05,boa
+2013,principal,nenhum,total,faixa_renda,Mais de 1 até 2 salários mínimos,15500,1210,41930000,100,,,7.4,0.36,6.8,8.1,0.05,boa,,2.54,0.058,2.42,2.65,boa
+2013,principal,nenhum,total,faixa_renda,Mais de 2 até 3 salários mínimos,5340,340,13600000,100,,,6.2,0.57,5.2,7.4,0.09,boa,,2.28,0.087,2.1,2.45,boa
+2013,principal,nenhum,total,faixa_renda,Mais de 3 até 5 salários mínimos,3850,220,9340000,100,,,5.1,0.56,4.1,6.3,0.11,boa,,2.19,0.1,1.99,2.38,boa
+2013,principal,nenhum,total,faixa_renda,Mais de 5 salários mínimos,3750,200,8300000,100,,,4.5,0.55,3.5,5.7,0.12,boa,,2.12,0.108,1.91,2.34,boa
+2013,principal,nenhum,total,escolaridade_grupo,Sem instrução e fundamental incompleto,24080,2400,56740000,100,,,10.2,0.34,9.6,10.9,0.03,boa,,3.18,0.055,3.08,3.29,boa
+2013,principal,nenhum,total,escolaridade_grupo,Fundamental completo e médio incompleto,9220,780,22590000,100,100,100,7.7,0.46,6.9,8.7,0.06,boa,,2.62,0.083,2.46,2.78,boa
+2013,principal,nenhum,total,escolaridade_grupo,Médio completo e superior incompleto,19150,1380,47730000,100,100,100,6,0.28,5.5,6.6,0.05,boa,,2.31,0.048,2.21,2.4,boa
+2013,principal,nenhum,total,escolaridade_grupo,Superior completo,7760,480,18510000,100,,,5.7,0.46,4.9,6.7,0.08,boa,,2.3,0.08,2.14,2.45,boa
+2013,principal,nenhum,total,cor_raca,Branca,24110,1970,69230000,100,,,7.5,0.27,7,8,0.04,boa,,2.62,0.047,2.53,2.71,boa
+2013,principal,nenhum,total,cor_raca,Preta,5630,540,13290000,100,,,8.6,0.59,7.5,9.8,0.07,boa,,2.74,0.102,2.54,2.94,boa
+2013,principal,nenhum,total,cor_raca,Amarela,530,50,1360000,100,100,100,7.8,1.84,4.8,12.2,0.24,cautela,,2.63,0.271,2.1,3.17,boa
+2013,principal,nenhum,total,cor_raca,Parda,29510,2450,61070000,100,,,8.2,0.3,7.6,8.8,0.04,boa,,2.77,0.048,2.67,2.86,boa
+2013,principal,nenhum,total,cor_raca,Indígena,420,40,610000,100,,,7.7,2.02,4.6,12.8,0.26,cautela,,3.43,0.362,2.71,4.14,boa
+2013,principal,nenhum,total,regiao,Norte,12540,950,10870000,100,,,6.1,0.37,5.4,6.8,0.06,boa,,2.4,0.074,2.26,2.55,boa
+2013,principal,nenhum,total,regiao,Nordeste,18300,1600,38520000,100,,,8,0.33,7.4,8.7,0.04,boa,,2.88,0.057,2.77,2.99,boa
+2013,principal,nenhum,total,regiao,Sudeste,14290,1180,63920000,100,,,7.7,0.36,7,8.4,0.05,boa,,2.49,0.064,2.36,2.61,boa
+2013,principal,nenhum,total,regiao,Sul,7550,700,21470000,100,,,9.1,0.52,8.1,10.1,0.06,boa,,3.07,0.086,2.9,3.24,boa
+2013,principal,nenhum,total,regiao,Centro-Oeste,7520,620,10780000,100,,,8.2,0.46,7.3,9.1,0.06,boa,,2.82,0.077,2.67,2.97,boa
+2013,principal,principal,frequente,total,Todos,22490,2000,53540000,36.8,36,37.6,8.3,0.33,7.7,9,0.04,boa,,2.84,0.053,2.74,2.95,boa
+2013,principal,principal,infrequente,total,Todos,37710,3050,92030000,63.2,62.4,64,7.6,0.24,7.1,8.1,0.03,boa,,2.61,0.041,2.53,2.69,boa
+2013,principal,principal,frequente,faixa_etaria,18 a 24 anos,2610,210,7350000,31.7,29.9,33.6,6.9,0.79,5.5,8.6,0.12,boa,,2.5,0.13,2.25,2.76,boa
+2013,principal,principal,infrequente,faixa_etaria,18 a 24 anos,5220,320,15830000,68.3,66.4,70.1,5,0.46,4.2,6,0.09,boa,,2.18,0.083,2.02,2.35,boa
+2013,principal,principal,frequente,faixa_etaria,25 a 39 anos,7460,660,16140000,34.9,33.7,36.1,7.2,0.49,6.3,8.2,0.07,boa,,2.62,0.08,2.47,2.78,boa
+2013,principal,principal,infrequente,faixa_etaria,25 a 39 anos,13310,980,30110000,65.1,63.9,66.3,6.5,0.35,5.9,7.2,0.05,boa,,2.34,0.057,2.23,2.45,boa
+2013,principal,principal,frequente,faixa_etaria,40 a 59 anos,8000,780,19990000,40.1,38.9,41.3,9.8,0.65,8.6,11.2,0.07,boa,,3.11,0.099,2.92,3.31,boa
+2013,principal,principal,infrequente,faixa_etaria,40 a 59 anos,12430,1100,29850000,59.9,58.7,61.1,8.8,0.42,8,9.6,0.05,boa,,2.86,0.071,2.72,3,boa
+2013,principal,principal,frequente,faixa_etaria,60 anos ou mais,4430,350,10050000,38.2,36.7,39.8,8.3,0.67,7,9.7,0.08,boa,,2.91,0.106,2.7,3.11,boa
+2013,principal,principal,infrequente,faixa_etaria,60 anos ou mais,6750,650,16230000,61.8,60.2,63.3,9.9,0.61,8.8,11.2,0.06,boa,,3.07,0.099,2.88,3.26,boa
+2013,principal,principal,frequente,sexo,Homem,7330,370,19730000,28.8,27.7,29.8,4.8,0.45,4,5.7,0.09,boa,,1.97,0.074,1.83,2.12,boa
+2013,principal,principal,infrequente,sexo,Homem,18590,900,48840000,71.2,70.2,72.3,4.6,0.26,4.1,5.1,0.06,boa,,1.95,0.049,1.85,2.04,boa
+2013,principal,principal,frequente,sexo,Mulher,15160,1640,33810000,43.9,43,44.9,10.4,0.45,9.6,11.3,0.04,boa,,3.35,0.068,3.22,3.48,boa
+2013,principal,principal,infrequente,sexo,Mulher,19120,2150,43190000,56.1,55.1,57,11,0.38,10.2,11.8,0.04,boa,,3.36,0.061,3.24,3.48,boa
+2013,principal,principal,frequente,faixa_renda,Até ¼ salário mínimo,1780,200,3250000,33.9,31.4,36.5,9.9,1.26,7.7,12.7,0.13,boa,,3.27,0.196,2.88,3.65,boa
+2013,principal,principal,infrequente,faixa_renda,Até ¼ salário mínimo,3270,320,6340000,66.1,63.5,68.6,10.4,0.95,8.7,12.4,0.09,boa,,3.1,0.166,2.77,3.43,boa
+2013,principal,principal,frequente,faixa_renda,Mais de ¼ até ½ salário mínimo,3330,380,6890000,34.3,32.6,36,10.6,0.95,8.9,12.6,0.09,boa,,3.33,0.152,3.03,3.63,boa
+2013,principal,principal,infrequente,faixa_renda,Mais de ¼ até ½ salário mínimo,5870,560,13200000,65.7,64,67.4,9.1,0.64,7.9,10.4,0.07,boa,,2.9,0.104,2.69,3.1,boa
+2013,principal,principal,frequente,faixa_renda,Mais de ½ até 1 salário mínimo,6600,630,15510000,36.3,35.1,37.7,9.6,0.63,8.4,10.9,0.07,boa,,3.18,0.09,3,3.36,boa
+2013,principal,principal,infrequente,faixa_renda,Mais de ½ até 1 salário mínimo,10910,980,27170000,63.7,62.3,64.9,8.3,0.42,7.5,9.2,0.05,boa,,2.8,0.072,2.65,2.94,boa
+2013,principal,principal,frequente,faixa_renda,Mais de 1 até 2 salários mínimos,5980,510,16300000,38.9,37.4,40.3,8.3,0.62,7.2,9.6,0.07,boa,,2.71,0.1,2.52,2.91,boa
+2013,principal,principal,infrequente,faixa_renda,Mais de 1 até 2 salários mínimos,9520,690,25630000,61.1,59.7,62.6,6.8,0.42,6,7.7,0.06,boa,,2.43,0.07,2.29,2.57,boa
+2013,principal,principal,frequente,faixa_renda,Mais de 2 até 3 salários mínimos,2070,130,5420000,39.9,37.6,42.2,5.8,0.95,4.2,7.9,0.16,cautela,,2.22,0.142,1.94,2.5,boa
+2013,principal,principal,infrequente,faixa_renda,Mais de 2 até 3 salários mínimos,3270,210,8180000,60.1,57.8,62.4,6.5,0.7,5.3,8,0.11,boa,,2.31,0.112,2.09,2.54,boa
+2013,principal,principal,frequente,faixa_renda,Mais de 3 até 5 salários mínimos,1520,90,3620000,38.8,36,41.7,4.4,0.86,3,6.4,0.2,cautela,,2.11,0.154,1.8,2.41,boa
+2013,principal,principal,infrequente,faixa_renda,Mais de 3 até 5 salários mínimos,2330,140,5720000,61.2,58.3,64,5.6,0.74,4.3,7.2,0.13,boa,,2.24,0.126,1.99,2.49,boa
+2013,principal,principal,frequente,faixa_renda,Mais de 5 salários mínimos,1220,60,2530000,30.5,28,33.2,3.9,0.78,2.6,5.7,0.2,cautela,,2.13,0.154,1.83,2.43,boa
+2013,principal,principal,infrequente,faixa_renda,Mais de 5 salários mínimos,2540,140,5770000,69.5,66.8,72,4.8,0.71,3.5,6.4,0.15,boa,,2.12,0.14,1.85,2.4,boa
+2013,principal,principal,frequente,escolaridade_grupo,Sem instrução e fundamental incompleto,8280,880,19310000,34,33,35.1,10.7,0.62,9.6,12,0.06,boa,,3.4,0.09,3.22,3.57,boa
+2013,principal,principal,infrequente,escolaridade_grupo,Sem instrução e fundamental incompleto,15800,1520,37430000,66,64.9,67,10,0.4,9.2,10.8,0.04,boa,,3.07,0.064,2.95,3.2,boa
+2013,principal,principal,frequente,escolaridade_grupo,Fundamental completo e médio incompleto,3440,330,8080000,35.8,34,37.6,8.7,0.79,7.3,10.4,0.09,boa,,2.86,0.131,2.6,3.12,boa
+2013,principal,principal,infrequente,escolaridade_grupo,Fundamental completo e médio incompleto,5780,450,14510000,64.2,62.4,66,7.2,0.57,6.1,8.4,0.08,boa,,2.49,0.104,2.28,2.69,boa
+2013,principal,principal,frequente,escolaridade_grupo,Médio completo e superior incompleto,7690,600,18840000,39.5,38.2,40.8,6.7,0.47,5.8,7.7,0.07,boa,,2.46,0.075,2.31,2.6,boa
+2013,principal,principal,infrequente,escolaridade_grupo,Médio completo e superior incompleto,11460,780,28890000,60.5,59.2,61.8,5.5,0.33,4.9,6.2,0.06,boa,,2.21,0.056,2.1,2.32,boa
+2013,principal,principal,frequente,escolaridade_grupo,Superior completo,3080,190,7310000,39.5,37.4,41.6,6,0.88,4.5,8,0.15,boa,,2.35,0.135,2.09,2.62,boa
+2013,principal,principal,infrequente,escolaridade_grupo,Superior completo,4670,290,11200000,60.5,58.4,62.6,5.5,0.51,4.6,6.6,0.09,boa,,2.26,0.096,2.07,2.45,boa
+2013,principal,principal,frequente,cor_raca,Branca,8750,750,25070000,36.2,35.1,37.3,7.5,0.46,6.6,8.5,0.06,boa,,2.67,0.075,2.52,2.81,boa
+2013,principal,principal,infrequente,cor_raca,Branca,15350,1220,44160000,63.8,62.7,64.9,7.5,0.33,6.8,8.1,0.04,boa,,2.59,0.057,2.48,2.7,boa
+2013,principal,principal,frequente,cor_raca,Preta,2140,240,5120000,38.5,36.3,40.8,9,0.97,7.3,11.1,0.11,boa,,2.83,0.151,2.54,3.13,boa
+2013,principal,principal,infrequente,cor_raca,Preta,3490,300,8170000,61.5,59.2,63.7,8.3,0.71,7,9.8,0.09,boa,,2.69,0.123,2.45,2.93,boa
+2013,principal,principal,frequente,cor_raca,Amarela,200,20,440000,32.1,25.8,39.3,7.2,2.24,3.8,13.1,0.31,imprecisa,,2.49,0.392,1.71,3.27,cautela
+2013,principal,principal,infrequente,cor_raca,Amarela,340,30,920000,67.9,60.7,74.2,8,2.15,4.7,13.4,0.27,imprecisa,,2.7,0.326,2.06,3.34,boa
+2013,principal,principal,frequente,cor_raca,Parda,11240,980,22660000,37.1,36,38.2,9.2,0.5,8.2,10.2,0.05,boa,,3.04,0.073,2.9,3.18,boa
+2013,principal,principal,infrequente,cor_raca,Parda,18280,1470,38420000,62.9,61.8,64,7.6,0.34,6.9,8.3,0.04,boa,,2.61,0.057,2.49,2.72,boa
+2013,principal,principal,frequente,cor_raca,Indígena,170,20,250000,40.8,32.7,49.5,7.7,2.83,3.6,15.6,0.37,imprecisa,,3.61,0.603,2.4,4.82,cautela
+2013,principal,principal,infrequente,cor_raca,Indígena,250,30,360000,59.2,50.5,67.3,7.8,2.81,3.7,15.5,0.36,imprecisa,,3.3,0.436,2.43,4.17,boa
+2013,principal,principal,frequente,regiao,Norte,5330,470,4670000,42.9,40.9,44.9,7.3,0.62,6.2,8.6,0.08,boa,,2.74,0.116,2.51,2.97,boa
+2013,principal,principal,infrequente,regiao,Norte,7210,480,6210000,57.1,55.1,59.1,5.1,0.39,4.4,6,0.08,boa,,2.15,0.077,2,2.3,boa
+2013,principal,principal,frequente,regiao,Nordeste,5950,560,12400000,32.2,30.8,33.6,8.5,0.63,7.3,9.8,0.07,boa,,3.16,0.101,2.96,3.36,boa
+2013,principal,principal,infrequente,regiao,Nordeste,12350,1050,26120000,67.8,66.4,69.2,7.7,0.37,7,8.5,0.05,boa,,2.75,0.062,2.63,2.87,boa
+2013,principal,principal,frequente,regiao,Sudeste,5650,500,25210000,39.4,38.1,40.8,8.3,0.56,7.2,9.4,0.07,boa,,2.59,0.091,2.42,2.77,boa
+2013,principal,principal,infrequente,regiao,Sudeste,8650,680,38710000,60.6,59.2,61.9,7.3,0.43,6.5,8.2,0.06,boa,,2.42,0.076,2.27,2.57,boa
+2013,principal,principal,frequente,regiao,Sul,2380,210,6750000,31.4,29.6,33.3,9.3,0.89,7.7,11.2,0.1,boa,,3.18,0.126,2.93,3.42,boa
+2013,principal,principal,infrequente,regiao,Sul,5170,490,14720000,68.6,66.7,70.4,8.9,0.63,7.8,10.2,0.07,boa,,3.02,0.101,2.82,3.21,boa
+2013,principal,principal,frequente,regiao,Centro-Oeste,3180,270,4510000,41.8,40.2,43.5,8,0.58,6.9,9.2,0.07,boa,,2.96,0.1,2.76,3.15,boa
+2013,principal,principal,infrequente,regiao,Centro-Oeste,4330,350,6270000,58.2,56.5,59.8,8.3,0.63,7.2,9.6,0.08,boa,,2.73,0.095,2.54,2.91,boa
+2013,principal,alternativo,frequente,total,Todos,28970,2590,69600000,47.8,47,48.6,8.4,0.3,7.8,9,0.04,boa,,2.84,0.048,2.75,2.94,boa
+2013,principal,alternativo,infrequente,total,Todos,31230,2460,75970000,52.2,51.4,53,7.4,0.26,6.9,7.9,0.04,boa,,2.56,0.044,2.47,2.65,boa
+2013,principal,alternativo,frequente,faixa_etaria,18 a 24 anos,3410,270,9840000,42.5,40.4,44.6,6.8,0.68,5.5,8.2,0.1,boa,,2.52,0.121,2.29,2.76,boa
+2013,principal,alternativo,infrequente,faixa_etaria,18 a 24 anos,4420,260,13340000,57.5,55.4,59.6,4.8,0.48,3.9,5.8,0.1,boa,,2.11,0.082,1.95,2.27,boa
+2013,principal,alternativo,frequente,faixa_etaria,25 a 39 anos,9600,830,20860000,45.1,43.9,46.3,6.9,0.41,6.1,7.7,0.06,boa,,2.57,0.069,2.43,2.7,boa
+2013,principal,alternativo,infrequente,faixa_etaria,25 a 39 anos,11170,810,25390000,54.9,53.7,56.1,6.7,0.4,5.9,7.5,0.06,boa,,2.33,0.064,2.21,2.46,boa
+2013,principal,alternativo,frequente,faixa_etaria,40 a 59 anos,10310,1020,25730000,51.6,50.5,52.8,10.1,0.56,9,11.2,0.06,boa,,3.14,0.086,2.97,3.31,boa
+2013,principal,alternativo,infrequente,faixa_etaria,40 a 59 anos,10120,860,24110000,48.4,47.2,49.5,8.3,0.45,7.4,9.2,0.05,boa,,2.77,0.08,2.61,2.92,boa
+2013,principal,alternativo,frequente,faixa_etaria,60 anos ou mais,5660,470,13160000,50.1,48.4,51.7,8.6,0.62,7.5,9.9,0.07,boa,,2.93,0.098,2.73,3.12,boa
+2013,principal,alternativo,infrequente,faixa_etaria,60 anos ou mais,5520,540,13120000,49.9,48.3,51.6,10,0.65,8.8,11.3,0.07,boa,,3.09,0.108,2.88,3.3,boa
+2013,principal,alternativo,frequente,sexo,Homem,9930,500,26770000,39,37.9,40.2,4.8,0.37,4.1,5.6,0.08,boa,,1.99,0.062,1.87,2.11,boa
+2013,principal,alternativo,infrequente,sexo,Homem,15990,760,41800000,61,59.8,62.1,4.6,0.28,4,5.1,0.06,boa,,1.93,0.052,1.83,2.03,boa
+2013,principal,alternativo,frequente,sexo,Mulher,19040,2090,42830000,55.6,54.6,56.6,10.6,0.41,9.8,11.4,0.04,boa,,3.37,0.063,3.25,3.5,boa
+2013,principal,alternativo,infrequente,sexo,Mulher,15240,1700,34180000,44.4,43.4,45.4,10.9,0.43,10.1,11.8,0.04,boa,,3.33,0.068,3.2,3.47,boa
+2013,principal,alternativo,frequente,faixa_renda,Até ¼ salário mínimo,2290,250,4200000,43.8,41.2,46.3,10.6,1.17,8.6,13.2,0.11,boa,,3.33,0.186,2.96,3.69,boa
+2013,principal,alternativo,infrequente,faixa_renda,Até ¼ salário mínimo,2760,270,5400000,56.2,53.7,58.8,9.9,0.99,8.1,12,0.1,boa,,3.02,0.177,2.67,3.37,boa
+2013,principal,alternativo,frequente,faixa_renda,Mais de ¼ até ½ salário mínimo,4300,490,9040000,45,43.2,46.8,10.4,0.81,8.9,12.1,0.08,boa,,3.31,0.123,3.07,3.55,boa
+2013,principal,alternativo,infrequente,faixa_renda,Mais de ¼ até ½ salário mínimo,4900,450,11060000,55,53.2,56.8,8.9,0.72,7.6,10.4,0.08,boa,,2.82,0.117,2.59,3.05,boa
+2013,principal,alternativo,frequente,faixa_renda,Mais de ½ até 1 salário mínimo,8480,810,20300000,47.6,46.2,48.9,9.4,0.54,8.3,10.5,0.06,boa,,3.1,0.083,2.93,3.26,boa
+2013,principal,alternativo,infrequente,faixa_renda,Mais de ½ até 1 salário mínimo,9030,810,22390000,52.4,51.1,53.8,8.2,0.47,7.3,9.2,0.06,boa,,2.79,0.079,2.63,2.94,boa
+2013,principal,alternativo,frequente,faixa_renda,Mais de 1 até 2 salários mínimos,7790,660,21130000,50.4,48.9,51.9,8.2,0.54,7.2,9.3,0.07,boa,,2.73,0.086,2.57,2.9,boa
+2013,principal,alternativo,infrequente,faixa_renda,Mais de 1 até 2 salários mínimos,7710,540,20810000,49.6,48.1,51.1,6.6,0.45,5.8,7.6,0.07,boa,,2.34,0.078,2.19,2.49,boa
+2013,principal,alternativo,frequente,faixa_renda,Mais de 2 até 3 salários mínimos,2670,170,6950000,51.1,48.8,53.3,6.2,0.81,4.8,8,0.13,boa,,2.28,0.122,2.04,2.52,boa
+2013,principal,alternativo,infrequente,faixa_renda,Mais de 2 até 3 salários mínimos,2670,170,6650000,48.9,46.7,51.2,6.2,0.76,4.9,7.9,0.12,boa,,2.27,0.12,2.04,2.51,boa
+2013,principal,alternativo,frequente,faixa_renda,Mais de 3 até 5 salários mínimos,1890,110,4610000,49.3,46.5,52.2,4.5,0.74,3.2,6.2,0.17,cautela,,2.08,0.134,1.81,2.34,boa
+2013,principal,alternativo,infrequente,faixa_renda,Mais de 3 até 5 salários mínimos,1960,110,4730000,50.7,47.8,53.5,5.8,0.84,4.3,7.7,0.15,boa,,2.3,0.143,2.02,2.58,boa
+2013,principal,alternativo,frequente,faixa_renda,Mais de 5 salários mínimos,1560,90,3380000,40.7,37.7,43.7,5,0.97,3.4,7.3,0.2,cautela,,2.32,0.175,1.98,2.67,boa
+2013,principal,alternativo,infrequente,faixa_renda,Mais de 5 salários mínimos,2200,110,4920000,59.3,56.3,62.3,4.2,0.69,3,5.7,0.16,cautela,,1.99,0.125,1.74,2.23,boa
+2013,principal,alternativo,frequente,escolaridade_grupo,Sem instrução e fundamental incompleto,10920,1150,25580000,45.1,44,46.2,10.8,0.53,9.8,11.9,0.05,boa,,3.38,0.08,3.22,3.53,boa
+2013,principal,alternativo,infrequente,escolaridade_grupo,Sem instrução e fundamental incompleto,13160,1250,31160000,54.9,53.8,56,9.7,0.46,8.9,10.7,0.05,boa,,3.03,0.073,2.88,3.17,boa
+2013,principal,alternativo,frequente,escolaridade_grupo,Fundamental completo e médio incompleto,4460,430,10660000,47.2,45.3,49,8.7,0.71,7.4,10.2,0.08,boa,,2.83,0.116,2.6,3.05,boa
+2013,principal,alternativo,infrequente,escolaridade_grupo,Fundamental completo e médio incompleto,4760,360,11930000,52.8,51,54.7,6.9,0.61,5.8,8.1,0.09,boa,,2.43,0.104,2.23,2.64,boa
+2013,principal,alternativo,frequente,escolaridade_grupo,Médio completo e superior incompleto,9750,760,24030000,50.3,49,51.7,6.5,0.39,5.8,7.3,0.06,boa,,2.46,0.065,2.33,2.59,boa
+2013,principal,alternativo,infrequente,escolaridade_grupo,Médio completo e superior incompleto,9400,620,23700000,49.7,48.3,51,5.5,0.37,4.8,6.2,0.07,boa,,2.15,0.062,2.03,2.27,boa
+2013,principal,alternativo,frequente,escolaridade_grupo,Superior completo,3840,260,9330000,50.4,48.1,52.7,6.2,0.76,4.9,7.9,0.12,boa,,2.38,0.125,2.14,2.62,boa
+2013,principal,alternativo,infrequente,escolaridade_grupo,Superior completo,3910,230,9180000,49.6,47.3,51.9,5.2,0.53,4.3,6.3,0.1,boa,,2.21,0.097,2.02,2.4,boa
+2013,principal,alternativo,frequente,cor_raca,Branca,11440,990,32990000,47.6,46.5,48.8,7.7,0.41,6.9,8.5,0.05,boa,,2.7,0.066,2.57,2.83,boa
+2013,principal,alternativo,infrequente,cor_raca,Branca,12670,980,36240000,52.4,51.2,53.5,7.3,0.36,6.6,8,0.05,boa,,2.54,0.061,2.42,2.66,boa
+2013,principal,alternativo,frequente,cor_raca,Preta,2650,290,6410000,48.2,45.8,50.6,9.5,0.88,7.9,11.3,0.09,boa,,2.92,0.148,2.63,3.21,boa
+2013,principal,alternativo,infrequente,cor_raca,Preta,2980,250,6890000,51.8,49.4,54.2,7.8,0.77,6.4,9.4,0.1,boa,,2.58,0.133,2.32,2.84,boa
+2013,principal,alternativo,frequente,cor_raca,Amarela,240,20,560000,41.3,34.1,48.8,5.7,1.75,3.1,10.4,0.3,imprecisa,,2.67,0.381,1.91,3.43,boa
+2013,principal,alternativo,infrequente,cor_raca,Amarela,290,30,800000,58.7,51.2,65.9,9.2,2.47,5.3,15.4,0.27,imprecisa,,2.6,0.344,1.92,3.29,boa
+2013,principal,alternativo,frequente,cor_raca,Parda,14420,1260,29310000,48,46.9,49.1,8.9,0.45,8.1,9.9,0.05,boa,,2.98,0.068,2.84,3.11,boa
+2013,principal,alternativo,infrequente,cor_raca,Parda,15090,1190,31760000,52,50.9,53.1,7.5,0.38,6.7,8.2,0.05,boa,,2.57,0.063,2.45,2.7,boa
+2013,principal,alternativo,frequente,cor_raca,Indígena,220,20,320000,53.3,45,61.5,9.7,3.42,4.7,18.9,0.35,imprecisa,,3.6,0.564,2.48,4.73,cautela
+2013,principal,alternativo,infrequente,cor_raca,Indígena,200,20,280000,46.7,38.5,55,5.5,1.83,2.8,10.6,0.33,imprecisa,,3.23,0.409,2.41,4.04,boa
+2013,principal,alternativo,frequente,regiao,Norte,6720,580,5940000,54.6,52.4,56.7,7,0.57,6,8.2,0.08,boa,,2.68,0.107,2.47,2.89,boa
+2013,principal,alternativo,infrequente,regiao,Norte,5810,360,4940000,45.4,43.3,47.6,4.9,0.46,4.1,5.9,0.09,boa,,2.07,0.084,1.91,2.24,boa
+2013,principal,alternativo,frequente,regiao,Nordeste,7860,730,16360000,42.5,41.1,43.9,8.6,0.52,7.6,9.6,0.06,boa,,3.11,0.084,2.95,3.28,boa
+2013,principal,alternativo,infrequente,regiao,Nordeste,10440,870,22150000,57.5,56.1,58.9,7.6,0.41,6.8,8.4,0.05,boa,,2.71,0.066,2.58,2.84,boa
+2013,principal,alternativo,frequente,regiao,Sudeste,6960,610,31490000,49.3,47.8,50.7,8.2,0.53,7.3,9.4,0.06,boa,,2.61,0.087,2.44,2.78,boa
+2013,principal,alternativo,infrequente,regiao,Sudeste,7340,580,32430000,50.7,49.3,52.2,7.1,0.46,6.2,8,0.06,boa,,2.37,0.081,2.21,2.53,boa
+2013,principal,alternativo,frequente,regiao,Sul,3400,330,10030000,46.7,44.9,48.6,9.4,0.7,8.1,10.9,0.07,boa,,3.15,0.105,2.95,3.36,boa
+2013,principal,alternativo,infrequente,regiao,Sul,4150,370,11440000,53.3,51.4,55.1,8.7,0.73,7.4,10.3,0.08,boa,,2.99,0.115,2.77,3.22,boa
+2013,principal,alternativo,frequente,regiao,Centro-Oeste,4020,340,5770000,53.5,51.9,55.2,8.2,0.56,7.1,9.4,0.07,boa,,2.96,0.096,2.77,3.15,boa
+2013,principal,alternativo,infrequente,regiao,Centro-Oeste,3490,280,5010000,46.5,44.8,48.1,8.2,0.7,6.9,9.7,0.09,boa,,2.66,0.104,2.46,2.87,boa
+2013,principal,alguma_vez,participa,total,Todos,42180,3680,102000000,70.1,69.3,70.8,8.1,0.24,7.7,8.6,0.03,boa,,2.83,0.04,2.75,2.91,boa
+2013,principal,alguma_vez,nao_participa,total,Todos,18020,1370,43570000,29.9,29.2,30.7,7.3,0.33,6.7,8,0.05,boa,,2.38,0.056,2.27,2.49,boa
+2013,principal,alguma_vez,participa,faixa_etaria,18 a 24 anos,5190,390,15230000,65.7,63.7,67.6,6.2,0.52,5.2,7.3,0.08,boa,,2.49,0.092,2.31,2.67,boa
+2013,principal,alguma_vez,nao_participa,faixa_etaria,18 a 24 anos,2640,140,7950000,34.3,32.4,36.3,4.6,0.59,3.5,5.9,0.13,boa,,1.9,0.104,1.69,2.1,boa
+2013,principal,alguma_vez,participa,faixa_etaria,25 a 39 anos,14450,1230,31870000,68.9,67.8,70,7.2,0.36,6.5,7.9,0.05,boa,,2.62,0.06,2.51,2.74,boa
+2013,principal,alguma_vez,nao_participa,faixa_etaria,25 a 39 anos,6320,410,14380000,31.1,30,32.2,5.8,0.47,5,6.8,0.08,boa,,2.03,0.075,1.88,2.18,boa
+2013,principal,alguma_vez,participa,faixa_etaria,40 a 59 anos,14740,1420,36440000,73.1,72.1,74.1,9.5,0.43,8.7,10.4,0.04,boa,,3.09,0.066,2.96,3.22,boa
+2013,principal,alguma_vez,nao_participa,faixa_etaria,40 a 59 anos,5700,460,13410000,26.9,25.9,27.9,8.3,0.63,7.2,9.6,0.08,boa,,2.59,0.106,2.39,2.8,boa
+2013,principal,alguma_vez,participa,faixa_etaria,60 anos ou mais,7810,640,18450000,70.2,68.7,71.6,8.6,0.57,7.5,9.8,0.07,boa,,2.95,0.086,2.78,3.12,boa
+2013,principal,alguma_vez,nao_participa,faixa_etaria,60 anos ou mais,3370,360,7830000,29.8,28.4,31.3,10.9,0.83,9.4,12.7,0.08,boa,,3.15,0.149,2.86,3.44,boa
+2013,principal,alguma_vez,participa,sexo,Homem,16140,780,43150000,62.9,61.8,64.1,4.5,0.27,4,5.1,0.06,boa,,2,0.049,1.9,2.09,boa
+2013,principal,alguma_vez,nao_participa,sexo,Homem,9780,490,25420000,37.1,35.9,38.2,4.9,0.37,4.2,5.6,0.08,boa,,1.88,0.067,1.75,2.02,boa
+2013,principal,alguma_vez,participa,sexo,Mulher,26040,2900,58850000,76.4,75.6,77.2,10.8,0.35,10.1,11.5,0.03,boa,,3.44,0.054,3.34,3.55,boa
+2013,principal,alguma_vez,nao_participa,sexo,Mulher,8240,880,18160000,23.6,22.8,24.4,10.7,0.56,9.6,11.8,0.05,boa,,3.08,0.088,2.9,3.25,boa
+2013,principal,alguma_vez,participa,faixa_renda,Até ¼ salário mínimo,3470,380,6670000,69.5,67.3,71.7,10.4,0.99,8.6,12.5,0.09,boa,,3.4,0.163,3.09,3.72,boa
+2013,principal,alguma_vez,nao_participa,faixa_renda,Até ¼ salário mínimo,1570,140,2920000,30.5,28.3,32.7,9.8,1.33,7.5,12.7,0.14,boa,,2.59,0.207,2.18,3,boa
+2013,principal,alguma_vez,participa,faixa_renda,Mais de ¼ até ½ salário mínimo,6530,700,14090000,70.1,68.4,71.8,9.6,0.64,8.4,10.9,0.07,boa,,3.16,0.099,2.96,3.35,boa
+2013,principal,alguma_vez,nao_participa,faixa_renda,Mais de ¼ até ½ salário mínimo,2670,240,6010000,29.9,28.2,31.6,9.6,1.04,7.8,11.9,0.11,boa,,2.77,0.168,2.44,3.1,boa
+2013,principal,alguma_vez,participa,faixa_renda,Mais de ½ até 1 salário mínimo,12410,1160,30280000,70.9,69.7,72.2,8.9,0.42,8.1,9.7,0.05,boa,,3.05,0.071,2.91,3.19,boa
+2013,principal,alguma_vez,nao_participa,faixa_renda,Mais de ½ até 1 salário mínimo,5100,460,12400000,29.1,27.8,30.3,8.5,0.63,7.3,9.8,0.07,boa,,2.66,0.1,2.47,2.86,boa
+2013,principal,alguma_vez,participa,faixa_renda,Mais de 1 até 2 salários mínimos,11000,890,29670000,70.7,69.4,72,7.9,0.44,7.1,8.8,0.06,boa,,2.68,0.067,2.55,2.81,boa
+2013,principal,alguma_vez,nao_participa,faixa_renda,Mais de 1 até 2 salários mínimos,4500,320,12270000,29.3,28,30.6,6.2,0.58,5.2,7.5,0.09,boa,,2.2,0.106,1.99,2.4,boa
+2013,principal,alguma_vez,participa,faixa_renda,Mais de 2 até 3 salários mínimos,3750,250,9630000,70.8,68.7,72.9,6.5,0.74,5.2,8.1,0.11,boa,,2.38,0.11,2.16,2.6,boa
+2013,principal,alguma_vez,nao_participa,faixa_renda,Mais de 2 até 3 salários mínimos,1590,90,3970000,29.2,27.1,31.3,5.5,0.81,4.1,7.3,0.15,boa,,2.02,0.133,1.76,2.28,boa
+2013,principal,alguma_vez,participa,faixa_renda,Mais de 3 até 5 salários mínimos,2660,160,6470000,69.3,66.6,71.8,5.6,0.74,4.3,7.2,0.13,boa,,2.31,0.127,2.06,2.56,boa
+2013,principal,alguma_vez,nao_participa,faixa_renda,Mais de 3 até 5 salários mínimos,1190,60,2870000,30.7,28.2,33.4,4.2,0.73,2.9,5.9,0.18,cautela,,1.91,0.142,1.63,2.19,boa
+2013,principal,alguma_vez,participa,faixa_renda,Mais de 5 salários mínimos,2360,140,5170000,62.3,59.3,65.3,4.2,0.64,3.1,5.6,0.15,cautela,,2.25,0.131,2,2.51,boa
+2013,principal,alguma_vez,nao_participa,faixa_renda,Mais de 5 salários mínimos,1400,60,3130000,37.7,34.7,40.7,5,1,3.4,7.4,0.2,cautela,,1.91,0.168,1.58,2.24,boa
+2013,principal,alguma_vez,participa,escolaridade_grupo,Sem instrução e fundamental incompleto,16680,1700,39760000,70.1,69,71.1,10.4,0.41,9.6,11.2,0.04,boa,,3.31,0.064,3.18,3.43,boa
+2013,principal,alguma_vez,nao_participa,escolaridade_grupo,Sem instrução e fundamental incompleto,7400,700,16980000,29.9,28.9,31,9.9,0.61,8.8,11.2,0.06,boa,,2.9,0.096,2.71,3.09,boa
+2013,principal,alguma_vez,participa,escolaridade_grupo,Fundamental completo e médio incompleto,6420,580,15560000,68.9,67.2,70.6,8.3,0.6,7.2,9.5,0.07,boa,,2.78,0.103,2.58,2.98,boa
+2013,principal,alguma_vez,nao_participa,escolaridade_grupo,Fundamental completo e médio incompleto,2800,200,7020000,31.1,29.4,32.8,6.5,0.72,5.3,8.1,0.11,boa,,2.27,0.133,2.01,2.53,boa
+2013,principal,alguma_vez,participa,escolaridade_grupo,Médio completo e superior incompleto,13670,1030,33740000,70.7,69.5,71.8,6.2,0.33,5.6,6.9,0.05,boa,,2.45,0.055,2.34,2.55,boa
+2013,principal,alguma_vez,nao_participa,escolaridade_grupo,Médio completo e superior incompleto,5480,350,13990000,29.3,28.2,30.5,5.5,0.49,4.6,6.5,0.09,boa,,1.97,0.084,1.8,2.13,boa
+2013,principal,alguma_vez,participa,escolaridade_grupo,Superior completo,5410,360,12930000,69.9,68,71.7,6.1,0.6,5.1,7.4,0.1,boa,,2.43,0.098,2.24,2.62,boa
+2013,principal,alguma_vez,nao_participa,escolaridade_grupo,Superior completo,2340,120,5580000,30.1,28.3,32,4.8,0.65,3.6,6.2,0.14,boa,,1.98,0.119,1.75,2.21,boa
+2013,principal,alguma_vez,participa,cor_raca,Branca,16570,1400,47890000,69.2,68.1,70.2,7.7,0.33,7.1,8.4,0.04,boa,,2.75,0.055,2.64,2.86,boa
+2013,principal,alguma_vez,nao_participa,cor_raca,Branca,7530,570,21340000,30.8,29.8,31.9,6.9,0.44,6.1,7.9,0.06,boa,,2.32,0.074,2.18,2.47,boa
+2013,principal,alguma_vez,participa,cor_raca,Preta,3820,400,9010000,67.7,65.5,69.9,8.9,0.72,7.6,10.4,0.08,boa,,2.86,0.123,2.62,3.1,boa
+2013,principal,alguma_vez,nao_participa,cor_raca,Preta,1810,140,4290000,32.3,30.1,34.5,7.9,1.03,6.1,10.2,0.13,boa,,2.5,0.173,2.16,2.84,boa
+2013,principal,alguma_vez,participa,cor_raca,Amarela,370,30,900000,66.2,59.1,72.6,5.7,1.36,3.5,9.1,0.24,cautela,,2.51,0.286,1.94,3.07,boa
+2013,principal,alguma_vez,nao_participa,cor_raca,Amarela,170,20,460000,33.8,27.4,40.9,11.8,3.89,5.9,22,0.33,imprecisa,,2.87,0.526,1.82,3.93,cautela
+2013,principal,alguma_vez,participa,cor_raca,Parda,21120,1810,43730000,71.6,70.6,72.6,8.5,0.35,7.8,9.2,0.04,boa,,2.91,0.055,2.81,3.02,boa
+2013,principal,alguma_vez,nao_participa,cor_raca,Parda,8400,640,17350000,28.4,27.4,29.4,7.4,0.5,6.5,8.4,0.07,boa,,2.4,0.084,2.23,2.56,boa
+2013,principal,alguma_vez,participa,cor_raca,Indígena,300,30,470000,76.9,69.7,82.8,7.7,2.43,4,14.1,0.32,imprecisa,,3.41,0.423,2.57,4.25,boa
+2013,principal,alguma_vez,nao_participa,cor_raca,Indígena,110,10,140000,23.1,17.2,30.3,8,3.38,3.3,18.1,0.42,imprecisa,,3.5,0.657,2.16,4.84,cautela
+2013,principal,alguma_vez,participa,regiao,Norte,9240,770,8120000,74.7,72.8,76.4,6.5,0.46,5.6,7.5,0.07,boa,,2.55,0.089,2.38,2.73,boa
+2013,principal,alguma_vez,nao_participa,regiao,Norte,3300,170,2760000,25.3,23.6,27.2,4.8,0.6,3.8,6.1,0.12,boa,,1.97,0.115,1.74,2.2,boa
+2013,principal,alguma_vez,participa,regiao,Nordeste,12760,1130,27250000,70.8,69.6,71.9,7.9,0.37,7.2,8.6,0.05,boa,,2.95,0.063,2.83,3.07,boa
+2013,principal,alguma_vez,nao_participa,regiao,Nordeste,5550,470,11260000,29.2,28.1,30.4,8.2,0.61,7.1,9.5,0.07,boa,,2.71,0.094,2.53,2.9,boa
+2013,principal,alguma_vez,participa,regiao,Sudeste,9470,800,42940000,67.2,65.8,68.5,8.1,0.45,7.2,9,0.06,boa,,2.64,0.075,2.49,2.79,boa
+2013,principal,alguma_vez,nao_participa,regiao,Sudeste,4820,380,20980000,32.8,31.5,34.2,6.8,0.54,5.8,8,0.08,boa,,2.17,0.094,1.99,2.36,boa
+2013,principal,alguma_vez,participa,regiao,Sul,5190,490,15780000,73.5,71.9,75,9.3,0.63,8.2,10.6,0.07,boa,,3.21,0.102,3,3.41,boa
+2013,principal,alguma_vez,nao_participa,regiao,Sul,2360,200,5700000,26.5,25,28.1,8.3,0.84,6.8,10.1,0.1,boa,,2.68,0.142,2.4,2.96,boa
+2013,principal,alguma_vez,participa,regiao,Centro-Oeste,5520,480,7910000,73.3,71.8,74.8,8.5,0.51,7.5,9.5,0.06,boa,,2.98,0.088,2.81,3.16,boa
+2013,principal,alguma_vez,nao_participa,regiao,Centro-Oeste,2000,140,2880000,26.7,25.2,28.2,7.4,0.8,6,9.1,0.11,boa,,2.38,0.124,2.14,2.62,boa
+2013,principal,seis_categorias,Mais de uma vez por semana,total,Todos,9540,970,22170000,15.2,14.7,15.8,9.5,0.53,8.5,10.5,0.06,boa,,3.1,0.081,2.94,3.26,boa
+2013,principal,seis_categorias,Uma vez por semana,total,Todos,12950,1030,31370000,21.6,20.9,22.2,7.6,0.41,6.8,8.4,0.05,boa,,2.66,0.065,2.53,2.79,boa
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,total,Todos,6480,590,16060000,11,10.6,11.5,8.5,0.56,7.4,9.6,0.07,boa,,2.84,0.089,2.67,3.02,boa
+2013,principal,seis_categorias,Algumas vezes no ano,total,Todos,10940,910,27230000,18.7,18.1,19.3,7.6,0.45,6.7,8.5,0.06,boa,,2.8,0.071,2.67,2.94,boa
+2013,principal,seis_categorias,Uma vez no ano,total,Todos,2270,180,5170000,3.5,3.3,3.8,7.6,0.92,6,9.6,0.12,boa,,2.8,0.153,2.5,3.1,boa
+2013,principal,seis_categorias,Nenhuma vez,total,Todos,18020,1370,43570000,29.9,29.2,30.7,7.3,0.33,6.7,8,0.05,boa,,2.38,0.056,2.27,2.49,boa
+2013,principal,seis_categorias,Mais de uma vez por semana,faixa_etaria,18 a 24 anos,1020,100,2710000,11.7,10.6,12.9,7.4,1.08,5.6,9.9,0.15,boa,,2.88,0.2,2.49,3.27,boa
+2013,principal,seis_categorias,Uma vez por semana,faixa_etaria,18 a 24 anos,1590,110,4640000,20,18.4,21.7,6.6,1.09,4.7,9,0.17,cautela,,2.28,0.167,1.95,2.61,boa
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,faixa_etaria,18 a 24 anos,800,60,2490000,10.7,9.5,12.1,6.4,1.38,4.2,9.7,0.22,cautela,,2.59,0.278,2.04,3.13,boa
+2013,principal,seis_categorias,Algumas vezes no ano,faixa_etaria,18 a 24 anos,1450,100,4490000,19.4,17.7,21.2,5.1,0.91,3.6,7.2,0.18,cautela,,2.46,0.148,2.16,2.75,boa
+2013,principal,seis_categorias,Uma vez no ano,faixa_etaria,18 a 24 anos,330,20,900000,3.9,3.2,4.7,4.8,1.58,2.5,9.1,0.33,imprecisa,,2.25,0.241,1.77,2.73,boa
+2013,principal,seis_categorias,Nenhuma vez,faixa_etaria,18 a 24 anos,2640,140,7950000,34.3,32.4,36.3,4.6,0.59,3.5,5.9,0.13,boa,,1.9,0.104,1.69,2.1,boa
+2013,principal,seis_categorias,Mais de uma vez por semana,faixa_etaria,25 a 39 anos,3160,310,6760000,14.6,13.8,15.5,7.7,0.76,6.4,9.4,0.1,boa,,2.8,0.132,2.55,3.06,boa
+2013,principal,seis_categorias,Uma vez por semana,faixa_etaria,25 a 39 anos,4300,350,9390000,20.3,19.3,21.3,6.8,0.63,5.7,8.2,0.09,boa,,2.5,0.097,2.3,2.69,boa
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,faixa_etaria,25 a 39 anos,2140,160,4720000,10.2,9.5,10.9,5.8,0.64,4.7,7.2,0.11,boa,,2.38,0.115,2.16,2.61,boa
+2013,principal,seis_categorias,Algumas vezes no ano,faixa_etaria,25 a 39 anos,4040,330,9350000,20.2,19.3,21.2,7.9,0.77,6.5,9.6,0.1,boa,,2.77,0.119,2.53,3,boa
+2013,principal,seis_categorias,Uma vez no ano,faixa_etaria,25 a 39 anos,820,70,1670000,3.6,3.2,4,6.5,1.13,4.6,9.2,0.17,cautela,,2.49,0.195,2.11,2.88,boa
+2013,principal,seis_categorias,Nenhuma vez,faixa_etaria,25 a 39 anos,6320,410,14380000,31.1,30,32.2,5.8,0.47,5,6.8,0.08,boa,,2.03,0.075,1.88,2.18,boa
+2013,principal,seis_categorias,Mais de uma vez por semana,faixa_etaria,40 a 59 anos,3500,390,8530000,17.1,16.2,18.1,11.5,1.02,9.6,13.6,0.09,boa,,3.46,0.143,3.18,3.74,boa
+2013,principal,seis_categorias,Uma vez por semana,faixa_etaria,40 a 59 anos,4500,380,11460000,23,22,24.1,8.7,0.78,7.2,10.3,0.09,boa,,2.85,0.126,2.61,3.1,boa
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,faixa_etaria,40 a 59 anos,2310,240,5740000,11.5,10.8,12.3,10.9,1.09,8.9,13.2,0.1,boa,,3.24,0.156,2.94,3.55,boa
+2013,principal,seis_categorias,Algumas vezes no ano,faixa_etaria,40 a 59 anos,3680,330,8990000,18,17.1,19,8,0.68,6.7,9.4,0.09,boa,,2.96,0.116,2.73,3.19,boa
+2013,principal,seis_categorias,Uma vez no ano,faixa_etaria,40 a 59 anos,740,60,1720000,3.4,3,3.9,9.5,1.92,6.3,14,0.2,cautela,,3.09,0.34,2.42,3.76,boa
+2013,principal,seis_categorias,Nenhuma vez,faixa_etaria,40 a 59 anos,5700,460,13410000,26.9,25.9,27.9,8.3,0.63,7.2,9.6,0.08,boa,,2.59,0.106,2.39,2.8,boa
+2013,principal,seis_categorias,Mais de uma vez por semana,faixa_etaria,60 anos ou mais,1860,160,4170000,15.9,14.7,17.1,9.5,1.09,7.5,11.8,0.12,boa,,3,0.169,2.66,3.33,boa
+2013,principal,seis_categorias,Uma vez por semana,faixa_etaria,60 anos ou mais,2560,190,5880000,22.4,21.1,23.8,7.4,0.84,5.9,9.3,0.11,boa,,2.84,0.129,2.59,3.09,boa
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,faixa_etaria,60 anos ou mais,1230,120,3110000,11.8,10.8,13,9.7,1.39,7.3,12.8,0.14,boa,,3,0.211,2.59,3.41,boa
+2013,principal,seis_categorias,Algumas vezes no ano,faixa_etaria,60 anos ou mais,1770,140,4410000,16.8,15.6,18,8.4,1.17,6.4,11,0.14,boa,,2.92,0.18,2.57,3.27,boa
+2013,principal,seis_categorias,Uma vez no ano,faixa_etaria,60 anos ou mais,380,30,880000,3.4,2.8,4,8.9,2.85,4.6,16.4,0.32,imprecisa,,3.39,0.404,2.59,4.19,boa
+2013,principal,seis_categorias,Nenhuma vez,faixa_etaria,60 anos ou mais,3370,360,7830000,29.8,28.4,31.3,10.9,0.83,9.4,12.7,0.08,boa,,3.15,0.149,2.86,3.44,boa
+2013,principal,seis_categorias,Mais de uma vez por semana,sexo,Homem,2970,190,7780000,11.4,10.7,12.1,5.1,0.64,4,6.5,0.13,boa,,2.12,0.108,1.91,2.33,boa
+2013,principal,seis_categorias,Uma vez por semana,sexo,Homem,4370,180,11940000,17.4,16.6,18.3,4.5,0.62,3.5,5.9,0.14,boa,,1.87,0.097,1.68,2.06,boa
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,sexo,Homem,2600,130,7050000,10.3,9.7,10.9,4.9,0.65,3.8,6.3,0.13,boa,,2.06,0.118,1.83,2.29,boa
+2013,principal,seis_categorias,Algumas vezes no ano,sexo,Homem,5020,230,13390000,19.5,18.7,20.4,4,0.47,3.2,5,0.12,boa,,2,0.086,1.84,2.17,boa
+2013,principal,seis_categorias,Uma vez no ano,sexo,Homem,1190,50,2990000,4.4,3.9,4.8,4.5,1.08,2.8,7.2,0.24,cautela,,1.98,0.184,1.62,2.34,boa
+2013,principal,seis_categorias,Nenhuma vez,sexo,Homem,9780,490,25420000,37.1,35.9,38.2,4.9,0.37,4.2,5.6,0.08,boa,,1.88,0.067,1.75,2.02,boa
+2013,principal,seis_categorias,Mais de uma vez por semana,sexo,Mulher,6570,780,14390000,18.7,17.9,19.5,11.8,0.73,10.4,13.3,0.06,boa,,3.63,0.108,3.42,3.84,boa
+2013,principal,seis_categorias,Uma vez por semana,sexo,Mulher,8580,850,19430000,25.2,24.4,26.1,9.4,0.53,8.4,10.5,0.06,boa,,3.14,0.083,2.98,3.31,boa
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,sexo,Mulher,3880,450,9010000,11.7,11.1,12.3,11.3,0.86,9.7,13.1,0.08,boa,,3.45,0.131,3.2,3.71,boa
+2013,principal,seis_categorias,Algumas vezes no ano,sexo,Mulher,5920,680,13850000,18,17.2,18.8,11,0.69,9.7,12.4,0.06,boa,,3.58,0.105,3.37,3.78,boa
+2013,principal,seis_categorias,Uma vez no ano,sexo,Mulher,1080,130,2170000,2.8,2.6,3.1,11.9,1.61,9.1,15.4,0.14,boa,,3.93,0.259,3.42,4.44,boa
+2013,principal,seis_categorias,Nenhuma vez,sexo,Mulher,8240,880,18160000,23.6,22.8,24.4,10.7,0.56,9.6,11.8,0.05,boa,,3.08,0.088,2.9,3.25,boa
+2013,principal,seis_categorias,Mais de uma vez por semana,faixa_renda,Até ¼ salário mínimo,780,100,1480000,15.4,13.6,17.4,9.4,1.99,6.2,14.1,0.21,cautela,,3.29,0.292,2.72,3.87,boa
+2013,principal,seis_categorias,Uma vez por semana,faixa_renda,Até ¼ salário mínimo,1000,100,1770000,18.5,16.5,20.6,10.3,1.65,7.5,14,0.16,cautela,,3.25,0.26,2.74,3.76,boa
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,faixa_renda,Até ¼ salário mínimo,510,60,950000,9.9,8.6,11.3,13.2,2.73,8.6,19.5,0.21,cautela,,3.54,0.456,2.64,4.44,boa
+2013,principal,seis_categorias,Algumas vezes no ano,faixa_renda,Até ¼ salário mínimo,920,100,1980000,20.7,18.7,22.8,11.2,1.86,8,15.4,0.17,cautela,,3.82,0.325,3.18,4.46,boa
+2013,principal,seis_categorias,Uma vez no ano,faixa_renda,Até ¼ salário mínimo,260,20,490000,5.1,4.3,6.2,5.4,1.44,3.1,9.1,0.27,imprecisa,,2.39,0.363,1.67,3.12,cautela
+2013,principal,seis_categorias,Nenhuma vez,faixa_renda,Até ¼ salário mínimo,1570,140,2920000,30.5,28.3,32.7,9.8,1.33,7.5,12.7,0.14,boa,,2.59,0.207,2.18,3,boa
+2013,principal,seis_categorias,Mais de uma vez por semana,faixa_renda,Mais de ¼ até ½ salário mínimo,1590,210,3270000,16.3,14.9,17.7,11,1.21,8.8,13.6,0.11,boa,,3.42,0.191,3.05,3.8,boa
+2013,principal,seis_categorias,Uma vez por semana,faixa_renda,Mais de ¼ até ½ salário mínimo,1740,180,3620000,18,16.6,19.5,10.2,1.42,7.8,13.4,0.14,boa,,3.24,0.23,2.79,3.69,boa
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,faixa_renda,Mais de ¼ até ½ salário mínimo,970,100,2150000,10.7,9.7,11.8,9.8,1.44,7.4,13.1,0.15,boa,,3.26,0.202,2.87,3.66,boa
+2013,principal,seis_categorias,Algumas vezes no ano,faixa_renda,Mais de ¼ até ½ salário mínimo,1790,170,4070000,20.3,18.8,21.8,8.6,1.1,6.6,11,0.13,boa,,2.92,0.176,2.58,3.27,boa
+2013,principal,seis_categorias,Uma vez no ano,faixa_renda,Mais de ¼ até ½ salário mínimo,440,40,980000,4.9,4.2,5.7,5.8,1.44,3.6,9.4,0.25,cautela,,2.73,0.291,2.15,3.3,boa
+2013,principal,seis_categorias,Nenhuma vez,faixa_renda,Mais de ¼ até ½ salário mínimo,2670,240,6010000,29.9,28.2,31.6,9.6,1.04,7.8,11.9,0.11,boa,,2.77,0.168,2.44,3.1,boa
+2013,principal,seis_categorias,Mais de uma vez por semana,faixa_renda,Mais de ½ até 1 salário mínimo,2970,320,6970000,16.3,15.4,17.3,10.3,0.96,8.6,12.4,0.09,boa,,3.34,0.136,3.08,3.61,boa
+2013,principal,seis_categorias,Uma vez por semana,faixa_renda,Mais de ½ até 1 salário mínimo,3630,310,8550000,20,19,21.1,9,0.84,7.4,10.8,0.09,boa,,3.05,0.12,2.81,3.28,boa
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,faixa_renda,Mais de ½ até 1 salário mínimo,1880,180,4790000,11.2,10.4,12.1,8.7,1.01,6.9,10.8,0.12,boa,,2.83,0.179,2.48,3.18,boa
+2013,principal,seis_categorias,Algumas vezes no ano,faixa_renda,Mais de ½ até 1 salário mínimo,3240,300,8370000,19.6,18.4,20.8,7.9,0.78,6.5,9.6,0.1,boa,,2.97,0.133,2.7,3.23,boa
+2013,principal,seis_categorias,Uma vez no ano,faixa_renda,Mais de ½ até 1 salário mínimo,690,60,1620000,3.8,3.3,4.3,7.8,1.72,5,11.9,0.22,cautela,,2.82,0.295,2.24,3.4,boa
+2013,principal,seis_categorias,Nenhuma vez,faixa_renda,Mais de ½ até 1 salário mínimo,5100,460,12400000,29.1,27.8,30.3,8.5,0.63,7.3,9.8,0.07,boa,,2.66,0.1,2.47,2.86,boa
+2013,principal,seis_categorias,Mais de uma vez por semana,faixa_renda,Mais de 1 até 2 salários mínimos,2520,250,6690000,16,14.9,17,10.2,1.06,8.3,12.5,0.1,boa,,3.12,0.165,2.8,3.44,boa
+2013,principal,seis_categorias,Uma vez por semana,faixa_renda,Mais de 1 até 2 salários mínimos,3460,260,9610000,22.9,21.8,24.1,7.1,0.7,5.8,8.6,0.1,boa,,2.43,0.113,2.21,2.65,boa
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,faixa_renda,Mais de 1 até 2 salários mínimos,1810,150,4820000,11.5,10.7,12.3,7.8,1.05,6,10.1,0.13,boa,,2.81,0.144,2.52,3.09,boa
+2013,principal,seis_categorias,Algumas vezes no ano,faixa_renda,Mais de 1 até 2 salários mínimos,2690,180,7230000,17.2,16.2,18.4,6.5,0.78,5.1,8.2,0.12,boa,,2.45,0.116,2.22,2.68,boa
+2013,principal,seis_categorias,Uma vez no ano,faixa_renda,Mais de 1 até 2 salários mínimos,520,40,1310000,3.1,2.7,3.6,10.9,2.29,7.1,16.3,0.21,cautela,,3.07,0.35,2.38,3.76,boa
+2013,principal,seis_categorias,Nenhuma vez,faixa_renda,Mais de 1 até 2 salários mínimos,4500,320,12270000,29.3,28,30.6,6.2,0.58,5.2,7.5,0.09,boa,,2.2,0.106,1.99,2.4,boa
+2013,principal,seis_categorias,Mais de uma vez por semana,faixa_renda,Mais de 2 até 3 salários mínimos,790,50,1920000,14.1,12.6,15.8,4.1,0.85,2.8,6.2,0.2,cautela,,2.14,0.17,1.8,2.47,boa
+2013,principal,seis_categorias,Uma vez por semana,faixa_renda,Mais de 2 até 3 salários mínimos,1280,80,3500000,25.7,23.7,27.9,6.7,1.39,4.4,10,0.21,cautela,,2.26,0.202,1.87,2.66,boa
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,faixa_renda,Mais de 2 até 3 salários mínimos,600,40,1520000,11.2,9.9,12.7,7.7,1.55,5.2,11.4,0.2,cautela,,2.5,0.277,1.96,3.05,boa
+2013,principal,seis_categorias,Algumas vezes no ano,faixa_renda,Mais de 2 até 3 salários mínimos,920,70,2330000,17.2,15.6,18.9,7.1,1.54,4.6,10.8,0.22,cautela,,2.53,0.239,2.06,3,boa
+2013,principal,seis_categorias,Uma vez no ano,faixa_renda,Mais de 2 até 3 salários mínimos,160,10,350000,2.6,2,3.4,9,4.85,2.9,24.7,0.54,imprecisa,,3.36,0.677,1.99,4.73,cautela
+2013,principal,seis_categorias,Nenhuma vez,faixa_renda,Mais de 2 até 3 salários mínimos,1590,90,3970000,29.2,27.1,31.3,5.5,0.81,4.1,7.3,0.15,boa,,2.02,0.133,1.76,2.28,boa
+2013,principal,seis_categorias,Mais de uma vez por semana,faixa_renda,Mais de 3 até 5 salários mínimos,520,30,1070000,11.4,9.8,13.2,7.3,2.34,3.8,13.4,0.32,imprecisa,,2.66,0.36,1.95,3.37,boa
+2013,principal,seis_categorias,Uma vez por semana,faixa_renda,Mais de 3 até 5 salários mínimos,1000,50,2560000,27.4,24.8,30.1,3.2,0.69,2.1,4.9,0.21,cautela,,1.88,0.156,1.57,2.18,boa
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,faixa_renda,Mais de 3 até 5 salários mínimos,370,20,980000,10.5,8.7,12.7,4.7,1.39,2.6,8.3,0.29,imprecisa,,1.96,0.25,1.47,2.46,boa
+2013,principal,seis_categorias,Algumas vezes no ano,faixa_renda,Mais de 3 até 5 salários mínimos,670,50,1640000,17.6,15.5,19.8,8.9,2.04,5.6,13.8,0.23,cautela,,3.04,0.293,2.47,3.62,boa
+2013,principal,seis_categorias,Uma vez no ano,faixa_renda,Mais de 3 até 5 salários mínimos,110,,220000,2.4,1.7,3.3,3.4,1.92,1,10.5,0.57,imprecisa,,1.83,0.429,0.95,2.71,cautela
+2013,principal,seis_categorias,Nenhuma vez,faixa_renda,Mais de 3 até 5 salários mínimos,1190,60,2870000,30.7,28.2,33.4,4.2,0.73,2.9,5.9,0.18,cautela,,1.91,0.142,1.63,2.19,boa
+2013,principal,seis_categorias,Mais de uma vez por semana,faixa_renda,Mais de 5 salários mínimos,370,20,770000,9.3,7.9,10.8,4.9,1.54,2.6,9,0.31,imprecisa,,2.02,0.268,1.49,2.55,boa
+2013,principal,seis_categorias,Uma vez por semana,faixa_renda,Mais de 5 salários mínimos,850,40,1760000,21.2,19,23.6,3.4,0.91,2,5.7,0.27,cautela,,2.18,0.193,1.8,2.55,boa
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,faixa_renda,Mais de 5 salários mínimos,340,30,850000,10.2,8.6,12.1,8.3,3.01,3.9,16.5,0.36,imprecisa,,2.9,0.52,1.87,3.93,cautela
+2013,principal,seis_categorias,Algumas vezes no ano,faixa_renda,Mais de 5 salários mínimos,700,40,1590000,19.2,17.1,21.4,2.8,0.67,1.7,4.5,0.24,cautela,,2.1,0.168,1.77,2.43,boa
+2013,principal,seis_categorias,Uma vez no ano,faixa_renda,Mais de 5 salários mínimos,100,,200000,2.4,1.7,3.3,1.6,0.81,0.6,4.5,0.5,imprecisa,,2.32,0.406,1.49,3.15,cautela
+2013,principal,seis_categorias,Nenhuma vez,faixa_renda,Mais de 5 salários mínimos,1400,60,3130000,37.7,34.7,40.7,5,1,3.4,7.4,0.2,cautela,,1.91,0.168,1.58,2.24,boa
+2013,principal,seis_categorias,Mais de uma vez por semana,escolaridade_grupo,Sem instrução e fundamental incompleto,3690,450,8570000,15.1,14.2,16,12,0.96,10.3,14.1,0.08,boa,,3.51,0.137,3.24,3.78,boa
+2013,principal,seis_categorias,Uma vez por semana,escolaridade_grupo,Sem instrução e fundamental incompleto,4590,430,10740000,18.9,18.1,19.8,9.6,0.75,8.3,11.2,0.08,boa,,3.31,0.113,3.09,3.53,boa
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,escolaridade_grupo,Sem instrução e fundamental incompleto,2640,270,6270000,11.1,10.4,11.8,11.1,1.07,9.2,13.4,0.1,boa,,3.31,0.155,3.01,3.61,boa
+2013,principal,seis_categorias,Algumas vezes no ano,escolaridade_grupo,Sem instrução e fundamental incompleto,4680,450,11730000,20.7,19.8,21.6,9.2,0.73,7.8,10.7,0.08,boa,,3.13,0.116,2.9,3.36,boa
+2013,principal,seis_categorias,Uma vez no ano,escolaridade_grupo,Sem instrução e fundamental incompleto,1080,100,2450000,4.3,3.9,4.8,11.4,1.74,8.4,15.3,0.15,cautela,,3.43,0.279,2.88,3.98,boa
+2013,principal,seis_categorias,Nenhuma vez,escolaridade_grupo,Sem instrução e fundamental incompleto,7400,700,16980000,29.9,28.9,31,9.9,0.61,8.8,11.2,0.06,boa,,2.9,0.096,2.71,3.09,boa
+2013,principal,seis_categorias,Mais de uma vez por semana,escolaridade_grupo,Fundamental completo e médio incompleto,1540,170,3570000,15.8,14.5,17.2,11.2,1.36,8.8,14.1,0.12,boa,,3.29,0.203,2.89,3.69,boa
+2013,principal,seis_categorias,Uma vez por semana,escolaridade_grupo,Fundamental completo e médio incompleto,1890,160,4510000,20,18.5,21.5,6.8,0.96,5.1,8.9,0.14,boa,,2.52,0.172,2.18,2.86,boa
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,escolaridade_grupo,Fundamental completo e médio incompleto,1020,100,2580000,11.4,10.3,12.6,8.6,1.64,5.9,12.4,0.19,cautela,,2.73,0.273,2.19,3.26,boa
+2013,principal,seis_categorias,Algumas vezes no ano,escolaridade_grupo,Fundamental completo e médio incompleto,1600,130,4070000,18,16.7,19.5,8,1.27,5.8,10.9,0.16,cautela,,2.7,0.193,2.32,3.08,boa
+2013,principal,seis_categorias,Uma vez no ano,escolaridade_grupo,Fundamental completo e médio incompleto,350,30,840000,3.7,3.1,4.5,4.1,1.01,2.5,6.7,0.24,imprecisa,,2.52,0.286,1.95,3.09,boa
+2013,principal,seis_categorias,Nenhuma vez,escolaridade_grupo,Fundamental completo e médio incompleto,2800,200,7020000,31.1,29.4,32.8,6.5,0.72,5.3,8.1,0.11,boa,,2.27,0.133,2.01,2.53,boa
+2013,principal,seis_categorias,Mais de uma vez por semana,escolaridade_grupo,Médio completo e superior incompleto,3240,280,7670000,16.1,15.2,16.9,6.8,0.65,5.6,8.2,0.1,boa,,2.67,0.107,2.46,2.88,boa
+2013,principal,seis_categorias,Uma vez por semana,escolaridade_grupo,Médio completo e superior incompleto,4460,320,11170000,23.4,22.4,24.5,6.6,0.62,5.5,7.9,0.09,boa,,2.31,0.095,2.12,2.5,boa
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,escolaridade_grupo,Médio completo e superior incompleto,2050,160,5190000,10.9,10.2,11.6,5.8,0.64,4.7,7.2,0.11,boa,,2.47,0.118,2.24,2.7,boa
+2013,principal,seis_categorias,Algumas vezes no ano,escolaridade_grupo,Médio completo e superior incompleto,3290,230,8280000,17.4,16.3,18.4,5.6,0.62,4.5,6.9,0.11,boa,,2.45,0.103,2.25,2.65,boa
+2013,principal,seis_categorias,Uma vez no ano,escolaridade_grupo,Médio completo e superior incompleto,640,40,1430000,3,2.6,3.4,4.5,0.97,2.9,6.9,0.22,cautela,,2.19,0.162,1.87,2.5,boa
+2013,principal,seis_categorias,Nenhuma vez,escolaridade_grupo,Médio completo e superior incompleto,5480,350,13990000,29.3,28.2,30.5,5.5,0.49,4.6,6.5,0.09,boa,,1.97,0.084,1.8,2.13,boa
+2013,principal,seis_categorias,Mais de uma vez por semana,escolaridade_grupo,Superior completo,1070,70,2360000,12.8,11.5,14.1,6.1,1.39,3.8,9.4,0.23,cautela,,2.74,0.24,2.27,3.21,boa
+2013,principal,seis_categorias,Uma vez por semana,escolaridade_grupo,Superior completo,2010,120,4950000,26.7,24.9,28.6,6,1.15,4.1,8.7,0.19,cautela,,2.17,0.156,1.86,2.48,boa
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,escolaridade_grupo,Superior completo,760,60,2020000,10.9,9.7,12.3,7,1.52,4.5,10.6,0.22,cautela,,2.48,0.265,1.96,3,boa
+2013,principal,seis_categorias,Algumas vezes no ano,escolaridade_grupo,Superior completo,1370,100,3150000,17,15.6,18.6,6.3,1.03,4.5,8.6,0.16,cautela,,2.67,0.167,2.34,2.99,boa
+2013,principal,seis_categorias,Uma vez no ano,escolaridade_grupo,Superior completo,200,10,450000,2.4,1.9,3.2,3.3,1.57,1.3,8.4,0.48,imprecisa,,1.88,0.325,1.23,2.53,cautela
+2013,principal,seis_categorias,Nenhuma vez,escolaridade_grupo,Superior completo,2340,120,5580000,30.1,28.3,32,4.8,0.65,3.6,6.2,0.14,boa,,1.98,0.119,1.75,2.21,boa
+2013,principal,seis_categorias,Mais de uma vez por semana,cor_raca,Branca,3330,310,9270000,13.4,12.7,14.2,7.7,0.7,6.4,9.2,0.09,boa,,2.76,0.114,2.54,2.98,boa
+2013,principal,seis_categorias,Uma vez por semana,cor_raca,Branca,5430,440,15800000,22.8,21.9,23.8,7.4,0.6,6.3,8.6,0.08,boa,,2.61,0.094,2.43,2.79,boa
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,cor_raca,Branca,2680,240,7910000,11.4,10.8,12.1,8.3,0.85,6.8,10.1,0.1,boa,,2.82,0.13,2.56,3.08,boa
+2013,principal,seis_categorias,Algumas vezes no ano,cor_raca,Branca,4340,350,12750000,18.4,17.6,19.3,7.9,0.68,6.6,9.3,0.09,boa,,2.83,0.11,2.62,3.05,boa
+2013,principal,seis_categorias,Uma vez no ano,cor_raca,Branca,800,60,2150000,3.1,2.8,3.5,7.1,1.42,4.8,10.4,0.2,cautela,,2.98,0.268,2.46,3.51,boa
+2013,principal,seis_categorias,Nenhuma vez,cor_raca,Branca,7530,570,21340000,30.8,29.8,31.9,6.9,0.44,6.1,7.9,0.06,boa,,2.32,0.074,2.18,2.47,boa
+2013,principal,seis_categorias,Mais de uma vez por semana,cor_raca,Preta,1030,120,2440000,18.4,16.6,20.3,9.6,1.45,7.1,12.8,0.15,cautela,,3.15,0.22,2.72,3.58,boa
+2013,principal,seis_categorias,Uma vez por semana,cor_raca,Preta,1110,120,2680000,20.1,18.4,22,8.5,1.26,6.3,11.3,0.15,boa,,2.54,0.196,2.16,2.92,boa
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,cor_raca,Preta,520,60,1280000,9.7,8.3,11.2,11.3,2.22,7.6,16.5,0.2,cautela,,3.27,0.359,2.57,3.98,boa
+2013,principal,seis_categorias,Algumas vezes no ano,cor_raca,Preta,950,90,2180000,16.4,14.8,18.2,7.2,1.13,5.3,9.8,0.16,cautela,,2.69,0.216,2.27,3.12,boa
+2013,principal,seis_categorias,Uma vez no ano,cor_raca,Preta,220,20,420000,3.1,2.6,3.8,8.5,2.94,4.2,16.5,0.34,imprecisa,,2.79,0.395,2,3.57,boa
+2013,principal,seis_categorias,Nenhuma vez,cor_raca,Preta,1810,140,4290000,32.3,30.1,34.5,7.9,1.03,6.1,10.2,0.13,boa,,2.5,0.173,2.16,2.84,boa
+2013,principal,seis_categorias,Mais de uma vez por semana,cor_raca,Amarela,80,10,140000,9.9,7.2,13.6,16.5,6.02,7,34.1,0.36,imprecisa,,3.88,0.747,2.24,5.53,cautela
+2013,principal,seis_categorias,Uma vez por semana,cor_raca,Amarela,120,,300000,22.2,16.3,29.4,3,1.32,1.2,7.3,0.45,imprecisa,,1.86,0.392,1.06,2.67,cautela
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,cor_raca,Amarela,50,,120000,9.1,5.5,14.8,0.7,0.53,0.1,4.8,0.76,imprecisa,,3.31,0.911,0.97,5.65,cautela
+2013,principal,seis_categorias,Algumas vezes no ano,cor_raca,Amarela,90,,250000,18.5,13.7,24.5,5.5,2.56,2,14,0.47,imprecisa,,2.05,0.444,1.13,2.97,cautela
+2013,principal,seis_categorias,Uma vez no ano,cor_raca,Amarela,30,,90000,6.5,3.5,11.7,6.3,4.49,0.8,35.8,0.72,imprecisa,,2.8,0.78,0.63,4.96,cautela
+2013,principal,seis_categorias,Nenhuma vez,cor_raca,Amarela,170,20,460000,33.8,27.4,40.9,11.8,3.89,5.9,22,0.33,imprecisa,,2.87,0.526,1.82,3.93,cautela
+2013,principal,seis_categorias,Mais de uma vez por semana,cor_raca,Parda,5020,520,10210000,16.7,15.9,17.5,10.9,0.79,9.4,12.5,0.07,boa,,3.37,0.116,3.14,3.6,boa
+2013,principal,seis_categorias,Uma vez por semana,cor_raca,Parda,6220,460,12450000,20.4,19.5,21.3,7.8,0.63,6.6,9.1,0.08,boa,,2.77,0.095,2.58,2.95,boa
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,cor_raca,Parda,3180,280,6660000,10.9,10.3,11.5,8.2,0.78,6.8,9.8,0.1,boa,,2.77,0.128,2.51,3.02,boa
+2013,principal,seis_categorias,Algumas vezes no ano,cor_raca,Parda,5490,460,11910000,19.5,18.7,20.4,7.4,0.63,6.3,8.8,0.09,boa,,2.81,0.097,2.62,3,boa
+2013,principal,seis_categorias,Uma vez no ano,cor_raca,Parda,1210,90,2500000,4.1,3.7,4.5,7.9,1.34,5.7,11,0.17,cautela,,2.64,0.21,2.23,3.05,boa
+2013,principal,seis_categorias,Nenhuma vez,cor_raca,Parda,8400,640,17350000,28.4,27.4,29.4,7.4,0.5,6.5,8.4,0.07,boa,,2.4,0.084,2.23,2.56,boa
+2013,principal,seis_categorias,Mais de uma vez por semana,cor_raca,Indígena,80,10,110000,17.7,11.8,25.6,11.3,5.59,3.8,29,0.49,imprecisa,,4.88,0.93,2.94,6.82,cautela
+2013,principal,seis_categorias,Uma vez por semana,cor_raca,Indígena,90,,140000,23.1,16.5,31.4,4.9,2.48,1.6,13.7,0.51,imprecisa,,2.65,0.678,1.21,4.08,cautela
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,cor_raca,Indígena,50,,80000,12.5,8.1,18.7,16.2,10.57,3.5,51,0.65,imprecisa,,3.57,1.367,0.62,6.53,imprecisa
+2013,principal,seis_categorias,Algumas vezes no ano,cor_raca,Indígena,70,,130000,21.8,15.5,29.7,2.1,1.04,0.7,6,0.5,imprecisa,,2.81,0.507,1.72,3.9,cautela
+2013,principal,seis_categorias,Uma vez no ano,cor_raca,Indígena,10,,10000,1.8,0.9,3.7,16.6,11.45,,,0.69,imprecisa,uma UPA por estrato (zero graus de liberdade),4.8,1.319,,,imprecisa
+2013,principal,seis_categorias,Nenhuma vez,cor_raca,Indígena,110,10,140000,23.1,17.2,30.3,8,3.38,3.3,18.1,0.42,imprecisa,,3.5,0.657,2.16,4.84,cautela
+2013,principal,seis_categorias,Mais de uma vez por semana,regiao,Norte,2320,250,1950000,18,16.6,19.4,9.1,0.97,7.3,11.2,0.11,boa,,3.02,0.154,2.72,3.33,boa
+2013,principal,seis_categorias,Uma vez por semana,regiao,Norte,3010,220,2710000,24.9,23.2,26.8,6,0.75,4.7,7.7,0.12,boa,,2.54,0.142,2.26,2.82,boa
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,regiao,Norte,1390,110,1270000,11.7,10.6,12.8,6,1.02,4.3,8.4,0.17,cautela,,2.45,0.207,2.04,2.85,boa
+2013,principal,seis_categorias,Algumas vezes no ano,regiao,Norte,2030,160,1800000,16.5,15.2,17.9,5.4,0.76,4.1,7.1,0.14,boa,,2.25,0.134,1.98,2.51,boa
+2013,principal,seis_categorias,Uma vez no ano,regiao,Norte,490,40,380000,3.5,3,4.2,3.5,0.86,2.2,5.7,0.24,cautela,,2.02,0.219,1.59,2.46,boa
+2013,principal,seis_categorias,Nenhuma vez,regiao,Norte,3300,170,2760000,25.3,23.6,27.2,4.8,0.6,3.8,6.1,0.12,boa,,1.97,0.115,1.74,2.2,boa
+2013,principal,seis_categorias,Mais de uma vez por semana,regiao,Nordeste,2780,290,5930000,15.4,14.4,16.5,9.2,0.84,7.7,11,0.09,boa,,3.35,0.134,3.09,3.61,boa
+2013,principal,seis_categorias,Uma vez por semana,regiao,Nordeste,3170,270,6460000,16.8,15.9,17.7,7.9,0.84,6.4,9.7,0.11,boa,,2.99,0.133,2.73,3.25,boa
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,regiao,Nordeste,1910,180,3970000,10.3,9.6,11,8.7,0.87,7.2,10.6,0.1,boa,,2.96,0.132,2.7,3.22,boa
+2013,principal,seis_categorias,Algumas vezes no ano,regiao,Nordeste,4020,330,8960000,23.3,21.9,24.6,7,0.55,6,8.1,0.08,boa,,2.73,0.096,2.54,2.92,boa
+2013,principal,seis_categorias,Uma vez no ano,regiao,Nordeste,880,70,1930000,5,4.6,5.5,6.4,0.96,4.8,8.6,0.15,boa,,2.59,0.181,2.24,2.95,boa
+2013,principal,seis_categorias,Nenhuma vez,regiao,Nordeste,5550,470,11260000,29.2,28.1,30.4,8.2,0.61,7.1,9.5,0.07,boa,,2.71,0.094,2.53,2.9,boa
+2013,principal,seis_categorias,Mais de uma vez por semana,regiao,Sudeste,2320,240,10160000,15.9,14.9,16.9,9.8,0.96,8.1,11.9,0.1,boa,,2.93,0.145,2.65,3.21,boa
+2013,principal,seis_categorias,Uma vez por semana,regiao,Sudeste,3330,260,15050000,23.5,22.4,24.7,7.2,0.67,6,8.6,0.09,boa,,2.37,0.107,2.16,2.58,boa
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,regiao,Sudeste,1310,110,6280000,9.8,9.1,10.6,8.2,1.12,6.2,10.7,0.14,boa,,2.68,0.183,2.32,3.04,boa
+2013,principal,seis_categorias,Algumas vezes no ano,regiao,Sudeste,2160,170,9820000,15.4,14.4,16.4,7.4,0.93,5.8,9.4,0.13,boa,,2.68,0.142,2.4,2.96,boa
+2013,principal,seis_categorias,Uma vez no ano,regiao,Sudeste,350,30,1630000,2.6,2.2,3,9,2.34,5.3,14.8,0.26,imprecisa,,2.98,0.361,2.27,3.69,boa
+2013,principal,seis_categorias,Nenhuma vez,regiao,Sudeste,4820,380,20980000,32.8,31.5,34.2,6.8,0.54,5.8,8,0.08,boa,,2.17,0.094,1.99,2.36,boa
+2013,principal,seis_categorias,Mais de uma vez por semana,regiao,Sul,800,80,2200000,10.2,9.2,11.3,10.1,1.48,7.5,13.4,0.15,boa,,3.32,0.221,2.88,3.75,boa
+2013,principal,seis_categorias,Uma vez por semana,regiao,Sul,1570,130,4550000,21.2,19.7,22.8,9,1.1,7,11.4,0.12,boa,,3.11,0.157,2.8,3.42,boa
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,regiao,Sul,1030,120,3280000,15.3,14,16.6,9.6,1.13,7.6,12.1,0.12,boa,,3.1,0.17,2.77,3.44,boa
+2013,principal,seis_categorias,Algumas vezes no ano,regiao,Sul,1500,140,4910000,22.9,21.4,24.4,9.3,1.21,7.2,12,0.13,boa,,3.32,0.193,2.94,3.7,boa
+2013,principal,seis_categorias,Uma vez no ano,regiao,Sul,290,30,830000,3.9,3.2,4.7,8.5,2.13,5.2,13.8,0.25,imprecisa,,3.16,0.442,2.28,4.03,boa
+2013,principal,seis_categorias,Nenhuma vez,regiao,Sul,2360,200,5700000,26.5,25,28.1,8.3,0.84,6.8,10.1,0.1,boa,,2.68,0.142,2.4,2.96,boa
+2013,principal,seis_categorias,Mais de uma vez por semana,regiao,Centro-Oeste,1310,110,1920000,17.8,16.7,19,8,0.89,6.4,9.9,0.11,boa,,3.06,0.154,2.76,3.37,boa
+2013,principal,seis_categorias,Uma vez por semana,regiao,Centro-Oeste,1870,160,2590000,24,22.6,25.4,8,0.79,6.6,9.7,0.1,boa,,2.88,0.13,2.62,3.13,boa
+2013,principal,seis_categorias,De 2 a 3 vezes por mês,regiao,Centro-Oeste,840,70,1260000,11.7,10.7,12.8,8.8,1.37,6.5,11.9,0.16,cautela,,2.98,0.193,2.6,3.36,boa
+2013,principal,seis_categorias,Algumas vezes no ano,regiao,Centro-Oeste,1240,120,1750000,16.2,15,17.5,9.1,1.05,7.2,11.4,0.12,boa,,3.03,0.167,2.7,3.36,boa
+2013,principal,seis_categorias,Uma vez no ano,regiao,Centro-Oeste,260,20,380000,3.6,3,4.2,9.9,2.76,5.6,16.8,0.28,imprecisa,,3.1,0.317,2.48,3.73,boa
+2013,principal,seis_categorias,Nenhuma vez,regiao,Centro-Oeste,2000,140,2880000,26.7,25.2,28.2,7.4,0.8,6,9.1,0.11,boa,,2.38,0.124,2.14,2.62,boa
+2013,so_proprio,principal,frequente,total,Todos,22430,1990,53310000,36.8,36.1,37.6,8.3,0.33,7.7,9,0.04,boa,,2.83,0.053,2.73,2.93,boa
+2013,so_proprio,principal,infrequente,total,Todos,37470,2960,91370000,63.2,62.4,63.9,7.4,0.24,7,7.9,0.03,boa,,2.58,0.041,2.5,2.66,boa
+2013,so_proprio,principal,frequente,sexo,Homem,7300,360,19590000,28.8,27.7,29.8,4.7,0.45,3.9,5.7,0.09,boa,,1.95,0.074,1.81,2.1,boa
+2013,so_proprio,principal,infrequente,sexo,Homem,18450,860,48500000,71.2,70.2,72.3,4.4,0.26,3.9,4.9,0.06,boa,,1.91,0.048,1.81,2,boa
+2013,so_proprio,principal,frequente,sexo,Mulher,15120,1630,33720000,44,43.1,45,10.4,0.45,9.6,11.3,0.04,boa,,3.34,0.068,3.21,3.48,boa
+2013,so_proprio,principal,infrequente,sexo,Mulher,19020,2110,42870000,56,55,56.9,10.8,0.38,10.1,11.6,0.04,boa,,3.34,0.061,3.22,3.46,boa
+2013,sem_pos_estratificacao,principal,frequente,total,Todos,22490,2000,53540000,36.8,36,37.6,8.3,0.33,7.7,9,0.04,boa,,2.84,0.054,2.74,2.95,boa
+2013,sem_pos_estratificacao,principal,infrequente,total,Todos,37710,3050,92030000,63.2,62.4,64,7.6,0.24,7.1,8.1,0.03,boa,,2.61,0.042,2.53,2.69,boa
+2013,sem_pos_estratificacao,principal,frequente,faixa_etaria,18 a 24 anos,2610,210,7350000,31.7,29.8,33.7,6.9,0.8,5.5,8.6,0.12,boa,,2.5,0.131,2.25,2.76,boa
+2013,sem_pos_estratificacao,principal,infrequente,faixa_etaria,18 a 24 anos,5220,320,15830000,68.3,66.3,70.2,5,0.48,4.2,6.1,0.09,boa,,2.18,0.087,2.01,2.35,boa
+2013,sem_pos_estratificacao,principal,frequente,faixa_etaria,25 a 39 anos,7460,660,16140000,34.9,33.7,36.1,7.2,0.49,6.3,8.2,0.07,boa,,2.62,0.082,2.46,2.79,boa
+2013,sem_pos_estratificacao,principal,infrequente,faixa_etaria,25 a 39 anos,13310,980,30110000,65.1,63.9,66.3,6.5,0.36,5.9,7.3,0.05,boa,,2.34,0.058,2.23,2.45,boa
+2013,sem_pos_estratificacao,principal,frequente,faixa_etaria,40 a 59 anos,8000,780,19990000,40.1,38.9,41.3,9.8,0.65,8.6,11.2,0.07,boa,,3.11,0.101,2.91,3.31,boa
+2013,sem_pos_estratificacao,principal,infrequente,faixa_etaria,40 a 59 anos,12430,1100,29850000,59.9,58.7,61.1,8.8,0.43,8,9.7,0.05,boa,,2.86,0.073,2.71,3,boa
+2013,sem_pos_estratificacao,principal,frequente,faixa_etaria,60 anos ou mais,4430,350,10050000,38.2,36.6,39.9,8.3,0.69,7,9.7,0.08,boa,,2.91,0.108,2.69,3.12,boa
+2013,sem_pos_estratificacao,principal,infrequente,faixa_etaria,60 anos ou mais,6750,650,16230000,61.8,60.1,63.4,9.9,0.62,8.8,11.2,0.06,boa,,3.07,0.099,2.88,3.26,boa
+2013,sem_pos_estratificacao,principal,frequente,sexo,Homem,7330,370,19730000,28.8,27.7,29.9,4.8,0.45,4,5.7,0.1,boa,,1.97,0.075,1.82,2.12,boa
+2013,sem_pos_estratificacao,principal,infrequente,sexo,Homem,18590,900,48840000,71.2,70.1,72.3,4.6,0.27,4.1,5.2,0.06,boa,,1.95,0.049,1.85,2.04,boa
+2013,sem_pos_estratificacao,principal,frequente,sexo,Mulher,15160,1640,33810000,43.9,42.9,44.9,10.4,0.45,9.6,11.3,0.04,boa,,3.35,0.07,3.21,3.49,boa
+2013,sem_pos_estratificacao,principal,infrequente,sexo,Mulher,19120,2150,43190000,56.1,55.1,57.1,11,0.39,10.2,11.8,0.04,boa,,3.36,0.062,3.24,3.48,boa
+2013,sem_pos_estratificacao,principal,frequente,faixa_renda,Até ¼ salário mínimo,1780,200,3250000,33.9,31.4,36.5,9.9,1.27,7.7,12.7,0.13,boa,,3.27,0.199,2.88,3.66,boa
+2013,sem_pos_estratificacao,principal,infrequente,faixa_renda,Até ¼ salário mínimo,3270,320,6340000,66.1,63.5,68.6,10.4,0.96,8.6,12.4,0.09,boa,,3.1,0.168,2.77,3.43,boa
+2013,sem_pos_estratificacao,principal,frequente,faixa_renda,Mais de ¼ até ½ salário mínimo,3330,380,6890000,34.3,32.6,36,10.6,0.97,8.8,12.6,0.09,boa,,3.33,0.156,3.02,3.63,boa
+2013,sem_pos_estratificacao,principal,infrequente,faixa_renda,Mais de ¼ até ½ salário mínimo,5870,560,13200000,65.7,64,67.4,9.1,0.64,7.9,10.4,0.07,boa,,2.9,0.104,2.69,3.1,boa
+2013,sem_pos_estratificacao,principal,frequente,faixa_renda,Mais de ½ até 1 salário mínimo,6600,630,15510000,36.3,35,37.7,9.6,0.64,8.4,10.9,0.07,boa,,3.18,0.091,3,3.36,boa
+2013,sem_pos_estratificacao,principal,infrequente,faixa_renda,Mais de ½ até 1 salário mínimo,10910,980,27170000,63.7,62.3,65,8.3,0.43,7.5,9.2,0.05,boa,,2.8,0.075,2.65,2.94,boa
+2013,sem_pos_estratificacao,principal,frequente,faixa_renda,Mais de 1 até 2 salários mínimos,5980,510,16300000,38.9,37.4,40.3,8.3,0.62,7.2,9.7,0.07,boa,,2.71,0.102,2.51,2.91,boa
+2013,sem_pos_estratificacao,principal,infrequente,faixa_renda,Mais de 1 até 2 salários mínimos,9520,690,25630000,61.1,59.7,62.6,6.8,0.43,6,7.7,0.06,boa,,2.43,0.072,2.29,2.57,boa
+2013,sem_pos_estratificacao,principal,frequente,faixa_renda,Mais de 2 até 3 salários mínimos,2070,130,5420000,39.9,37.5,42.2,5.8,0.95,4.2,8,0.17,cautela,,2.22,0.145,1.93,2.5,boa
+2013,sem_pos_estratificacao,principal,infrequente,faixa_renda,Mais de 2 até 3 salários mínimos,3270,210,8180000,60.1,57.8,62.5,6.5,0.71,5.3,8.1,0.11,boa,,2.31,0.114,2.09,2.54,boa
+2013,sem_pos_estratificacao,principal,frequente,faixa_renda,Mais de 3 até 5 salários mínimos,1520,90,3620000,38.8,35.9,41.7,4.4,0.86,3,6.4,0.2,cautela,,2.11,0.154,1.8,2.41,boa
+2013,sem_pos_estratificacao,principal,infrequente,faixa_renda,Mais de 3 até 5 salários mínimos,2330,140,5720000,61.2,58.3,64.1,5.6,0.75,4.3,7.3,0.13,boa,,2.24,0.128,1.99,2.49,boa
+2013,sem_pos_estratificacao,principal,frequente,faixa_renda,Mais de 5 salários mínimos,1220,60,2530000,30.5,28,33.2,3.9,0.78,2.6,5.7,0.2,cautela,,2.13,0.155,1.83,2.43,boa
+2013,sem_pos_estratificacao,principal,infrequente,faixa_renda,Mais de 5 salários mínimos,2540,140,5770000,69.5,66.8,72,4.8,0.72,3.5,6.4,0.15,cautela,,2.12,0.141,1.84,2.4,boa
+2013,sem_pos_estratificacao,principal,frequente,escolaridade_grupo,Sem instrução e fundamental incompleto,8280,880,19310000,34,32.9,35.1,10.7,0.62,9.5,12,0.06,boa,,3.4,0.092,3.22,3.58,boa
+2013,sem_pos_estratificacao,principal,infrequente,escolaridade_grupo,Sem instrução e fundamental incompleto,15800,1520,37430000,66,64.9,67.1,10,0.41,9.2,10.8,0.04,boa,,3.07,0.066,2.95,3.2,boa
+2013,sem_pos_estratificacao,principal,frequente,escolaridade_grupo,Fundamental completo e médio incompleto,3440,330,8080000,35.8,33.9,37.6,8.7,0.81,7.3,10.4,0.09,boa,,2.86,0.134,2.6,3.12,boa
+2013,sem_pos_estratificacao,principal,infrequente,escolaridade_grupo,Fundamental completo e médio incompleto,5780,450,14510000,64.2,62.4,66.1,7.2,0.58,6.1,8.4,0.08,boa,,2.49,0.106,2.28,2.69,boa
+2013,sem_pos_estratificacao,principal,frequente,escolaridade_grupo,Médio completo e superior incompleto,7690,600,18840000,39.5,38.2,40.8,6.7,0.48,5.8,7.7,0.07,boa,,2.46,0.077,2.31,2.61,boa
+2013,sem_pos_estratificacao,principal,infrequente,escolaridade_grupo,Médio completo e superior incompleto,11460,780,28890000,60.5,59.2,61.8,5.5,0.33,4.9,6.2,0.06,boa,,2.21,0.057,2.1,2.32,boa
+2013,sem_pos_estratificacao,principal,frequente,escolaridade_grupo,Superior completo,3080,190,7310000,39.5,37.4,41.6,6,0.89,4.5,8,0.15,boa,,2.35,0.138,2.08,2.62,boa
+2013,sem_pos_estratificacao,principal,infrequente,escolaridade_grupo,Superior completo,4670,290,11200000,60.5,58.4,62.6,5.5,0.52,4.6,6.6,0.09,boa,,2.26,0.098,2.07,2.45,boa
+2013,sem_pos_estratificacao,principal,frequente,cor_raca,Branca,8750,750,25070000,36.2,35.1,37.4,7.5,0.47,6.6,8.5,0.06,boa,,2.67,0.077,2.51,2.82,boa
+2013,sem_pos_estratificacao,principal,infrequente,cor_raca,Branca,15350,1220,44160000,63.8,62.6,64.9,7.5,0.34,6.8,8.2,0.05,boa,,2.59,0.059,2.48,2.71,boa
+2013,sem_pos_estratificacao,principal,frequente,cor_raca,Preta,2140,240,5120000,38.5,36.3,40.9,9,0.98,7.3,11.1,0.11,boa,,2.83,0.153,2.53,3.13,boa
+2013,sem_pos_estratificacao,principal,infrequente,cor_raca,Preta,3490,300,8170000,61.5,59.1,63.7,8.3,0.7,7,9.8,0.08,boa,,2.69,0.122,2.45,2.93,boa
+2013,sem_pos_estratificacao,principal,frequente,cor_raca,Amarela,200,20,440000,32.1,25.6,39.5,7.2,2.27,3.8,13.3,0.32,imprecisa,,2.49,0.398,1.69,3.28,cautela
+2013,sem_pos_estratificacao,principal,infrequente,cor_raca,Amarela,340,30,920000,67.9,60.5,74.4,8,2.17,4.7,13.5,0.27,imprecisa,,2.7,0.327,2.05,3.35,boa
+2013,sem_pos_estratificacao,principal,frequente,cor_raca,Parda,11240,980,22660000,37.1,36,38.2,9.2,0.51,8.2,10.2,0.06,boa,,3.04,0.075,2.89,3.19,boa
+2013,sem_pos_estratificacao,principal,infrequente,cor_raca,Parda,18280,1470,38420000,62.9,61.8,64,7.6,0.34,6.9,8.3,0.05,boa,,2.61,0.058,2.49,2.72,boa
+2013,sem_pos_estratificacao,principal,frequente,cor_raca,Indígena,170,20,250000,40.8,32.5,49.7,7.7,2.84,3.6,15.7,0.37,imprecisa,,3.61,0.611,2.39,4.84,cautela
+2013,sem_pos_estratificacao,principal,infrequente,cor_raca,Indígena,250,30,360000,59.2,50.3,67.5,7.8,3,3.6,16.2,0.39,imprecisa,,3.3,0.455,2.4,4.2,boa
+2013,sem_pos_estratificacao,principal,frequente,regiao,Norte,5330,470,4670000,42.9,40.9,45,7.3,0.64,6.1,8.7,0.09,boa,,2.74,0.119,2.51,2.97,boa
+2013,sem_pos_estratificacao,principal,infrequente,regiao,Norte,7210,480,6210000,57.1,55,59.1,5.1,0.39,4.4,6,0.08,boa,,2.15,0.079,2,2.31,boa
+2013,sem_pos_estratificacao,principal,frequente,regiao,Nordeste,5950,560,12400000,32.2,30.8,33.6,8.5,0.63,7.3,9.8,0.07,boa,,3.16,0.103,2.96,3.36,boa
+2013,sem_pos_estratificacao,principal,infrequente,regiao,Nordeste,12350,1050,26120000,67.8,66.4,69.2,7.7,0.38,7,8.5,0.05,boa,,2.75,0.064,2.62,2.87,boa
+2013,sem_pos_estratificacao,principal,frequente,regiao,Sudeste,5650,500,25210000,39.4,38.1,40.9,8.3,0.56,7.2,9.4,0.07,boa,,2.59,0.093,2.41,2.78,boa
+2013,sem_pos_estratificacao,principal,infrequente,regiao,Sudeste,8650,680,38710000,60.6,59.1,61.9,7.3,0.44,6.5,8.2,0.06,boa,,2.42,0.077,2.27,2.57,boa
+2013,sem_pos_estratificacao,principal,frequente,regiao,Sul,2380,210,6750000,31.4,29.4,33.5,9.3,0.89,7.7,11.2,0.1,boa,,3.18,0.129,2.92,3.43,boa
+2013,sem_pos_estratificacao,principal,infrequente,regiao,Sul,5170,490,14720000,68.6,66.5,70.6,8.9,0.65,7.7,10.3,0.07,boa,,3.02,0.108,2.81,3.23,boa
+2013,sem_pos_estratificacao,principal,frequente,regiao,Centro-Oeste,3180,270,4510000,41.8,40.1,43.6,8,0.58,6.9,9.2,0.07,boa,,2.96,0.102,2.76,3.16,boa
+2013,sem_pos_estratificacao,principal,infrequente,regiao,Centro-Oeste,4330,350,6270000,58.2,56.4,59.9,8.3,0.65,7.1,9.7,0.08,boa,,2.73,0.098,2.53,2.92,boa
+2019,principal,nenhum,total,total,Todos,88530,9250,159170000,100,,,10.8,0.2,10.4,11.2,0.02,boa,,3.42,0.033,3.36,3.49,boa
+2019,principal,nenhum,total,faixa_etaria,18 a 24 anos,8140,830,22070000,100,,,11.1,0.64,9.9,12.4,0.06,boa,,3.36,0.094,3.17,3.54,boa
+2019,principal,nenhum,total,faixa_etaria,25 a 39 anos,25400,2420,46520000,100,,,9.6,0.33,9,10.3,0.03,boa,,3.23,0.052,3.12,3.33,boa
+2019,principal,nenhum,total,faixa_etaria,40 a 59 anos,32260,3760,56180000,100,,,11.8,0.3,11.2,12.4,0.03,boa,,3.58,0.046,3.49,3.67,boa
+2019,principal,nenhum,total,faixa_etaria,60 anos ou mais,22730,2240,34400000,100,,,10.7,0.39,10,11.5,0.04,boa,,3.47,0.061,3.35,3.59,boa
+2019,principal,nenhum,total,sexo,Homem,41660,2450,74550000,100,,,6.1,0.22,5.7,6.5,0.04,boa,,2.4,0.038,2.33,2.48,boa
+2019,principal,nenhum,total,sexo,Mulher,46870,6800,84620000,100,,,15,0.31,14.4,15.6,0.02,boa,,4.32,0.048,4.23,4.41,boa
+2019,principal,nenhum,total,faixa_renda,Até ¼ salário mínimo,9060,1180,12280000,100,,,13.5,0.64,12.3,14.8,0.05,boa,,3.95,0.097,3.76,4.14,boa
+2019,principal,nenhum,total,faixa_renda,Mais de ¼ até ½ salário mínimo,13480,1610,22770000,100,,,12.7,0.53,11.7,13.8,0.04,boa,,3.79,0.084,3.63,3.95,boa
+2019,principal,nenhum,total,faixa_renda,Mais de ½ até 1 salário mínimo,25760,2900,46450000,100,,,11.6,0.35,10.9,12.3,0.03,boa,,3.59,0.055,3.48,3.69,boa
+2019,principal,nenhum,total,faixa_renda,Mais de 1 até 2 salários mínimos,22160,2140,44860000,100,,,10.2,0.38,9.4,10.9,0.04,boa,,3.25,0.06,3.13,3.37,boa
+2019,principal,nenhum,total,faixa_renda,Mais de 2 até 3 salários mínimos,7520,670,14440000,100,,,9.2,0.67,8,10.6,0.07,boa,,3.1,0.109,2.89,3.32,boa
+2019,principal,nenhum,total,faixa_renda,Mais de 3 até 5 salários mínimos,5490,410,10120000,100,,,7.6,0.63,6.4,8.9,0.08,boa,,2.83,0.091,2.65,3.01,boa
+2019,principal,nenhum,total,faixa_renda,Mais de 5 salários mínimos,5050,340,8210000,100,,,7.8,0.64,6.6,9.1,0.08,boa,,2.95,0.096,2.76,3.14,boa
+2019,principal,nenhum,total,escolaridade_grupo,Sem instrução e fundamental incompleto,35570,4070,55320000,100,,,12.4,0.32,11.8,13,0.03,boa,,3.78,0.051,3.68,3.88,boa
+2019,principal,nenhum,total,escolaridade_grupo,Fundamental completo e médio incompleto,12000,1300,23050000,100,,,11.5,0.54,10.4,12.6,0.05,boa,,3.42,0.088,3.25,3.6,boa
+2019,principal,nenhum,total,escolaridade_grupo,Médio completo e superior incompleto,27340,2700,55610000,100,,,9.8,0.32,9.2,10.5,0.03,boa,,3.2,0.051,3.1,3.3,boa
+2019,principal,nenhum,total,escolaridade_grupo,Superior completo,13620,1180,25190000,100,,,9,0.48,8.1,10,0.05,boa,,3.13,0.074,2.98,3.27,boa
+2019,principal,nenhum,total,cor_raca,Branca,32410,3220,68860000,100,100,100,10.6,0.31,10,11.2,0.03,boa,,3.37,0.052,3.27,3.47,boa
+2019,principal,nenhum,total,cor_raca,Preta,10130,1170,18260000,100,100,100,11.8,0.53,10.8,12.8,0.04,boa,,3.67,0.084,3.51,3.84,boa
+2019,principal,nenhum,total,cor_raca,Amarela,660,60,1460000,100,,,9,2.74,4.9,16.1,0.3,imprecisa,,2.92,0.331,2.27,3.58,boa
+2019,principal,nenhum,total,cor_raca,Parda,44650,4720,69720000,100,,,10.9,0.27,10.3,11.4,0.02,boa,,3.42,0.043,3.34,3.51,boa
+2019,principal,nenhum,total,cor_raca,Indígena,670,80,860000,100,,,12.3,2.14,8.6,17.2,0.17,cautela,,3.49,0.359,2.78,4.2,boa
+2019,principal,nenhum,total,regiao,Norte,16940,1500,12490000,100,,,8.3,0.35,7.6,9,0.04,boa,,3.02,0.062,2.9,3.14,boa
+2019,principal,nenhum,total,regiao,Nordeste,30700,3380,42110000,100,,,10.7,0.27,10.2,11.2,0.03,boa,,3.49,0.042,3.41,3.57,boa
+2019,principal,nenhum,total,regiao,Sudeste,19440,2160,69150000,100,,,11.5,0.38,10.8,12.3,0.03,boa,,3.49,0.064,3.37,3.62,boa
+2019,principal,nenhum,total,regiao,Sul,11280,1110,23370000,100,,,10.2,0.46,9.4,11.2,0.04,boa,,3.26,0.072,3.12,3.4,boa
+2019,principal,nenhum,total,regiao,Centro-Oeste,10180,1100,12050000,100,,,11.4,0.49,10.4,12.3,0.04,boa,,3.51,0.079,3.35,3.66,boa
+2019,principal,principal,frequente,total,Todos,32540,3450,59730000,37.5,36.9,38.2,10.8,0.32,10.1,11.4,0.03,boa,,3.43,0.051,3.33,3.53,boa
+2019,principal,principal,infrequente,total,Todos,55990,5800,99440000,62.5,61.8,63.1,10.9,0.23,10.4,11.3,0.02,boa,,3.42,0.038,3.34,3.49,boa
+2019,principal,principal,frequente,faixa_etaria,18 a 24 anos,2550,260,6800000,30.8,29.1,32.6,10,1.07,8.1,12.3,0.11,boa,,3.28,0.172,2.94,3.62,boa
+2019,principal,principal,infrequente,faixa_etaria,18 a 24 anos,5600,570,15270000,69.2,67.4,70.9,11.6,0.81,10.1,13.2,0.07,boa,,3.39,0.113,3.17,3.61,boa
+2019,principal,principal,frequente,faixa_etaria,25 a 39 anos,8770,860,16410000,35.3,34,36.5,9.9,0.59,8.8,11.1,0.06,boa,,3.23,0.089,3.05,3.4,boa
+2019,principal,principal,infrequente,faixa_etaria,25 a 39 anos,16630,1560,30110000,64.7,63.5,66,9.5,0.38,8.8,10.2,0.04,boa,,3.23,0.063,3.1,3.35,boa
+2019,principal,principal,frequente,faixa_etaria,40 a 59 anos,12560,1540,23110000,41.1,40.2,42.1,12.4,0.53,11.4,13.5,0.04,boa,,3.68,0.075,3.54,3.83,boa
+2019,principal,principal,infrequente,faixa_etaria,40 a 59 anos,19700,2220,33070000,58.9,57.9,59.8,11.4,0.37,10.7,12.1,0.03,boa,,3.51,0.058,3.39,3.62,boa
+2019,principal,principal,frequente,faixa_etaria,60 anos ou mais,8660,780,13420000,39,37.9,40.1,9.4,0.56,8.4,10.5,0.06,boa,,3.33,0.091,3.15,3.51,boa
+2019,principal,principal,infrequente,faixa_etaria,60 anos ou mais,14070,1450,20980000,61,59.9,62.1,11.6,0.49,10.6,12.6,0.04,boa,,3.56,0.074,3.42,3.71,boa
+2019,principal,principal,frequente,sexo,Homem,12320,680,23320000,31.3,30.4,32.1,5.5,0.36,4.8,6.3,0.07,boa,,2.29,0.064,2.16,2.41,boa
+2019,principal,principal,infrequente,sexo,Homem,29350,1760,51240000,68.7,67.9,69.6,6.3,0.26,5.8,6.9,0.04,boa,,2.46,0.043,2.37,2.54,boa
+2019,principal,principal,frequente,sexo,Mulher,20220,2760,36420000,43,42.1,43.9,14.1,0.48,13.2,15.1,0.03,boa,,4.17,0.075,4.02,4.32,boa
+2019,principal,principal,infrequente,sexo,Mulher,26650,4040,48200000,57,56.1,57.9,15.7,0.38,14.9,16.5,0.02,boa,,4.44,0.058,4.32,4.55,boa
+2019,principal,principal,frequente,faixa_renda,Até ¼ salário mínimo,3000,430,4160000,33.9,32.2,35.6,16.4,1.38,13.9,19.3,0.08,boa,,4.4,0.183,4.04,4.76,boa
+2019,principal,principal,infrequente,faixa_renda,Até ¼ salário mínimo,6060,760,8120000,66.1,64.4,67.8,12,0.65,10.7,13.3,0.05,boa,,3.71,0.11,3.5,3.93,boa
+2019,principal,principal,frequente,faixa_renda,Mais de ¼ até ½ salário mínimo,4870,630,8250000,36.2,34.6,37.9,12.9,0.84,11.3,14.6,0.07,boa,,3.88,0.141,3.61,4.16,boa
+2019,principal,principal,infrequente,faixa_renda,Mais de ¼ até ½ salário mínimo,8610,980,14520000,63.8,62.1,65.4,12.6,0.66,11.4,14,0.05,boa,,3.74,0.096,3.55,3.93,boa
+2019,principal,principal,frequente,faixa_renda,Mais de ½ até 1 salário mínimo,9550,1130,17960000,38.7,37.5,39.8,11.5,0.54,10.4,12.6,0.05,boa,,3.64,0.086,3.47,3.81,boa
+2019,principal,principal,infrequente,faixa_renda,Mais de ½ até 1 salário mínimo,16200,1760,28490000,61.3,60.2,62.5,11.7,0.44,10.9,12.6,0.04,boa,,3.55,0.07,3.41,3.69,boa
+2019,principal,principal,frequente,faixa_renda,Mais de 1 até 2 salários mínimos,8540,760,17400000,38.8,37.7,39.9,9.2,0.59,8.1,10.4,0.06,boa,,3.1,0.089,2.92,3.27,boa
+2019,principal,principal,infrequente,faixa_renda,Mais de 1 até 2 salários mínimos,13620,1380,27450000,61.2,60.1,62.3,10.7,0.47,9.9,11.7,0.04,boa,,3.35,0.073,3.2,3.49,boa
+2019,principal,principal,frequente,faixa_renda,Mais de 2 até 3 salários mínimos,2920,240,5710000,39.6,37.7,41.5,9.1,1.31,6.8,12,0.15,boa,,3.06,0.213,2.64,3.48,boa
+2019,principal,principal,infrequente,faixa_renda,Mais de 2 até 3 salários mínimos,4590,440,8720000,60.4,58.5,62.3,9.4,0.71,8.1,10.8,0.08,boa,,3.13,0.113,2.91,3.35,boa
+2019,principal,principal,frequente,faixa_renda,Mais de 3 até 5 salários mínimos,2030,150,3730000,36.9,34.6,39.3,7.7,0.99,5.9,9.8,0.13,boa,,2.78,0.144,2.5,3.06,boa
+2019,principal,principal,infrequente,faixa_renda,Mais de 3 até 5 salários mínimos,3460,260,6380000,63.1,60.7,65.4,7.5,0.75,6.2,9.2,0.1,boa,,2.86,0.115,2.64,3.09,boa
+2019,principal,principal,frequente,faixa_renda,Mais de 5 salários mínimos,1610,110,2490000,30.3,28.2,32.5,8.7,1.29,6.5,11.6,0.15,boa,,3.07,0.197,2.68,3.46,boa
+2019,principal,principal,infrequente,faixa_renda,Mais de 5 salários mínimos,3440,230,5720000,69.7,67.5,71.8,7.3,0.77,6,9,0.1,boa,,2.9,0.114,2.67,3.12,boa
+2019,principal,principal,frequente,escolaridade_grupo,Sem instrução e fundamental incompleto,11900,1470,19540000,35.3,34.3,36.3,13.3,0.58,12.2,14.5,0.04,boa,,4.03,0.091,3.85,4.21,boa
+2019,principal,principal,infrequente,escolaridade_grupo,Sem instrução e fundamental incompleto,23680,2600,35780000,64.7,63.7,65.7,11.9,0.37,11.2,12.7,0.03,boa,,3.64,0.058,3.53,3.75,boa
+2019,principal,principal,frequente,escolaridade_grupo,Fundamental completo e médio incompleto,4350,490,8310000,36,34.6,37.5,12,1.01,10.2,14.2,0.08,boa,,3.51,0.16,3.2,3.83,boa
+2019,principal,principal,infrequente,escolaridade_grupo,Fundamental completo e médio incompleto,7650,800,14740000,64,62.5,65.4,11.1,0.61,10,12.4,0.05,boa,,3.37,0.099,3.18,3.57,boa
+2019,principal,principal,frequente,escolaridade_grupo,Médio completo e superior incompleto,10890,1040,22000000,39.6,38.4,40.7,9.1,0.47,8.2,10,0.05,boa,,3.07,0.077,2.92,3.22,boa
+2019,principal,principal,infrequente,escolaridade_grupo,Médio completo e superior incompleto,16450,1660,33610000,60.4,59.3,61.6,10.4,0.42,9.6,11.2,0.04,boa,,3.29,0.064,3.16,3.41,boa
+2019,principal,principal,frequente,escolaridade_grupo,Superior completo,5400,440,9890000,39.2,37.8,40.7,8.5,0.83,7,10.3,0.1,boa,,2.99,0.118,2.76,3.22,boa
+2019,principal,principal,infrequente,escolaridade_grupo,Superior completo,8220,730,15300000,60.8,59.3,62.2,9.3,0.54,8.3,10.4,0.06,boa,,3.22,0.087,3.04,3.39,boa
+2019,principal,principal,frequente,cor_raca,Branca,11380,1080,24910000,36.2,35.1,37.2,10,0.5,9,11,0.05,boa,,3.2,0.075,3.05,3.34,boa
+2019,principal,principal,infrequente,cor_raca,Branca,21030,2140,43950000,63.8,62.8,64.9,10.9,0.37,10.2,11.7,0.03,boa,,3.47,0.061,3.35,3.59,boa
+2019,principal,principal,frequente,cor_raca,Preta,3840,450,7160000,39.2,37.6,40.9,12.3,0.89,10.7,14.1,0.07,boa,,3.79,0.14,3.51,4.06,boa
+2019,principal,principal,infrequente,cor_raca,Preta,6290,720,11100000,60.8,59.1,62.4,11.4,0.64,10.2,12.7,0.06,boa,,3.6,0.105,3.39,3.8,boa
+2019,principal,principal,frequente,cor_raca,Amarela,190,20,380000,26.3,21,32.3,5.5,2.15,2.5,11.7,0.39,imprecisa,,2.98,0.352,2.28,3.68,boa
+2019,principal,principal,infrequente,cor_raca,Amarela,480,40,1080000,73.7,67.7,79,10.3,3.6,5,19.8,0.35,imprecisa,,2.9,0.438,2.04,3.77,cautela
+2019,principal,principal,frequente,cor_raca,Parda,16860,1860,26990000,38.7,37.8,39.6,11.1,0.44,10.3,12,0.04,boa,,3.56,0.073,3.41,3.7,boa
+2019,principal,principal,infrequente,cor_raca,Parda,27780,2860,42730000,61.3,60.4,62.2,10.7,0.34,10,11.4,0.03,boa,,3.33,0.052,3.23,3.44,boa
+2019,principal,principal,frequente,cor_raca,Indígena,260,30,290000,34,27.2,41.4,14.8,4.4,8,25.8,0.3,cautela,,4.14,0.57,3.01,5.27,boa
+2019,principal,principal,infrequente,cor_raca,Indígena,410,50,570000,66,58.6,72.8,11,2.38,7.1,16.6,0.22,cautela,,3.16,0.452,2.26,4.05,boa
+2019,principal,principal,frequente,regiao,Norte,7240,670,5380000,43.1,41.6,44.6,8.2,0.48,7.3,9.2,0.06,boa,,3.1,0.083,2.94,3.27,boa
+2019,principal,principal,infrequente,regiao,Norte,9690,830,7110000,56.9,55.4,58.4,8.4,0.45,7.5,9.3,0.05,boa,,2.95,0.08,2.8,3.11,boa
+2019,principal,principal,frequente,regiao,Nordeste,9960,1180,14080000,33.4,32.5,34.4,11.1,0.45,10.3,12.1,0.04,boa,,3.66,0.068,3.52,3.79,boa
+2019,principal,principal,infrequente,regiao,Nordeste,20740,2200,28030000,66.6,65.6,67.5,10.4,0.32,9.8,11.1,0.03,boa,,3.41,0.052,3.31,3.51,boa
+2019,principal,principal,frequente,regiao,Sudeste,7810,850,28220000,40.8,39.5,42.1,11.3,0.59,10.2,12.5,0.05,boa,,3.43,0.094,3.25,3.62,boa
+2019,principal,principal,infrequente,regiao,Sudeste,11620,1310,40930000,59.2,57.9,60.5,11.6,0.46,10.8,12.6,0.04,boa,,3.53,0.075,3.39,3.68,boa
+2019,principal,principal,frequente,regiao,Sul,3390,320,7200000,30.8,29.5,32.1,9.9,0.81,8.4,11.6,0.08,boa,,3.17,0.12,2.94,3.41,boa
+2019,principal,principal,infrequente,regiao,Sul,7880,790,16180000,69.2,67.9,70.5,10.4,0.49,9.4,11.4,0.05,boa,,3.3,0.081,3.14,3.46,boa
+2019,principal,principal,frequente,regiao,Centro-Oeste,4130,430,4850000,40.3,38.8,41.8,10.8,0.77,9.4,12.4,0.07,boa,,3.53,0.125,3.29,3.78,boa
+2019,principal,principal,infrequente,regiao,Centro-Oeste,6050,670,7190000,59.7,58.2,61.2,11.7,0.69,10.4,13.2,0.06,boa,,3.49,0.108,3.28,3.7,boa
+2019,principal,alternativo,frequente,total,Todos,41120,4350,74600000,46.9,46.2,47.5,10.8,0.29,10.2,11.4,0.03,boa,,3.44,0.045,3.36,3.53,boa
+2019,principal,alternativo,infrequente,total,Todos,47420,4910,84570000,53.1,52.5,53.8,10.9,0.25,10.4,11.4,0.02,boa,,3.4,0.041,3.32,3.49,boa
+2019,principal,alternativo,frequente,faixa_etaria,18 a 24 anos,3200,340,8630000,39.1,37.3,40.9,10.8,1.12,8.8,13.2,0.1,boa,,3.32,0.152,3.02,3.61,boa
+2019,principal,alternativo,infrequente,faixa_etaria,18 a 24 anos,4940,490,13440000,60.9,59.1,62.7,11.3,0.82,9.8,13,0.07,boa,,3.38,0.123,3.14,3.63,boa
+2019,principal,alternativo,frequente,faixa_etaria,25 a 39 anos,11160,1080,20720000,44.5,43.3,45.8,10,0.53,9,11,0.05,boa,,3.24,0.078,3.08,3.39,boa
+2019,principal,alternativo,infrequente,faixa_etaria,25 a 39 anos,14240,1340,25790000,55.5,54.2,56.7,9.3,0.4,8.6,10.2,0.04,boa,,3.22,0.069,3.08,3.36,boa
+2019,principal,alternativo,frequente,faixa_etaria,40 a 59 anos,15860,1940,28550000,50.8,49.9,51.7,12.3,0.46,11.4,13.2,0.04,boa,,3.7,0.065,3.57,3.82,boa
+2019,principal,alternativo,infrequente,faixa_etaria,40 a 59 anos,16400,1820,27630000,49.2,48.3,50.1,11.3,0.41,10.5,12.1,0.04,boa,,3.46,0.066,3.33,3.59,boa
+2019,principal,alternativo,frequente,faixa_etaria,60 anos ou mais,10890,980,16690000,48.5,47.4,49.6,9.3,0.49,8.4,10.3,0.05,boa,,3.33,0.081,3.18,3.49,boa
+2019,principal,alternativo,infrequente,faixa_etaria,60 anos ou mais,11840,1250,17710000,51.5,50.4,52.6,12,0.55,11,13.2,0.05,boa,,3.6,0.081,3.44,3.76,boa
+2019,principal,alternativo,frequente,sexo,Homem,16110,900,29640000,39.8,38.9,40.6,5.7,0.35,5,6.4,0.06,boa,,2.32,0.058,2.2,2.43,boa
+2019,principal,alternativo,infrequente,sexo,Homem,25550,1550,44910000,60.2,59.4,61.1,6.4,0.27,5.8,6.9,0.04,boa,,2.46,0.046,2.37,2.55,boa
+2019,principal,alternativo,frequente,sexo,Mulher,25000,3450,44960000,53.1,52.2,54,14.2,0.43,13.4,15.1,0.03,boa,,4.19,0.065,4.06,4.31,boa
+2019,principal,alternativo,infrequente,sexo,Mulher,21870,3350,39660000,46.9,46,47.8,15.9,0.42,15.1,16.8,0.03,boa,,4.47,0.065,4.34,4.6,boa
+2019,principal,alternativo,frequente,faixa_renda,Até ¼ salário mínimo,3880,530,5340000,43.5,41.8,45.3,15,1.12,12.9,17.3,0.08,boa,,4.18,0.15,3.89,4.47,boa
+2019,principal,alternativo,infrequente,faixa_renda,Até ¼ salário mínimo,5180,650,6940000,56.5,54.7,58.2,12.3,0.73,11,13.8,0.06,boa,,3.77,0.124,3.53,4.01,boa
+2019,principal,alternativo,frequente,faixa_renda,Mais de ¼ até ½ salário mínimo,6130,800,10400000,45.7,44,47.3,13.9,0.86,12.3,15.6,0.06,boa,,3.93,0.123,3.69,4.17,boa
+2019,principal,alternativo,infrequente,faixa_renda,Mais de ¼ até ½ salário mínimo,7360,800,12370000,54.3,52.7,56,11.8,0.65,10.5,13.1,0.06,boa,,3.67,0.103,3.47,3.87,boa
+2019,principal,alternativo,frequente,faixa_renda,Mais de ½ até 1 salário mínimo,12100,1410,22430000,48.3,47.2,49.4,11.2,0.48,10.3,12.2,0.04,boa,,3.62,0.076,3.47,3.77,boa
+2019,principal,alternativo,infrequente,faixa_renda,Mais de ½ até 1 salário mínimo,13660,1490,24020000,51.7,50.6,52.8,12,0.5,11,13,0.04,boa,,3.56,0.077,3.41,3.71,boa
+2019,principal,alternativo,frequente,faixa_renda,Mais de 1 até 2 salários mínimos,10740,980,21600000,48.2,47,49.3,9.5,0.54,8.5,10.6,0.06,boa,,3.17,0.079,3.01,3.32,boa
+2019,principal,alternativo,infrequente,faixa_renda,Mais de 1 até 2 salários mínimos,11420,1160,23250000,51.8,50.7,53,10.7,0.51,9.8,11.8,0.05,boa,,3.33,0.081,3.17,3.48,boa
+2019,principal,alternativo,frequente,faixa_renda,Mais de 2 até 3 salários mínimos,3690,300,7040000,48.8,46.8,50.8,9,1.12,7,11.4,0.12,boa,,3.09,0.18,2.74,3.44,boa
+2019,principal,alternativo,infrequente,faixa_renda,Mais de 2 até 3 salários mínimos,3820,370,7400000,51.2,49.2,53.2,9.5,0.78,8.1,11.1,0.08,boa,,3.12,0.125,2.87,3.36,boa
+2019,principal,alternativo,frequente,faixa_renda,Mais de 3 até 5 salários mínimos,2550,180,4660000,46.1,43.6,48.6,7.6,0.94,6,9.7,0.12,boa,,2.77,0.127,2.52,3.02,boa
+2019,principal,alternativo,infrequente,faixa_renda,Mais de 3 até 5 salários mínimos,2940,230,5450000,53.9,51.4,56.4,7.6,0.76,6.2,9.2,0.1,boa,,2.88,0.125,2.64,3.13,boa
+2019,principal,alternativo,frequente,faixa_renda,Mais de 5 salários mínimos,2020,140,3100000,37.7,35.6,39.9,8.2,1.09,6.3,10.6,0.13,boa,,3.04,0.166,2.72,3.37,boa
+2019,principal,alternativo,infrequente,faixa_renda,Mais de 5 salários mínimos,3030,200,5110000,62.3,60.1,64.4,7.5,0.85,6,9.4,0.11,boa,,2.89,0.126,2.64,3.14,boa
+2019,principal,alternativo,frequente,escolaridade_grupo,Sem instrução e fundamental incompleto,15630,1890,25210000,45.6,44.6,46.6,12.9,0.5,11.9,13.9,0.04,boa,,3.97,0.079,3.81,4.12,boa
+2019,principal,alternativo,infrequente,escolaridade_grupo,Sem instrução e fundamental incompleto,19940,2180,30110000,54.4,53.4,55.4,12,0.41,11.2,12.8,0.03,boa,,3.62,0.062,3.5,3.74,boa
+2019,principal,alternativo,frequente,escolaridade_grupo,Fundamental completo e médio incompleto,5480,620,10330000,44.8,43.3,46.4,12.2,0.88,10.6,14.1,0.07,boa,,3.49,0.136,3.23,3.76,boa
+2019,principal,alternativo,infrequente,escolaridade_grupo,Fundamental completo e médio incompleto,6530,680,12720000,55.2,53.6,56.7,10.8,0.66,9.6,12.2,0.06,boa,,3.37,0.109,3.15,3.58,boa
+2019,principal,alternativo,frequente,escolaridade_grupo,Médio completo e superior incompleto,13370,1280,26950000,48.5,47.3,49.6,9.3,0.46,8.4,10.2,0.05,boa,,3.11,0.069,2.98,3.25,boa
+2019,principal,alternativo,infrequente,escolaridade_grupo,Médio completo e superior incompleto,13970,1420,28670000,51.5,50.4,52.7,10.4,0.44,9.5,11.3,0.04,boa,,3.29,0.07,3.15,3.43,boa
+2019,principal,alternativo,frequente,escolaridade_grupo,Superior completo,6640,550,12110000,48.1,46.6,49.6,8.7,0.72,7.4,10.2,0.08,boa,,3.05,0.101,2.85,3.25,boa
+2019,principal,alternativo,infrequente,escolaridade_grupo,Superior completo,6980,620,13080000,51.9,50.4,53.4,9.3,0.59,8.2,10.5,0.06,boa,,3.2,0.094,3.01,3.38,boa
+2019,principal,alternativo,frequente,cor_raca,Branca,14710,1400,31420000,45.6,44.6,46.7,10,0.44,9.2,10.9,0.04,boa,,3.25,0.067,3.12,3.38,boa
+2019,principal,alternativo,infrequente,cor_raca,Branca,17700,1820,37440000,54.4,53.3,55.4,11,0.4,10.3,11.8,0.04,boa,,3.47,0.067,3.34,3.6,boa
+2019,principal,alternativo,frequente,cor_raca,Preta,4760,570,8840000,48.4,46.7,50.2,12.1,0.8,10.7,13.8,0.07,boa,,3.79,0.122,3.55,4.03,boa
+2019,principal,alternativo,infrequente,cor_raca,Preta,5380,600,9410000,51.6,49.8,53.3,11.4,0.7,10.1,12.8,0.06,boa,,3.56,0.116,3.34,3.79,boa
+2019,principal,alternativo,frequente,cor_raca,Amarela,250,20,480000,32.7,27.1,38.8,5.2,1.77,2.6,10.1,0.34,imprecisa,,2.75,0.296,2.16,3.34,boa
+2019,principal,alternativo,infrequente,cor_raca,Amarela,420,30,990000,67.3,61.2,72.9,10.9,3.92,5.2,21.3,0.36,imprecisa,,3.01,0.473,2.08,3.94,cautela
+2019,principal,alternativo,frequente,cor_raca,Parda,21070,2300,33470000,48,47.2,48.9,11.2,0.42,10.4,12,0.04,boa,,3.54,0.064,3.41,3.66,boa
+2019,principal,alternativo,infrequente,cor_raca,Parda,23570,2410,36240000,52,51.1,52.8,10.6,0.35,9.9,11.3,0.03,boa,,3.31,0.055,3.2,3.42,boa
+2019,principal,alternativo,frequente,cor_raca,Indígena,320,40,380000,43.6,35.8,51.7,15.2,3.72,9.2,24,0.25,cautela,,4.06,0.487,3.1,5.02,boa
+2019,principal,alternativo,infrequente,cor_raca,Indígena,350,40,490000,56.4,48.3,64.2,10.1,2.34,6.3,15.7,0.23,cautela,,3.05,0.483,2.1,4.01,cautela
+2019,principal,alternativo,frequente,regiao,Norte,8890,820,6700000,53.6,52.1,55.1,8.2,0.44,7.4,9.1,0.05,boa,,3.13,0.076,2.99,3.28,boa
+2019,principal,alternativo,infrequente,regiao,Norte,8040,680,5800000,46.4,44.9,47.9,8.4,0.51,7.4,9.4,0.06,boa,,2.89,0.09,2.71,3.06,boa
+2019,principal,alternativo,frequente,regiao,Nordeste,12850,1500,18000000,42.8,41.8,43.7,11.1,0.42,10.3,12,0.04,boa,,3.63,0.06,3.52,3.75,boa
+2019,principal,alternativo,infrequente,regiao,Nordeste,17850,1880,24100000,57.2,56.3,58.2,10.3,0.35,9.7,11.1,0.03,boa,,3.39,0.056,3.28,3.49,boa
+2019,principal,alternativo,frequente,regiao,Sudeste,9520,1030,33940000,49.1,47.8,50.3,11.4,0.54,10.4,12.5,0.05,boa,,3.47,0.086,3.3,3.64,boa
+2019,principal,alternativo,infrequente,regiao,Sudeste,9920,1130,35210000,50.9,49.7,52.2,11.6,0.48,10.7,12.6,0.04,boa,,3.52,0.081,3.36,3.68,boa
+2019,principal,alternativo,frequente,regiao,Sul,4790,440,9980000,42.7,41.4,44,9.6,0.69,8.4,11.1,0.07,boa,,3.15,0.101,2.95,3.35,boa
+2019,principal,alternativo,infrequente,regiao,Sul,6490,660,13390000,57.3,56,58.6,10.7,0.54,9.6,11.8,0.05,boa,,3.34,0.089,3.17,3.52,boa
+2019,principal,alternativo,frequente,regiao,Centro-Oeste,5070,550,5970000,49.6,47.9,51.2,11.2,0.65,10,12.6,0.06,boa,,3.57,0.104,3.36,3.77,boa
+2019,principal,alternativo,infrequente,regiao,Centro-Oeste,5110,560,6070000,50.4,48.8,52.1,11.5,0.73,10.1,13,0.06,boa,,3.44,0.115,3.22,3.67,boa
+2019,principal,alguma_vez,participa,total,Todos,61660,6350,109910000,69.1,68.5,69.6,10.6,0.24,10.2,11.1,0.02,boa,,3.43,0.038,3.36,3.51,boa
+2019,principal,alguma_vez,nao_participa,total,Todos,26870,2900,49260000,30.9,30.4,31.5,11.3,0.34,10.7,12,0.03,boa,,3.4,0.056,3.29,3.51,boa
+2019,principal,alguma_vez,participa,faixa_etaria,18 a 24 anos,5100,520,13670000,61.9,60.1,63.6,10.3,0.81,8.8,12,0.08,boa,,3.29,0.118,3.06,3.52,boa
+2019,principal,alguma_vez,nao_participa,faixa_etaria,18 a 24 anos,3050,310,8410000,38.1,36.4,39.9,12.4,1.14,10.4,14.8,0.09,boa,,3.46,0.167,3.13,3.79,boa
+2019,principal,alguma_vez,participa,faixa_etaria,25 a 39 anos,17260,1620,31620000,68,66.9,69.1,9.9,0.43,9.1,10.8,0.04,boa,,3.28,0.065,3.15,3.4,boa
+2019,principal,alguma_vez,nao_participa,faixa_etaria,25 a 39 anos,8140,800,14890000,32,30.9,33.1,9.1,0.48,8.2,10,0.05,boa,,3.12,0.086,2.95,3.29,boa
+2019,principal,alguma_vez,participa,faixa_etaria,40 a 59 anos,23230,2750,40540000,72.2,71.3,73,12,0.37,11.3,12.7,0.03,boa,,3.67,0.053,3.56,3.77,boa
+2019,principal,alguma_vez,nao_participa,faixa_etaria,40 a 59 anos,9030,1010,15640000,27.8,27,28.7,11.3,0.58,10.2,12.5,0.05,boa,,3.36,0.091,3.18,3.54,boa
+2019,principal,alguma_vez,participa,faixa_etaria,60 anos ou mais,16080,1470,24080000,70,69,71,9.5,0.41,8.7,10.3,0.04,boa,,3.33,0.067,3.2,3.47,boa
+2019,principal,alguma_vez,nao_participa,faixa_etaria,60 anos ou mais,6650,770,10320000,30,29,31,13.6,0.79,12.1,15.2,0.06,boa,,3.8,0.115,3.57,4.02,boa
+2019,principal,alguma_vez,participa,sexo,Homem,26590,1440,47330000,63.5,62.6,64.3,5.6,0.27,5.1,6.1,0.05,boa,,2.33,0.047,2.24,2.43,boa
+2019,principal,alguma_vez,nao_participa,sexo,Homem,15070,1000,27220000,36.5,35.7,37.4,6.9,0.37,6.2,7.7,0.05,boa,,2.52,0.06,2.41,2.64,boa
+2019,principal,alguma_vez,participa,sexo,Mulher,35070,4910,62580000,74,73.2,74.7,14.4,0.36,13.7,15.1,0.03,boa,,4.27,0.055,4.16,4.37,boa
+2019,principal,alguma_vez,nao_participa,sexo,Mulher,11800,1890,22040000,26,25.3,26.8,16.7,0.61,15.5,17.9,0.04,boa,,4.47,0.093,4.29,4.66,boa
+2019,principal,alguma_vez,participa,faixa_renda,Até ¼ salário mínimo,6250,810,8390000,68.3,66.5,70,13.6,0.82,12.1,15.3,0.06,boa,,4.02,0.112,3.8,4.24,boa
+2019,principal,alguma_vez,nao_participa,faixa_renda,Até ¼ salário mínimo,2800,370,3890000,31.7,30,33.5,13.2,1.08,11.2,15.5,0.08,boa,,3.79,0.185,3.43,4.15,boa
+2019,principal,alguma_vez,participa,faixa_renda,Mais de ¼ até ½ salário mínimo,9450,1130,15660000,68.8,67.3,70.2,13.2,0.66,12,14.6,0.05,boa,,3.9,0.102,3.7,4.1,boa
+2019,principal,alguma_vez,nao_participa,faixa_renda,Mais de ¼ até ½ salário mínimo,4030,480,7110000,31.2,29.8,32.7,11.6,0.87,10,13.4,0.08,boa,,3.55,0.127,3.3,3.8,boa
+2019,principal,alguma_vez,participa,faixa_renda,Mais de ½ até 1 salário mínimo,18150,2030,32550000,70.1,69.1,71.1,11,0.39,10.2,11.8,0.04,boa,,3.58,0.062,3.46,3.7,boa
+2019,principal,alguma_vez,nao_participa,faixa_renda,Mais de ½ até 1 salário mínimo,7610,870,13900000,29.9,28.9,30.9,13.1,0.74,11.7,14.6,0.06,boa,,3.61,0.114,3.38,3.83,boa
+2019,principal,alguma_vez,participa,faixa_renda,Mais de 1 até 2 salários mínimos,15630,1450,31200000,69.6,68.4,70.7,9.7,0.46,8.9,10.7,0.05,boa,,3.2,0.071,3.06,3.34,boa
+2019,principal,alguma_vez,nao_participa,faixa_renda,Mais de 1 até 2 salários mínimos,6530,690,13650000,30.4,29.3,31.6,11.1,0.68,9.8,12.5,0.06,boa,,3.37,0.104,3.17,3.57,boa
+2019,principal,alguma_vez,participa,faixa_renda,Mais de 2 até 3 salários mínimos,5310,430,10160000,70.3,68.5,72.1,8.6,0.84,7.1,10.4,0.1,boa,,3.05,0.135,2.78,3.31,boa
+2019,principal,alguma_vez,nao_participa,faixa_renda,Mais de 2 até 3 salários mínimos,2210,240,4280000,29.7,27.9,31.5,10.7,1.08,8.8,13,0.1,boa,,3.23,0.178,2.88,3.58,boa
+2019,principal,alguma_vez,participa,faixa_renda,Mais de 3 até 5 salários mínimos,3750,290,6820000,67.4,65.3,69.5,8.1,0.87,6.6,10,0.11,boa,,2.98,0.116,2.75,3.2,boa
+2019,principal,alguma_vez,nao_participa,faixa_renda,Mais de 3 até 5 salários mínimos,1740,120,3290000,32.6,30.5,34.7,6.4,0.83,5,8.3,0.13,boa,,2.53,0.145,2.25,2.82,boa
+2019,principal,alguma_vez,participa,faixa_renda,Mais de 5 salários mínimos,3120,210,5100000,62.1,60,64.1,8.1,0.87,6.5,10,0.11,boa,,2.98,0.122,2.74,3.22,boa
+2019,principal,alguma_vez,nao_participa,faixa_renda,Mais de 5 salários mínimos,1930,130,3110000,37.9,35.9,40,7.3,0.97,5.6,9.4,0.13,boa,,2.89,0.167,2.57,3.22,boa
+2019,principal,alguma_vez,participa,escolaridade_grupo,Sem instrução e fundamental incompleto,24760,2810,38420000,69.4,68.5,70.4,12.1,0.39,11.4,12.9,0.03,boa,,3.83,0.062,3.71,3.95,boa
+2019,principal,alguma_vez,nao_participa,escolaridade_grupo,Sem instrução e fundamental incompleto,10810,1260,16900000,30.6,29.6,31.5,13,0.61,11.9,14.3,0.05,boa,,3.66,0.088,3.49,3.84,boa
+2019,principal,alguma_vez,participa,escolaridade_grupo,Fundamental completo e médio incompleto,8200,880,15380000,66.7,65.2,68.2,11.5,0.66,10.2,12.8,0.06,boa,,3.39,0.105,3.18,3.6,boa
+2019,principal,alguma_vez,nao_participa,escolaridade_grupo,Fundamental completo e médio incompleto,3800,420,7670000,33.3,31.8,34.8,11.4,0.85,9.8,13.2,0.07,boa,,3.49,0.148,3.2,3.78,boa
+2019,principal,alguma_vez,participa,escolaridade_grupo,Médio completo e superior incompleto,19190,1850,38550000,69.3,68.3,70.3,9.3,0.38,8.6,10.1,0.04,boa,,3.15,0.06,3.04,3.27,boa
+2019,principal,alguma_vez,nao_participa,escolaridade_grupo,Médio completo e superior incompleto,8150,860,17060000,30.7,29.7,31.7,11.1,0.61,10,12.3,0.05,boa,,3.31,0.095,3.13,3.5,boa
+2019,principal,alguma_vez,participa,escolaridade_grupo,Superior completo,9510,820,17560000,69.7,68.5,70.9,9.5,0.64,8.3,10.8,0.07,boa,,3.23,0.095,3.04,3.41,boa
+2019,principal,alguma_vez,nao_participa,escolaridade_grupo,Superior completo,4110,360,7630000,30.3,29.1,31.5,7.9,0.59,6.8,9.1,0.07,boa,,2.9,0.112,2.68,3.12,boa
+2019,principal,alguma_vez,participa,cor_raca,Branca,22080,2100,46650000,67.7,66.8,68.7,10.2,0.38,9.4,10.9,0.04,boa,,3.31,0.06,3.19,3.43,boa
+2019,principal,alguma_vez,nao_participa,cor_raca,Branca,10330,1120,22210000,32.3,31.3,33.2,11.5,0.53,10.5,12.5,0.05,boa,,3.49,0.089,3.32,3.66,boa
+2019,principal,alguma_vez,participa,cor_raca,Preta,7040,830,12760000,69.9,68.3,71.5,11.8,0.63,10.6,13.1,0.05,boa,,3.75,0.1,3.55,3.94,boa
+2019,principal,alguma_vez,nao_participa,cor_raca,Preta,3100,340,5490000,30.1,28.5,31.7,11.6,0.94,9.9,13.6,0.08,boa,,3.49,0.155,3.19,3.8,boa
+2019,principal,alguma_vez,participa,cor_raca,Amarela,400,30,810000,55.2,48.4,61.8,4.6,1.24,2.7,7.8,0.27,cautela,,2.4,0.239,1.93,2.87,boa
+2019,principal,alguma_vez,nao_participa,cor_raca,Amarela,270,20,660000,44.8,38.2,51.6,14.4,5.62,6.4,29.4,0.39,imprecisa,,3.57,0.647,2.29,4.85,cautela
+2019,principal,alguma_vez,participa,cor_raca,Parda,31700,3340,49160000,70.5,69.7,71.3,10.8,0.33,10.2,11.5,0.03,boa,,3.48,0.051,3.38,3.58,boa
+2019,principal,alguma_vez,nao_participa,cor_raca,Parda,12950,1380,20560000,29.5,28.7,30.3,11,0.51,10,12,0.05,boa,,3.27,0.074,3.13,3.42,boa
+2019,principal,alguma_vez,participa,cor_raca,Indígena,450,60,520000,60.6,50.9,69.5,13.6,2.83,8.9,20.2,0.21,cautela,,3.9,0.389,3.13,4.66,boa
+2019,principal,alguma_vez,nao_participa,cor_raca,Indígena,220,30,340000,39.4,30.5,49.1,10.3,3.11,5.5,18.3,0.3,imprecisa,,2.87,0.626,1.62,4.11,cautela
+2019,principal,alguma_vez,participa,regiao,Norte,12610,1120,9260000,74.1,72.7,75.4,8.1,0.37,7.4,8.8,0.05,boa,,3.05,0.063,2.93,3.17,boa
+2019,principal,alguma_vez,nao_participa,regiao,Norte,4330,380,3240000,25.9,24.6,27.3,8.9,0.72,7.6,10.4,0.08,boa,,2.93,0.132,2.67,3.19,boa
+2019,principal,alguma_vez,participa,regiao,Nordeste,21090,2300,29050000,69,68,70,10.5,0.33,9.9,11.2,0.03,boa,,3.55,0.049,3.45,3.64,boa
+2019,principal,alguma_vez,nao_participa,regiao,Nordeste,9610,1080,13060000,31,30,32,11,0.5,10.1,12,0.05,boa,,3.37,0.078,3.22,3.53,boa
+2019,principal,alguma_vez,participa,regiao,Sudeste,13300,1460,47310000,68.4,67.3,69.5,11.3,0.46,10.4,12.2,0.04,boa,,3.49,0.077,3.34,3.65,boa
+2019,principal,alguma_vez,nao_participa,regiao,Sudeste,6130,700,21840000,31.6,30.5,32.7,12,0.65,10.8,13.3,0.05,boa,,3.49,0.106,3.28,3.7,boa
+2019,principal,alguma_vez,participa,regiao,Sul,7630,700,16080000,68.8,67.5,70.1,9.7,0.55,8.7,10.8,0.06,boa,,3.16,0.081,3,3.32,boa
+2019,principal,alguma_vez,nao_participa,regiao,Sul,3650,410,7290000,31.2,29.9,32.5,11.4,0.72,10.1,12.9,0.06,boa,,3.47,0.122,3.23,3.71,boa
+2019,principal,alguma_vez,participa,regiao,Centro-Oeste,7040,780,8210000,68.1,66.4,69.9,11.9,0.61,10.7,13.1,0.05,boa,,3.65,0.094,3.47,3.84,boa
+2019,principal,alguma_vez,nao_participa,regiao,Centro-Oeste,3150,330,3840000,31.9,30.1,33.6,10.2,0.73,8.9,11.7,0.07,boa,,3.19,0.126,2.94,3.44,boa
+2019,principal,seis_categorias,Mais de uma vez por semana,total,Todos,14320,1640,25650000,16.1,15.7,16.6,12,0.5,11,13,0.04,boa,,3.69,0.074,3.54,3.83,boa
+2019,principal,seis_categorias,Uma vez por semana,total,Todos,18220,1820,34080000,21.4,20.9,22,9.9,0.4,9.1,10.7,0.04,boa,,3.24,0.064,3.12,3.37,boa
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,total,Todos,8580,900,14870000,9.3,9,9.7,11,0.66,9.7,12.3,0.06,boa,,3.48,0.086,3.32,3.65,boa
+2019,principal,seis_categorias,Algumas vezes no ano,total,Todos,17520,1720,29960000,18.8,18.3,19.3,10.4,0.4,9.6,11.2,0.04,boa,,3.45,0.064,3.32,3.57,boa
+2019,principal,seis_categorias,Uma vez no ano,total,Todos,3020,280,5350000,3.4,3.2,3.6,9.3,0.86,7.7,11.1,0.09,boa,,3.23,0.138,2.96,3.5,boa
+2019,principal,seis_categorias,Nenhuma vez,total,Todos,26870,2900,49260000,30.9,30.4,31.5,11.3,0.34,10.7,12,0.03,boa,,3.4,0.056,3.29,3.51,boa
+2019,principal,seis_categorias,Mais de uma vez por semana,faixa_etaria,18 a 24 anos,1020,110,2690000,12.2,10.9,13.6,9.9,1.53,7.2,13.3,0.16,cautela,,3.37,0.225,2.93,3.82,boa
+2019,principal,seis_categorias,Uma vez por semana,faixa_etaria,18 a 24 anos,1530,150,4110000,18.6,17.2,20.2,10.2,1.5,7.6,13.5,0.15,boa,,3.22,0.244,2.74,3.7,boa
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,faixa_etaria,18 a 24 anos,650,80,1830000,8.3,7.3,9.4,13.4,3.33,8.1,21.4,0.25,cautela,,3.44,0.311,2.83,4.05,boa
+2019,principal,seis_categorias,Algumas vezes no ano,faixa_etaria,18 a 24 anos,1600,150,4280000,19.4,18,20.9,9.5,1.25,7.3,12.3,0.13,boa,,3.28,0.204,2.88,3.68,boa
+2019,principal,seis_categorias,Uma vez no ano,faixa_etaria,18 a 24 anos,300,30,760000,3.4,2.8,4.1,9.2,2.45,5.4,15.3,0.27,imprecisa,,3.13,0.404,2.33,3.93,boa
+2019,principal,seis_categorias,Nenhuma vez,faixa_etaria,18 a 24 anos,3050,310,8410000,38.1,36.4,39.9,12.4,1.14,10.4,14.8,0.09,boa,,3.46,0.167,3.13,3.79,boa
+2019,principal,seis_categorias,Mais de uma vez por semana,faixa_etaria,25 a 39 anos,3780,400,7110000,15.3,14.4,16.2,11.4,1.03,9.5,13.6,0.09,boa,,3.49,0.145,3.2,3.77,boa
+2019,principal,seis_categorias,Uma vez por semana,faixa_etaria,25 a 39 anos,4990,460,9300000,20,19.2,20.8,8.7,0.69,7.5,10.2,0.08,boa,,3.03,0.105,2.82,3.24,boa
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,faixa_etaria,25 a 39 anos,2390,220,4320000,9.3,8.7,9.9,10.2,1.18,8.1,12.8,0.11,boa,,3.27,0.152,2.97,3.56,boa
+2019,principal,seis_categorias,Algumas vezes no ano,faixa_etaria,25 a 39 anos,5190,450,9210000,19.8,18.9,20.7,9.6,0.74,8.2,11.1,0.08,boa,,3.37,0.128,3.12,3.62,boa
+2019,principal,seis_categorias,Uma vez no ano,faixa_etaria,25 a 39 anos,910,90,1690000,3.6,3.2,4.1,10.7,1.86,7.5,14.9,0.17,cautela,,3.23,0.259,2.72,3.74,boa
+2019,principal,seis_categorias,Nenhuma vez,faixa_etaria,25 a 39 anos,8140,800,14890000,32,30.9,33.1,9.1,0.48,8.2,10,0.05,boa,,3.12,0.086,2.95,3.29,boa
+2019,principal,seis_categorias,Mais de uma vez por semana,faixa_etaria,40 a 59 anos,5720,730,10090000,18,17.2,18.8,13.4,0.83,11.8,15.1,0.06,boa,,3.95,0.121,3.71,4.18,boa
+2019,principal,seis_categorias,Uma vez por semana,faixa_etaria,40 a 59 anos,6840,810,13020000,23.2,22.2,24.1,11.6,0.68,10.3,13,0.06,boa,,3.48,0.097,3.29,3.67,boa
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,faixa_etaria,40 a 59 anos,3300,400,5440000,9.7,9.1,10.3,11.9,0.89,10.3,13.7,0.07,boa,,3.76,0.136,3.49,4.02,boa
+2019,principal,seis_categorias,Algumas vezes no ano,faixa_etaria,40 a 59 anos,6320,690,10210000,18.2,17.5,18.9,11.4,0.63,10.2,12.7,0.06,boa,,3.61,0.096,3.42,3.8,boa
+2019,principal,seis_categorias,Uma vez no ano,faixa_etaria,40 a 59 anos,1050,110,1780000,3.2,2.8,3.5,10.2,1.39,7.8,13.3,0.14,boa,,3.47,0.235,3.01,3.93,boa
+2019,principal,seis_categorias,Nenhuma vez,faixa_etaria,40 a 59 anos,9030,1010,15640000,27.8,27,28.7,11.3,0.58,10.2,12.5,0.05,boa,,3.36,0.091,3.18,3.54,boa
+2019,principal,seis_categorias,Mais de uma vez por semana,faixa_etaria,60 anos ou mais,3800,390,5760000,16.7,15.9,17.6,11.1,0.96,9.4,13.2,0.09,boa,,3.62,0.144,3.34,3.9,boa
+2019,principal,seis_categorias,Uma vez por semana,faixa_etaria,60 anos ou mais,4860,390,7660000,22.3,21.4,23.2,8.1,0.67,6.9,9.5,0.08,boa,,3.12,0.114,2.89,3.34,boa
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,faixa_etaria,60 anos ou mais,2230,200,3270000,9.5,8.9,10.2,9,0.93,7.4,11,0.1,boa,,3.34,0.166,3.01,3.67,boa
+2019,principal,seis_categorias,Algumas vezes no ano,faixa_etaria,60 anos ou mais,4420,430,6260000,18.2,17.4,19,10.6,0.75,9.2,12.2,0.07,boa,,3.41,0.113,3.19,3.63,boa
+2019,principal,seis_categorias,Uma vez no ano,faixa_etaria,60 anos ou mais,770,50,1120000,3.3,2.9,3.7,5.6,1.28,3.6,8.7,0.23,cautela,,2.9,0.271,2.36,3.43,boa
+2019,principal,seis_categorias,Nenhuma vez,faixa_etaria,60 anos ou mais,6650,770,10320000,30,29,31,13.6,0.79,12.1,15.2,0.06,boa,,3.8,0.115,3.57,4.02,boa
+2019,principal,seis_categorias,Mais de uma vez por semana,sexo,Homem,5210,300,9580000,12.9,12.3,13.5,6.4,0.66,5.2,7.8,0.1,boa,,2.45,0.107,2.24,2.66,boa
+2019,principal,seis_categorias,Uma vez por semana,sexo,Homem,7110,380,13730000,18.4,17.8,19.1,4.9,0.41,4.1,5.7,0.08,boa,,2.17,0.072,2.03,2.31,boa
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,sexo,Homem,3800,210,6320000,8.5,8,9,6.2,0.97,4.6,8.4,0.16,cautela,,2.43,0.117,2.2,2.66,boa
+2019,principal,seis_categorias,Algumas vezes no ano,sexo,Homem,8750,460,14620000,19.6,19,20.3,5.7,0.46,4.9,6.7,0.08,boa,,2.41,0.084,2.25,2.57,boa
+2019,principal,seis_categorias,Uma vez no ano,sexo,Homem,1730,80,3070000,4.1,3.8,4.5,4.2,0.77,3,6,0.18,cautela,,2.14,0.125,1.9,2.39,boa
+2019,principal,seis_categorias,Nenhuma vez,sexo,Homem,15070,1000,27220000,36.5,35.7,37.4,6.9,0.37,6.2,7.7,0.05,boa,,2.52,0.06,2.41,2.64,boa
+2019,principal,seis_categorias,Mais de uma vez por semana,sexo,Mulher,9110,1340,16060000,19,18.3,19.6,15.3,0.72,13.9,16.7,0.05,boa,,4.42,0.101,4.23,4.62,boa
+2019,principal,seis_categorias,Uma vez por semana,sexo,Mulher,11110,1430,20350000,24.1,23.3,24.8,13.2,0.58,12.1,14.4,0.04,boa,,3.97,0.094,3.78,4.15,boa
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,sexo,Mulher,4780,680,8540000,10.1,9.6,10.6,14.5,0.9,12.8,16.4,0.06,boa,,4.26,0.119,4.03,4.49,boa
+2019,principal,seis_categorias,Algumas vezes no ano,sexo,Mulher,8770,1260,15340000,18.1,17.5,18.8,14.9,0.64,13.6,16.1,0.04,boa,,4.44,0.095,4.25,4.62,boa
+2019,principal,seis_categorias,Uma vez no ano,sexo,Mulher,1300,200,2280000,2.7,2.4,3,16,1.71,12.9,19.7,0.11,boa,,4.69,0.259,4.18,5.2,boa
+2019,principal,seis_categorias,Nenhuma vez,sexo,Mulher,11800,1890,22040000,26,25.3,26.8,16.7,0.61,15.5,17.9,0.04,boa,,4.47,0.093,4.29,4.66,boa
+2019,principal,seis_categorias,Mais de uma vez por semana,faixa_renda,Até ¼ salário mínimo,1450,210,2040000,16.6,15.3,18,17.5,2.25,13.5,22.3,0.13,boa,,4.67,0.308,4.07,5.27,boa
+2019,principal,seis_categorias,Uma vez por semana,faixa_renda,Até ¼ salário mínimo,1540,210,2120000,17.3,16,18.6,15.4,1.63,12.5,18.9,0.11,boa,,4.15,0.199,3.75,4.54,boa
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,faixa_renda,Até ¼ salário mínimo,880,100,1180000,9.6,8.6,10.7,9.9,1.44,7.4,13.1,0.15,boa,,3.39,0.193,3.01,3.77,boa
+2019,principal,seis_categorias,Algumas vezes no ano,faixa_renda,Até ¼ salário mínimo,2000,240,2540000,20.7,19.4,22.1,11.2,1.07,9.3,13.5,0.1,boa,,3.81,0.173,3.47,4.15,boa
+2019,principal,seis_categorias,Uma vez no ano,faixa_renda,Até ¼ salário mínimo,380,50,500000,4.1,3.5,4.7,10.9,2.36,7,16.5,0.22,cautela,,3.39,0.329,2.75,4.04,boa
+2019,principal,seis_categorias,Nenhuma vez,faixa_renda,Até ¼ salário mínimo,2800,370,3890000,31.7,30,33.5,13.2,1.08,11.2,15.5,0.08,boa,,3.79,0.185,3.43,4.15,boa
+2019,principal,seis_categorias,Mais de uma vez por semana,faixa_renda,Mais de ¼ até ½ salário mínimo,2400,300,4130000,18.1,17,19.3,12.2,1.17,10.1,14.7,0.1,boa,,3.93,0.209,3.52,4.34,boa
+2019,principal,seis_categorias,Uma vez por semana,faixa_renda,Mais de ¼ até ½ salário mínimo,2480,330,4120000,18.1,16.8,19.4,13.5,1.18,11.4,16,0.09,boa,,3.83,0.173,3.49,4.17,boa
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,faixa_renda,Mais de ¼ até ½ salário mínimo,1250,170,2150000,9.4,8.6,10.3,17.7,2.46,13.3,23,0.14,boa,,4.12,0.248,3.64,4.61,boa
+2019,principal,seis_categorias,Algumas vezes no ano,faixa_renda,Mais de ¼ até ½ salário mínimo,2810,280,4410000,19.4,18.2,20.6,11.8,1.1,9.8,14.1,0.09,boa,,3.79,0.184,3.43,4.16,boa
+2019,principal,seis_categorias,Uma vez no ano,faixa_renda,Mais de ¼ até ½ salário mínimo,520,40,850000,3.7,3.2,4.4,13.3,2.89,8.6,20.1,0.22,cautela,,4.06,0.531,3.01,5.11,boa
+2019,principal,seis_categorias,Nenhuma vez,faixa_renda,Mais de ¼ até ½ salário mínimo,4030,480,7110000,31.2,29.8,32.7,11.6,0.87,10,13.4,0.08,boa,,3.55,0.127,3.3,3.8,boa
+2019,principal,seis_categorias,Mais de uma vez por semana,faixa_renda,Mais de ½ até 1 salário mínimo,4460,570,8090000,17.4,16.7,18.2,12.7,0.83,11.2,14.4,0.07,boa,,3.85,0.121,3.61,4.09,boa
+2019,principal,seis_categorias,Uma vez por semana,faixa_renda,Mais de ½ até 1 salário mínimo,5090,560,9870000,21.2,20.2,22.4,10.4,0.76,9,12,0.07,boa,,3.46,0.118,3.23,3.7,boa
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,faixa_renda,Mais de ½ até 1 salário mínimo,2550,280,4470000,9.6,9,10.2,10.2,0.99,8.4,12.3,0.1,boa,,3.53,0.16,3.21,3.84,boa
+2019,principal,seis_categorias,Algumas vezes no ano,faixa_renda,Mais de ½ até 1 salário mínimo,5100,520,8430000,18.2,17.4,19,11.1,0.72,9.8,12.6,0.06,boa,,3.59,0.108,3.38,3.8,boa
+2019,principal,seis_categorias,Uma vez no ano,faixa_renda,Mais de ½ até 1 salário mínimo,950,100,1690000,3.6,3.3,4,7,1.11,5.1,9.6,0.16,cautela,,2.97,0.186,2.6,3.34,boa
+2019,principal,seis_categorias,Nenhuma vez,faixa_renda,Mais de ½ até 1 salário mínimo,7610,870,13900000,29.9,28.9,30.9,13.1,0.74,11.7,14.6,0.06,boa,,3.61,0.114,3.38,3.83,boa
+2019,principal,seis_categorias,Mais de uma vez por semana,faixa_renda,Mais de 1 até 2 salários mínimos,3680,350,7440000,16.6,15.7,17.5,10.8,1.07,8.9,13.1,0.1,boa,,3.42,0.148,3.13,3.71,boa
+2019,principal,seis_categorias,Uma vez por semana,faixa_renda,Mais de 1 até 2 salários mínimos,4860,410,9960000,22.2,21.3,23.2,8,0.61,6.9,9.3,0.08,boa,,2.86,0.101,2.66,3.05,boa
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,faixa_renda,Mais de 1 até 2 salários mínimos,2200,220,4200000,9.4,8.7,10.1,10.9,1.33,8.5,13.8,0.12,boa,,3.46,0.163,3.14,3.78,boa
+2019,principal,seis_categorias,Algumas vezes no ano,faixa_renda,Mais de 1 até 2 salários mínimos,4200,410,8220000,18.3,17.5,19.2,10.4,0.83,8.9,12.2,0.08,boa,,3.3,0.131,3.04,3.55,boa
+2019,principal,seis_categorias,Uma vez no ano,faixa_renda,Mais de 1 até 2 salários mínimos,690,60,1380000,3.1,2.7,3.5,8.6,1.47,6.1,12,0.17,cautela,,3.05,0.252,2.56,3.55,boa
+2019,principal,seis_categorias,Nenhuma vez,faixa_renda,Mais de 1 até 2 salários mínimos,6530,690,13650000,30.4,29.3,31.6,11.1,0.68,9.8,12.5,0.06,boa,,3.37,0.104,3.17,3.57,boa
+2019,principal,seis_categorias,Mais de uma vez por semana,faixa_renda,Mais de 2 até 3 salários mínimos,1120,100,2080000,14.4,13.2,15.8,9.9,1.62,7.1,13.5,0.16,cautela,,3.05,0.233,2.6,3.51,boa
+2019,principal,seis_categorias,Uma vez por semana,faixa_renda,Mais de 2 até 3 salários mínimos,1800,140,3630000,25.1,23.4,26.9,8.6,1.83,5.6,12.9,0.21,cautela,,3.06,0.306,2.46,3.66,boa
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,faixa_renda,Mais de 2 até 3 salários mínimos,770,70,1330000,9.2,8.2,10.4,8.7,1.79,5.8,12.9,0.21,cautela,,3.21,0.265,2.69,3.73,boa
+2019,principal,seis_categorias,Algumas vezes no ano,faixa_renda,Mais de 2 até 3 salários mínimos,1390,120,2710000,18.8,17.3,20.3,8,1.17,6,10.6,0.15,boa,,2.97,0.183,2.61,3.33,boa
+2019,principal,seis_categorias,Uma vez no ano,faixa_renda,Mais de 2 até 3 salários mínimos,220,10,400000,2.8,2.3,3.5,6.1,2.32,2.8,12.8,0.38,imprecisa,,2.88,0.399,2.08,3.68,boa
+2019,principal,seis_categorias,Nenhuma vez,faixa_renda,Mais de 2 até 3 salários mínimos,2210,240,4280000,29.7,27.9,31.5,10.7,1.08,8.8,13,0.1,boa,,3.23,0.178,2.88,3.58,boa
+2019,principal,seis_categorias,Mais de uma vez por semana,faixa_renda,Mais de 3 até 5 salários mínimos,690,60,1140000,11.3,9.9,12.8,7.6,1.29,5.4,10.5,0.17,cautela,,3.04,0.218,2.61,3.47,boa
+2019,principal,seis_categorias,Uma vez por semana,faixa_renda,Mais de 3 até 5 salários mínimos,1340,90,2590000,25.6,23.6,27.8,7.7,1.29,5.5,10.6,0.17,cautela,,2.66,0.174,2.32,3,boa
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,faixa_renda,Mais de 3 até 5 salários mínimos,520,30,930000,9.2,8,10.5,7.5,2.72,3.6,14.9,0.36,imprecisa,,2.76,0.31,2.15,3.37,boa
+2019,principal,seis_categorias,Algumas vezes no ano,faixa_renda,Mais de 3 até 5 salários mínimos,1060,90,1870000,18.5,16.9,20.3,8.5,1.35,6.2,11.5,0.16,cautela,,3.34,0.223,2.9,3.78,boa
+2019,principal,seis_categorias,Uma vez no ano,faixa_renda,Mais de 3 até 5 salários mínimos,130,20,290000,2.8,2.2,3.7,14.4,6.64,5.3,33.5,0.46,imprecisa,,3.85,0.849,2.12,5.58,cautela
+2019,principal,seis_categorias,Nenhuma vez,faixa_renda,Mais de 3 até 5 salários mínimos,1740,120,3290000,32.6,30.5,34.7,6.4,0.83,5,8.3,0.13,boa,,2.53,0.145,2.25,2.82,boa
+2019,principal,seis_categorias,Mais de uma vez por semana,faixa_renda,Mais de 5 salários mínimos,510,40,710000,8.6,7.4,9.9,12.1,2.24,8.3,17.2,0.19,cautela,,3.33,0.299,2.74,3.92,boa
+2019,principal,seis_categorias,Uma vez por semana,faixa_renda,Mais de 5 salários mínimos,1100,70,1780000,21.7,19.8,23.7,7.4,1.57,4.9,11.1,0.21,cautela,,2.97,0.253,2.47,3.46,boa
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,faixa_renda,Mais de 5 salários mínimos,410,30,610000,7.4,6.4,8.5,5.9,1.47,3.5,9.5,0.25,imprecisa,,2.94,0.252,2.45,3.44,boa
+2019,principal,seis_categorias,Algumas vezes no ano,faixa_renda,Mais de 5 salários mínimos,960,70,1770000,21.5,19.7,23.5,7.7,1.64,5,11.6,0.21,cautela,,2.93,0.235,2.47,3.39,boa
+2019,principal,seis_categorias,Uma vez no ano,faixa_renda,Mais de 5 salários mínimos,140,,230000,2.9,2.2,3.6,9.9,6.05,2.7,30.1,0.61,imprecisa,,2.55,0.566,1.41,3.69,cautela
+2019,principal,seis_categorias,Nenhuma vez,faixa_renda,Mais de 5 salários mínimos,1930,130,3110000,37.9,35.9,40,7.3,0.97,5.6,9.4,0.13,boa,,2.89,0.167,2.57,3.22,boa
+2019,principal,seis_categorias,Mais de uma vez por semana,escolaridade_grupo,Sem instrução e fundamental incompleto,5640,760,9070000,16.4,15.7,17.2,14.7,0.86,13.1,16.4,0.06,boa,,4.33,0.128,4.08,4.58,boa
+2019,principal,seis_categorias,Uma vez por semana,escolaridade_grupo,Sem instrução e fundamental incompleto,6260,710,10460000,18.9,18.2,19.7,12.1,0.78,10.6,13.7,0.07,boa,,3.78,0.126,3.53,4.02,boa
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,escolaridade_grupo,Sem instrução e fundamental incompleto,3730,420,5670000,10.3,9.7,10.8,11.4,0.85,9.9,13.2,0.07,boa,,3.74,0.137,3.47,4,boa
+2019,principal,seis_categorias,Algumas vezes no ano,escolaridade_grupo,Sem instrução e fundamental incompleto,7710,800,10960000,19.8,19.1,20.5,11.4,0.6,10.3,12.6,0.05,boa,,3.65,0.092,3.47,3.83,boa
+2019,principal,seis_categorias,Uma vez no ano,escolaridade_grupo,Sem instrução e fundamental incompleto,1430,120,2250000,4.1,3.7,4.5,7.5,1.06,5.7,9.8,0.14,boa,,3.19,0.194,2.81,3.57,boa
+2019,principal,seis_categorias,Nenhuma vez,escolaridade_grupo,Sem instrução e fundamental incompleto,10810,1260,16900000,30.6,29.6,31.5,13,0.61,11.9,14.3,0.05,boa,,3.66,0.088,3.49,3.84,boa
+2019,principal,seis_categorias,Mais de uma vez por semana,escolaridade_grupo,Fundamental completo e médio incompleto,1920,240,3510000,15.2,14.1,16.4,14.2,1.49,11.5,17.4,0.11,boa,,3.89,0.227,3.45,4.34,boa
+2019,principal,seis_categorias,Uma vez por semana,escolaridade_grupo,Fundamental completo e médio incompleto,2430,250,4800000,20.8,19.6,22.1,10.4,1.29,8.2,13.3,0.12,boa,,3.24,0.206,2.83,3.64,boa
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,escolaridade_grupo,Fundamental completo e médio incompleto,1120,130,2020000,8.8,8,9.6,13.1,1.71,10.1,16.8,0.13,boa,,3.41,0.237,2.94,3.87,boa
+2019,principal,seis_categorias,Algumas vezes no ano,escolaridade_grupo,Fundamental completo e médio incompleto,2310,220,4250000,18.4,17.3,19.6,10.3,0.99,8.5,12.5,0.1,boa,,3.26,0.158,2.95,3.56,boa
+2019,principal,seis_categorias,Uma vez no ano,escolaridade_grupo,Fundamental completo e médio incompleto,420,40,800000,3.5,2.9,4.1,7.7,2.22,4.3,13.4,0.29,cautela,,2.77,0.316,2.15,3.4,boa
+2019,principal,seis_categorias,Nenhuma vez,escolaridade_grupo,Fundamental completo e médio incompleto,3800,420,7670000,33.3,31.8,34.8,11.4,0.85,9.8,13.2,0.07,boa,,3.49,0.148,3.2,3.78,boa
+2019,principal,seis_categorias,Mais de uma vez por semana,escolaridade_grupo,Médio completo e superior incompleto,4730,440,9500000,17.1,16.3,17.9,8.9,0.67,7.7,10.3,0.08,boa,,3.12,0.11,2.91,3.34,boa
+2019,principal,seis_categorias,Uma vez por semana,escolaridade_grupo,Médio completo e superior incompleto,6160,600,12500000,22.5,21.5,23.5,9.2,0.63,8,10.5,0.07,boa,,3.03,0.101,2.83,3.23,boa
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,escolaridade_grupo,Médio completo e superior incompleto,2480,240,4940000,8.9,8.3,9.5,10.3,1.45,7.8,13.5,0.14,boa,,3.3,0.157,2.99,3.61,boa
+2019,principal,seis_categorias,Algumas vezes no ano,escolaridade_grupo,Médio completo e superior incompleto,4960,480,9980000,17.9,17.1,18.8,9.1,0.67,7.8,10.5,0.07,boa,,3.25,0.113,3.03,3.47,boa
+2019,principal,seis_categorias,Uma vez no ano,escolaridade_grupo,Médio completo e superior incompleto,850,90,1630000,2.9,2.6,3.3,10.7,1.62,7.9,14.3,0.15,cautela,,3.23,0.251,2.73,3.72,boa
+2019,principal,seis_categorias,Nenhuma vez,escolaridade_grupo,Médio completo e superior incompleto,8150,860,17060000,30.7,29.7,31.7,11.1,0.61,10,12.3,0.05,boa,,3.31,0.095,3.13,3.5,boa
+2019,principal,seis_categorias,Mais de uma vez por semana,escolaridade_grupo,Superior completo,2030,190,3560000,14.1,13.1,15.3,11.1,1.85,7.9,15.3,0.17,cautela,,3.35,0.227,2.91,3.8,boa
+2019,principal,seis_categorias,Uma vez por semana,escolaridade_grupo,Superior completo,3370,250,6320000,25.1,23.8,26.4,7.1,0.73,5.8,8.7,0.1,boa,,2.79,0.128,2.54,3.04,boa
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,escolaridade_grupo,Superior completo,1240,110,2220000,8.8,8,9.8,9.4,1.45,6.9,12.6,0.15,cautela,,3.31,0.2,2.92,3.71,boa
+2019,principal,seis_categorias,Algumas vezes no ano,escolaridade_grupo,Superior completo,2540,240,4780000,19,17.9,20.1,10.9,1.21,8.7,13.5,0.11,boa,,3.58,0.189,3.21,3.95,boa
+2019,principal,seis_categorias,Uma vez no ano,escolaridade_grupo,Superior completo,330,30,670000,2.7,2.2,3.2,13.7,3.52,8.1,22.2,0.26,cautela,,3.89,0.453,3,4.79,boa
+2019,principal,seis_categorias,Nenhuma vez,escolaridade_grupo,Superior completo,4110,360,7630000,30.3,29.1,31.5,7.9,0.59,6.8,9.1,0.07,boa,,2.9,0.112,2.68,3.12,boa
+2019,principal,seis_categorias,Mais de uma vez por semana,cor_raca,Branca,4300,450,9250000,13.4,12.8,14.1,11.6,0.99,9.8,13.7,0.09,boa,,3.49,0.129,3.24,3.75,boa
+2019,principal,seis_categorias,Uma vez por semana,cor_raca,Branca,7080,630,15660000,22.7,21.9,23.6,9,0.57,7.9,10.2,0.06,boa,,3.02,0.086,2.85,3.19,boa
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,cor_raca,Branca,3330,320,6510000,9.5,9,9.9,10.3,0.89,8.7,12.2,0.09,boa,,3.45,0.132,3.19,3.71,boa
+2019,principal,seis_categorias,Algumas vezes no ano,cor_raca,Branca,6320,590,12960000,18.8,18.1,19.6,10.5,0.7,9.2,11.9,0.07,boa,,3.47,0.111,3.25,3.69,boa
+2019,principal,seis_categorias,Uma vez no ano,cor_raca,Branca,1040,100,2270000,3.3,3,3.6,9.8,1.48,7.3,13.1,0.15,cautela,,3.26,0.204,2.86,3.66,boa
+2019,principal,seis_categorias,Nenhuma vez,cor_raca,Branca,10330,1120,22210000,32.3,31.3,33.2,11.5,0.53,10.5,12.5,0.05,boa,,3.49,0.089,3.32,3.66,boa
+2019,principal,seis_categorias,Mais de uma vez por semana,cor_raca,Preta,1940,250,3640000,20,18.7,21.3,12.5,1.12,10.4,14.8,0.09,boa,,3.79,0.178,3.44,4.14,boa
+2019,principal,seis_categorias,Uma vez por semana,cor_raca,Preta,1900,210,3510000,19.2,17.9,20.6,12.1,1.34,9.7,15,0.11,boa,,3.78,0.216,3.36,4.2,boa
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,cor_raca,Preta,910,120,1690000,9.2,8.2,10.4,11.5,1.55,8.8,14.9,0.14,boa,,3.79,0.227,3.34,4.23,boa
+2019,principal,seis_categorias,Algumas vezes no ano,cor_raca,Preta,1920,220,3300000,18.1,16.7,19.5,11.6,1.17,9.5,14.1,0.1,boa,,3.76,0.201,3.37,4.16,boa
+2019,principal,seis_categorias,Uma vez no ano,cor_raca,Preta,360,30,620000,3.4,2.8,4.1,8,2.74,4,15.4,0.34,imprecisa,,3.12,0.387,2.36,3.89,boa
+2019,principal,seis_categorias,Nenhuma vez,cor_raca,Preta,3100,340,5490000,30.1,28.5,31.7,11.6,0.94,9.9,13.6,0.08,boa,,3.49,0.155,3.19,3.8,boa
+2019,principal,seis_categorias,Mais de uma vez por semana,cor_raca,Amarela,70,,140000,9.4,6.1,14.3,7.3,3.52,2.5,19,0.49,imprecisa,,3.3,0.631,1.97,4.62,cautela
+2019,principal,seis_categorias,Uma vez por semana,cor_raca,Amarela,120,,250000,16.9,12.7,22.1,4.5,2.74,1.3,14.9,0.61,imprecisa,,2.8,0.424,1.93,3.67,cautela
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,cor_raca,Amarela,60,,90000,6.4,4.5,9,4.2,2.12,1.3,12.6,0.5,imprecisa,,1.81,0.451,0.79,2.83,cautela
+2019,principal,seis_categorias,Algumas vezes no ano,cor_raca,Amarela,130,,310000,21.1,15.5,28,3.7,1.68,1.4,9.1,0.46,imprecisa,,1.86,0.39,1.06,2.66,cautela
+2019,principal,seis_categorias,Uma vez no ano,cor_raca,Amarela,20,,20000,1.4,0.8,2.6,4.8,3.43,0.2,56.1,0.72,imprecisa,,2.42,1.055,-2.12,6.95,imprecisa
+2019,principal,seis_categorias,Nenhuma vez,cor_raca,Amarela,270,20,660000,44.8,38.2,51.6,14.4,5.62,6.4,29.4,0.39,imprecisa,,3.57,0.647,2.29,4.85,cautela
+2019,principal,seis_categorias,Mais de uma vez por semana,cor_raca,Parda,7870,920,12450000,17.9,17.2,18.5,12.1,0.67,10.9,13.5,0.06,boa,,3.8,0.111,3.59,4.02,boa
+2019,principal,seis_categorias,Uma vez por semana,cor_raca,Parda,9000,940,14540000,20.9,20.1,21.6,10.2,0.62,9.1,11.5,0.06,boa,,3.35,0.1,3.15,3.54,boa
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,cor_raca,Parda,4210,440,6480000,9.3,8.8,9.8,11.5,1.14,9.5,13.9,0.1,boa,,3.46,0.132,3.2,3.72,boa
+2019,principal,seis_categorias,Algumas vezes no ano,cor_raca,Parda,9030,890,13260000,19,18.4,19.7,10.2,0.5,9.2,11.2,0.05,boa,,3.39,0.082,3.23,3.55,boa
+2019,principal,seis_categorias,Uma vez no ano,cor_raca,Parda,1590,140,2430000,3.5,3.2,3.8,9,1.19,6.9,11.6,0.13,boa,,3.21,0.206,2.81,3.62,boa
+2019,principal,seis_categorias,Nenhuma vez,cor_raca,Parda,12950,1380,20560000,29.5,28.7,30.3,11,0.51,10,12,0.05,boa,,3.27,0.074,3.13,3.42,boa
+2019,principal,seis_categorias,Mais de uma vez por semana,cor_raca,Indígena,140,10,170000,19.4,14.3,25.7,11.4,6.11,3.7,30.5,0.53,imprecisa,,3.62,0.619,2.36,4.87,cautela
+2019,principal,seis_categorias,Uma vez por semana,cor_raca,Indígena,120,20,130000,14.5,10.8,19.2,19.2,6.27,9.5,35,0.33,imprecisa,,4.85,1.026,2.77,6.92,cautela
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,cor_raca,Indígena,60,,80000,9.6,6.6,13.8,16.5,7.92,5.4,40.9,0.48,imprecisa,,3.77,1.118,1.34,6.21,cautela
+2019,principal,seis_categorias,Algumas vezes no ano,cor_raca,Indígena,110,10,130000,15.5,11,21.4,7.4,2.65,3.5,15.1,0.36,imprecisa,,3.28,0.588,2.06,4.5,cautela
+2019,principal,seis_categorias,Uma vez no ano,cor_raca,Indígena,20,,10000,1.5,0.7,3,31.3,16.31,1.7,92.2,0.52,imprecisa,,5.53,1.802,-2.23,13.28,imprecisa
+2019,principal,seis_categorias,Nenhuma vez,cor_raca,Indígena,220,30,340000,39.4,30.5,49.1,10.3,3.11,5.5,18.3,0.3,imprecisa,,2.87,0.626,1.62,4.11,cautela
+2019,principal,seis_categorias,Mais de uma vez por semana,regiao,Norte,3380,310,2500000,20,19,21.1,8.2,0.72,6.9,9.7,0.09,boa,,3.11,0.122,2.87,3.35,boa
+2019,principal,seis_categorias,Uma vez por semana,regiao,Norte,3860,350,2880000,23.1,21.9,24.3,8.2,0.61,7,9.4,0.07,boa,,3.1,0.109,2.89,3.32,boa
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,regiao,Norte,1650,150,1310000,10.5,9.8,11.3,8.5,1.02,6.7,10.8,0.12,boa,,3.25,0.167,2.93,3.58,boa
+2019,principal,seis_categorias,Algumas vezes no ano,regiao,Norte,3160,250,2110000,16.9,15.9,17.9,7.7,0.72,6.4,9.3,0.09,boa,,2.84,0.108,2.63,3.06,boa
+2019,principal,seis_categorias,Uma vez no ano,regiao,Norte,550,50,440000,3.6,3,4.2,7.6,1.47,5.1,11,0.19,cautela,,2.78,0.238,2.31,3.25,boa
+2019,principal,seis_categorias,Nenhuma vez,regiao,Norte,4330,380,3240000,25.9,24.6,27.3,8.9,0.72,7.6,10.4,0.08,boa,,2.93,0.132,2.67,3.19,boa
+2019,principal,seis_categorias,Mais de uma vez por semana,regiao,Nordeste,4700,600,6880000,16.3,15.7,17,12.1,0.67,10.9,13.5,0.06,boa,,3.85,0.101,3.66,4.05,boa
+2019,principal,seis_categorias,Uma vez por semana,regiao,Nordeste,5260,580,7200000,17.1,16.4,17.8,10.2,0.58,9.1,11.4,0.06,boa,,3.47,0.087,3.3,3.64,boa
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,regiao,Nordeste,2890,320,3920000,9.3,8.8,9.9,11,0.85,9.4,12.8,0.08,boa,,3.55,0.12,3.32,3.78,boa
+2019,principal,seis_categorias,Algumas vezes no ano,regiao,Nordeste,6910,680,9190000,21.8,21.1,22.6,9.6,0.51,8.6,10.6,0.05,boa,,3.4,0.082,3.24,3.56,boa
+2019,principal,seis_categorias,Uma vez no ano,regiao,Nordeste,1330,120,1860000,4.4,4,4.9,9.7,1.32,7.4,12.6,0.14,boa,,3.39,0.232,2.94,3.85,boa
+2019,principal,seis_categorias,Nenhuma vez,regiao,Nordeste,9610,1080,13060000,31,30,32,11,0.5,10.1,12,0.05,boa,,3.37,0.078,3.22,3.53,boa
+2019,principal,seis_categorias,Mais de uma vez por semana,regiao,Sudeste,3340,410,11680000,16.9,16.1,17.8,13.1,0.94,11.4,15.1,0.07,boa,,3.77,0.138,3.5,4.04,boa
+2019,principal,seis_categorias,Uma vez por semana,regiao,Sudeste,4480,440,16530000,23.9,22.8,25,10,0.71,8.7,11.5,0.07,boa,,3.19,0.117,2.96,3.43,boa
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,regiao,Sudeste,1710,180,5720000,8.3,7.7,8.9,12,1.47,9.4,15.2,0.12,boa,,3.63,0.18,3.28,3.98,boa
+2019,principal,seis_categorias,Algumas vezes no ano,regiao,Sudeste,3280,380,11480000,16.6,15.8,17.5,11.3,0.83,9.8,13,0.07,boa,,3.64,0.136,3.38,3.91,boa
+2019,principal,seis_categorias,Uma vez no ano,regiao,Sudeste,500,40,1890000,2.7,2.4,3.1,8.1,1.8,5.2,12.4,0.22,cautela,,3.09,0.271,2.56,3.62,boa
+2019,principal,seis_categorias,Nenhuma vez,regiao,Sudeste,6130,700,21840000,31.6,30.5,32.7,12,0.65,10.8,13.3,0.05,boa,,3.49,0.106,3.28,3.7,boa
+2019,principal,seis_categorias,Mais de uma vez por semana,regiao,Sul,1110,110,2440000,10.4,9.6,11.4,10.2,1.47,7.7,13.5,0.14,boa,,3.34,0.203,2.94,3.74,boa
+2019,principal,seis_categorias,Uma vez por semana,regiao,Sul,2280,210,4750000,20.3,19.3,21.4,9.7,0.87,8.2,11.6,0.09,boa,,3.09,0.134,2.83,3.35,boa
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,regiao,Sul,1390,130,2780000,11.9,11.1,12.8,9,1.05,7.1,11.3,0.12,boa,,3.1,0.159,2.79,3.42,boa
+2019,principal,seis_categorias,Algumas vezes no ano,regiao,Sul,2490,210,5300000,22.7,21.4,24,9.3,0.8,7.9,11,0.09,boa,,3.16,0.126,2.91,3.41,boa
+2019,principal,seis_categorias,Uma vez no ano,regiao,Sul,350,40,800000,3.4,3,3.9,12.4,2.14,8.8,17.3,0.17,cautela,,3.35,0.325,2.71,3.99,boa
+2019,principal,seis_categorias,Nenhuma vez,regiao,Sul,3650,410,7290000,31.2,29.9,32.5,11.4,0.72,10.1,12.9,0.06,boa,,3.47,0.122,3.23,3.71,boa
+2019,principal,seis_categorias,Mais de uma vez por semana,regiao,Centro-Oeste,1790,200,2140000,17.7,16.6,19,11.5,1.13,9.5,13.9,0.1,boa,,3.75,0.178,3.4,4.1,boa
+2019,principal,seis_categorias,Uma vez por semana,regiao,Centro-Oeste,2340,230,2720000,22.6,21.3,23.8,10.2,0.96,8.5,12.3,0.09,boa,,3.37,0.147,3.08,3.65,boa
+2019,principal,seis_categorias,De 2 a 3 vezes por mês,regiao,Centro-Oeste,940,120,1120000,9.3,8.4,10.3,13.2,1.91,9.9,17.4,0.14,boa,,3.71,0.252,3.22,4.21,boa
+2019,principal,seis_categorias,Algumas vezes no ano,regiao,Centro-Oeste,1680,200,1880000,15.6,14.5,16.7,14.7,1.55,11.9,18,0.11,boa,,3.98,0.221,3.55,4.41,boa
+2019,principal,seis_categorias,Uma vez no ano,regiao,Centro-Oeste,290,20,360000,3,2.5,3.5,8.1,2.08,4.9,13.3,0.26,imprecisa,,3.38,0.341,2.7,4.05,boa
+2019,principal,seis_categorias,Nenhuma vez,regiao,Centro-Oeste,3150,330,3840000,31.9,30.1,33.6,10.2,0.73,8.9,11.7,0.07,boa,,3.19,0.126,2.94,3.44,boa
+2019,so_proprio,principal,frequente,total,Todos,32190,3380,59050000,37.9,37.2,38.5,10.6,0.32,10,11.3,0.03,boa,,3.41,0.051,3.31,3.51,boa
+2019,so_proprio,principal,infrequente,total,Todos,54670,5430,96900000,62.1,61.5,62.8,10.4,0.23,9.9,10.8,0.02,boa,,3.32,0.038,3.25,3.4,boa
+2019,so_proprio,principal,frequente,faixa_etaria,18 a 24 anos,2510,260,6700000,30.7,29,32.5,10.1,1.09,8.1,12.4,0.11,boa,,3.27,0.174,2.93,3.61,boa
+2019,so_proprio,principal,infrequente,faixa_etaria,18 a 24 anos,5540,560,15100000,69.3,67.5,71,11.2,0.8,9.8,12.9,0.07,boa,,3.35,0.112,3.13,3.57,boa
+2019,so_proprio,principal,frequente,faixa_etaria,25 a 39 anos,8710,860,16280000,35.4,34.1,36.6,9.9,0.59,8.8,11.1,0.06,boa,,3.23,0.09,3.05,3.4,boa
+2019,so_proprio,principal,infrequente,faixa_etaria,25 a 39 anos,16460,1520,29750000,64.6,63.4,65.9,9.4,0.38,8.6,10.1,0.04,boa,,3.2,0.063,3.08,3.32,boa
+2019,so_proprio,principal,frequente,faixa_etaria,40 a 59 anos,12460,1520,22930000,41.2,40.3,42.2,12.3,0.53,11.3,13.3,0.04,boa,,3.66,0.075,3.52,3.81,boa
+2019,so_proprio,principal,infrequente,faixa_etaria,40 a 59 anos,19460,2140,32670000,58.8,57.8,59.7,11.1,0.37,10.4,11.8,0.03,boa,,3.46,0.058,3.34,3.57,boa
+2019,so_proprio,principal,frequente,faixa_etaria,60 anos ou mais,8500,750,13140000,40.4,39.3,41.5,8.9,0.54,7.9,10,0.06,boa,,3.26,0.09,3.09,3.44,boa
+2019,so_proprio,principal,infrequente,faixa_etaria,60 anos ou mais,13200,1210,19380000,59.6,58.5,60.7,10,0.46,9.1,10.9,0.05,boa,,3.26,0.068,3.13,3.4,boa
+2019,so_proprio,principal,frequente,sexo,Homem,12150,650,22970000,31.5,30.7,32.4,5.3,0.36,4.6,6,0.07,boa,,2.24,0.064,2.12,2.37,boa
+2019,so_proprio,principal,infrequente,sexo,Homem,28700,1590,49940000,68.5,67.6,69.3,5.8,0.25,5.3,6.3,0.04,boa,,2.35,0.042,2.27,2.43,boa
+2019,so_proprio,principal,frequente,sexo,Mulher,20040,2720,36080000,43.4,42.5,44.4,14,0.48,13.1,15,0.03,boa,,4.15,0.075,4,4.3,boa
+2019,so_proprio,principal,infrequente,sexo,Mulher,25970,3840,46950000,56.6,55.6,57.5,15.3,0.39,14.5,16,0.03,boa,,4.36,0.059,4.25,4.48,boa
+2019,so_proprio,principal,frequente,faixa_renda,Até ¼ salário mínimo,2970,420,4110000,34,32.4,35.7,16.4,1.39,13.9,19.4,0.08,boa,,4.39,0.184,4.03,4.75,boa
+2019,so_proprio,principal,infrequente,faixa_renda,Até ¼ salário mínimo,5980,730,7980000,66,64.3,67.6,11.8,0.65,10.5,13.1,0.06,boa,,3.65,0.11,3.44,3.87,boa
+2019,so_proprio,principal,frequente,faixa_renda,Mais de ¼ até ½ salário mínimo,4800,620,8100000,36.4,34.7,38.1,12.7,0.85,11.2,14.5,0.07,boa,,3.87,0.142,3.59,4.15,boa
+2019,so_proprio,principal,infrequente,faixa_renda,Mais de ¼ até ½ salário mínimo,8420,920,14160000,63.6,61.9,65.3,12.3,0.67,11.1,13.7,0.05,boa,,3.67,0.098,3.48,3.86,boa
+2019,so_proprio,principal,frequente,faixa_renda,Mais de ½ até 1 salário mínimo,9430,1100,17770000,39.3,38.2,40.5,11.3,0.55,10.3,12.4,0.05,boa,,3.62,0.086,3.45,3.79,boa
+2019,so_proprio,principal,infrequente,faixa_renda,Mais de ½ até 1 salário mínimo,15650,1620,27440000,60.7,59.5,61.8,10.9,0.44,10.1,11.8,0.04,boa,,3.42,0.069,3.29,3.55,boa
+2019,so_proprio,principal,frequente,faixa_renda,Mais de 1 até 2 salários mínimos,8460,750,17210000,39.1,37.9,40.3,9.1,0.59,8,10.3,0.06,boa,,3.08,0.09,2.9,3.26,boa
+2019,so_proprio,principal,infrequente,faixa_renda,Mais de 1 até 2 salários mínimos,13310,1280,26820000,60.9,59.7,62.1,10.3,0.48,9.4,11.2,0.05,boa,,3.26,0.074,3.12,3.41,boa
+2019,so_proprio,principal,frequente,faixa_renda,Mais de 2 até 3 salários mínimos,2900,230,5660000,39.8,37.8,41.7,9,1.33,6.7,12,0.15,boa,,3.05,0.215,2.62,3.47,boa
+2019,so_proprio,principal,infrequente,faixa_renda,Mais de 2 até 3 salários mínimos,4510,420,8570000,60.2,58.3,62.2,8.8,0.68,7.6,10.2,0.08,boa,,3.05,0.11,2.83,3.27,boa
+2019,so_proprio,principal,frequente,faixa_renda,Mais de 3 até 5 salários mínimos,2020,150,3720000,37.2,34.9,39.6,7.6,0.99,5.8,9.8,0.13,boa,,2.76,0.144,2.48,3.04,boa
+2019,so_proprio,principal,infrequente,faixa_renda,Mais de 3 até 5 salários mínimos,3410,240,6290000,62.8,60.4,65.1,7.2,0.75,5.9,8.9,0.1,boa,,2.8,0.114,2.58,3.02,boa
+2019,so_proprio,principal,frequente,faixa_renda,Mais de 5 salários mínimos,1590,100,2440000,30.3,28.2,32.5,7.8,1.21,5.8,10.6,0.15,cautela,,2.91,0.179,2.56,3.27,boa
+2019,so_proprio,principal,infrequente,faixa_renda,Mais de 5 salários mínimos,3380,210,5620000,69.7,67.5,71.8,7,0.78,5.6,8.7,0.11,boa,,2.82,0.114,2.59,3.04,boa
+2019,so_proprio,principal,frequente,escolaridade_grupo,Sem instrução e fundamental incompleto,11660,1420,19070000,36.1,35.1,37.1,13,0.59,11.9,14.2,0.05,boa,,3.99,0.092,3.81,4.17,boa
+2019,so_proprio,principal,infrequente,escolaridade_grupo,Sem instrução e fundamental incompleto,22650,2330,33810000,63.9,62.9,64.9,10.9,0.36,10.2,11.6,0.03,boa,,3.45,0.056,3.34,3.56,boa
+2019,so_proprio,principal,frequente,escolaridade_grupo,Fundamental completo e médio incompleto,4320,490,8260000,36.3,34.8,37.8,12,1.01,10.1,14.1,0.08,boa,,3.5,0.161,3.19,3.82,boa
+2019,so_proprio,principal,infrequente,escolaridade_grupo,Fundamental completo e médio incompleto,7540,770,14510000,63.7,62.2,65.2,10.8,0.61,9.7,12.1,0.06,boa,,3.32,0.099,3.12,3.51,boa
+2019,so_proprio,principal,frequente,escolaridade_grupo,Médio completo e superior incompleto,10830,1030,21870000,39.6,38.4,40.8,9,0.47,8.1,10,0.05,boa,,3.06,0.078,2.91,3.21,boa
+2019,so_proprio,principal,infrequente,escolaridade_grupo,Médio completo e superior incompleto,16300,1620,33350000,60.4,59.2,61.6,10.2,0.41,9.4,11,0.04,boa,,3.26,0.064,3.13,3.38,boa
+2019,so_proprio,principal,frequente,escolaridade_grupo,Superior completo,5380,440,9850000,39.3,37.8,40.8,8.5,0.83,7,10.2,0.1,boa,,2.98,0.117,2.75,3.21,boa
+2019,so_proprio,principal,infrequente,escolaridade_grupo,Superior completo,8170,720,15220000,60.7,59.2,62.2,9.2,0.54,8.2,10.3,0.06,boa,,3.19,0.086,3.02,3.36,boa
+2019,so_proprio,principal,frequente,regiao,Norte,7170,660,5300000,43.3,41.8,44.8,8.2,0.48,7.3,9.2,0.06,boa,,3.08,0.083,2.92,3.24,boa
+2019,so_proprio,principal,infrequente,regiao,Norte,9520,790,6950000,56.7,55.2,58.2,8,0.45,7.2,9,0.06,boa,,2.87,0.078,2.72,3.02,boa
+2019,so_proprio,principal,frequente,regiao,Nordeste,9840,1160,13910000,33.8,32.9,34.8,10.9,0.46,10.1,11.9,0.04,boa,,3.62,0.068,3.49,3.76,boa
+2019,so_proprio,principal,infrequente,regiao,Nordeste,20170,2040,27180000,66.2,65.2,67.1,9.9,0.33,9.3,10.6,0.03,boa,,3.31,0.052,3.21,3.41,boa
+2019,so_proprio,principal,frequente,regiao,Sudeste,7720,830,27860000,41.1,39.8,42.5,11.1,0.59,10,12.4,0.05,boa,,3.41,0.094,3.23,3.6,boa
+2019,so_proprio,principal,infrequente,regiao,Sudeste,11330,1230,39860000,58.9,57.5,60.2,11,0.45,10.2,11.9,0.04,boa,,3.42,0.075,3.28,3.57,boa
+2019,so_proprio,principal,frequente,regiao,Sul,3370,310,7150000,31.1,29.8,32.4,9.8,0.82,8.4,11.6,0.08,boa,,3.16,0.12,2.93,3.4,boa
+2019,so_proprio,principal,infrequente,regiao,Sul,7720,740,15860000,68.9,67.6,70.2,10,0.49,9.1,11,0.05,boa,,3.23,0.08,3.08,3.39,boa
+2019,so_proprio,principal,frequente,regiao,Centro-Oeste,4090,420,4820000,40.6,39.1,42.1,10.6,0.77,9.2,12.2,0.07,boa,,3.5,0.125,3.25,3.74,boa
+2019,so_proprio,principal,infrequente,regiao,Centro-Oeste,5930,640,7040000,59.4,57.9,60.9,11.5,0.69,10.2,12.9,0.06,boa,,3.44,0.107,3.23,3.65,boa
+2019,sem_pos_estratificacao,principal,frequente,total,Todos,32540,3450,59730000,37.5,36.8,38.3,10.8,0.33,10.1,11.4,0.03,boa,,3.43,0.052,3.33,3.53,boa
+2019,sem_pos_estratificacao,principal,infrequente,total,Todos,55990,5800,99440000,62.5,61.7,63.2,10.9,0.24,10.4,11.3,0.02,boa,,3.42,0.039,3.34,3.49,boa
+2019,sem_pos_estratificacao,principal,frequente,faixa_etaria,18 a 24 anos,2550,260,6800000,30.8,29,32.7,10,1.11,8.1,12.4,0.11,boa,,3.28,0.179,2.93,3.63,boa
+2019,sem_pos_estratificacao,principal,infrequente,faixa_etaria,18 a 24 anos,5600,570,15270000,69.2,67.3,71,11.6,0.84,10,13.3,0.07,boa,,3.39,0.117,3.16,3.62,boa
+2019,sem_pos_estratificacao,principal,frequente,faixa_etaria,25 a 39 anos,8770,860,16410000,35.3,33.9,36.7,9.9,0.6,8.8,11.1,0.06,boa,,3.23,0.091,3.05,3.41,boa
+2019,sem_pos_estratificacao,principal,infrequente,faixa_etaria,25 a 39 anos,16630,1560,30110000,64.7,63.3,66.1,9.5,0.38,8.7,10.3,0.04,boa,,3.23,0.064,3.1,3.35,boa
+2019,sem_pos_estratificacao,principal,frequente,faixa_etaria,40 a 59 anos,12560,1540,23110000,41.1,40.1,42.1,12.4,0.53,11.4,13.5,0.04,boa,,3.68,0.075,3.54,3.83,boa
+2019,sem_pos_estratificacao,principal,infrequente,faixa_etaria,40 a 59 anos,19700,2220,33070000,58.9,57.9,59.9,11.4,0.38,10.7,12.1,0.03,boa,,3.51,0.06,3.39,3.63,boa
+2019,sem_pos_estratificacao,principal,frequente,faixa_etaria,60 anos ou mais,8660,780,13420000,39,37.9,40.1,9.4,0.56,8.3,10.6,0.06,boa,,3.33,0.092,3.15,3.51,boa
+2019,sem_pos_estratificacao,principal,infrequente,faixa_etaria,60 anos ou mais,14070,1450,20980000,61,59.9,62.1,11.6,0.5,10.6,12.6,0.04,boa,,3.56,0.075,3.41,3.71,boa
+2019,sem_pos_estratificacao,principal,frequente,sexo,Homem,12320,680,23320000,31.3,30.4,32.2,5.5,0.37,4.8,6.3,0.07,boa,,2.29,0.064,2.16,2.41,boa
+2019,sem_pos_estratificacao,principal,infrequente,sexo,Homem,29350,1760,51240000,68.7,67.8,69.6,6.3,0.27,5.8,6.9,0.04,boa,,2.46,0.043,2.37,2.54,boa
+2019,sem_pos_estratificacao,principal,frequente,sexo,Mulher,20220,2760,36420000,43,42.1,44,14.1,0.49,13.2,15.1,0.03,boa,,4.17,0.076,4.02,4.32,boa
+2019,sem_pos_estratificacao,principal,infrequente,sexo,Mulher,26650,4040,48200000,57,56,57.9,15.7,0.39,14.9,16.5,0.02,boa,,4.44,0.059,4.32,4.55,boa
+2019,sem_pos_estratificacao,principal,frequente,faixa_renda,Até ¼ salário mínimo,3000,430,4160000,33.9,32.2,35.6,16.4,1.42,13.8,19.4,0.09,boa,,4.4,0.186,4.04,4.77,boa
+2019,sem_pos_estratificacao,principal,infrequente,faixa_renda,Até ¼ salário mínimo,6060,760,8120000,66.1,64.4,67.8,12,0.66,10.7,13.3,0.06,boa,,3.71,0.112,3.5,3.93,boa
+2019,sem_pos_estratificacao,principal,frequente,faixa_renda,Mais de ¼ até ½ salário mínimo,4870,630,8250000,36.2,34.6,37.9,12.9,0.85,11.3,14.6,0.07,boa,,3.88,0.143,3.6,4.16,boa
+2019,sem_pos_estratificacao,principal,infrequente,faixa_renda,Mais de ¼ até ½ salário mínimo,8610,980,14520000,63.8,62.1,65.4,12.6,0.67,11.4,14,0.05,boa,,3.74,0.098,3.55,3.93,boa
+2019,sem_pos_estratificacao,principal,frequente,faixa_renda,Mais de ½ até 1 salário mínimo,9550,1130,17960000,38.7,37.5,39.9,11.5,0.56,10.4,12.6,0.05,boa,,3.64,0.087,3.47,3.81,boa
+2019,sem_pos_estratificacao,principal,infrequente,faixa_renda,Mais de ½ até 1 salário mínimo,16200,1760,28490000,61.3,60.1,62.5,11.7,0.46,10.8,12.6,0.04,boa,,3.55,0.072,3.41,3.69,boa
+2019,sem_pos_estratificacao,principal,frequente,faixa_renda,Mais de 1 até 2 salários mínimos,8540,760,17400000,38.8,37.6,40,9.2,0.6,8.1,10.5,0.06,boa,,3.1,0.09,2.92,3.27,boa
+2019,sem_pos_estratificacao,principal,infrequente,faixa_renda,Mais de 1 até 2 salários mínimos,13620,1380,27450000,61.2,60,62.4,10.7,0.48,9.8,11.7,0.04,boa,,3.35,0.074,3.2,3.49,boa
+2019,sem_pos_estratificacao,principal,frequente,faixa_renda,Mais de 2 até 3 salários mínimos,2920,240,5710000,39.6,37.6,41.6,9.1,1.33,6.8,12,0.15,boa,,3.06,0.218,2.63,3.49,boa
+2019,sem_pos_estratificacao,principal,infrequente,faixa_renda,Mais de 2 até 3 salários mínimos,4590,440,8720000,60.4,58.4,62.4,9.4,0.72,8,10.9,0.08,boa,,3.13,0.113,2.91,3.35,boa
+2019,sem_pos_estratificacao,principal,frequente,faixa_renda,Mais de 3 até 5 salários mínimos,2030,150,3730000,36.9,34.6,39.3,7.7,1,5.9,9.9,0.13,boa,,2.78,0.145,2.49,3.06,boa
+2019,sem_pos_estratificacao,principal,infrequente,faixa_renda,Mais de 3 até 5 salários mínimos,3460,260,6380000,63.1,60.7,65.4,7.5,0.76,6.2,9.2,0.1,boa,,2.86,0.116,2.63,3.09,boa
+2019,sem_pos_estratificacao,principal,frequente,faixa_renda,Mais de 5 salários mínimos,1610,110,2490000,30.3,28.2,32.5,8.7,1.3,6.5,11.6,0.15,boa,,3.07,0.198,2.68,3.46,boa
+2019,sem_pos_estratificacao,principal,infrequente,faixa_renda,Mais de 5 salários mínimos,3440,230,5720000,69.7,67.5,71.8,7.3,0.78,6,9,0.11,boa,,2.9,0.116,2.67,3.12,boa
+2019,sem_pos_estratificacao,principal,frequente,escolaridade_grupo,Sem instrução e fundamental incompleto,11900,1470,19540000,35.3,34.3,36.3,13.3,0.58,12.2,14.5,0.04,boa,,4.03,0.091,3.85,4.21,boa
+2019,sem_pos_estratificacao,principal,infrequente,escolaridade_grupo,Sem instrução e fundamental incompleto,23680,2600,35780000,64.7,63.7,65.7,11.9,0.38,11.2,12.7,0.03,boa,,3.64,0.059,3.52,3.75,boa
+2019,sem_pos_estratificacao,principal,frequente,escolaridade_grupo,Fundamental completo e médio incompleto,4350,490,8310000,36,34.6,37.6,12,1.03,10.2,14.2,0.09,boa,,3.51,0.163,3.19,3.83,boa
+2019,sem_pos_estratificacao,principal,infrequente,escolaridade_grupo,Fundamental completo e médio incompleto,7650,800,14740000,64,62.4,65.4,11.1,0.63,10,12.4,0.06,boa,,3.37,0.102,3.17,3.57,boa
+2019,sem_pos_estratificacao,principal,frequente,escolaridade_grupo,Médio completo e superior incompleto,10890,1040,22000000,39.6,38.3,40.8,9.1,0.48,8.2,10,0.05,boa,,3.07,0.079,2.92,3.23,boa
+2019,sem_pos_estratificacao,principal,infrequente,escolaridade_grupo,Médio completo e superior incompleto,16450,1660,33610000,60.4,59.2,61.7,10.4,0.43,9.5,11.2,0.04,boa,,3.29,0.065,3.16,3.42,boa
+2019,sem_pos_estratificacao,principal,frequente,escolaridade_grupo,Superior completo,5400,440,9890000,39.2,37.8,40.7,8.5,0.87,7,10.4,0.1,boa,,2.99,0.122,2.75,3.23,boa
+2019,sem_pos_estratificacao,principal,infrequente,escolaridade_grupo,Superior completo,8220,730,15300000,60.8,59.3,62.2,9.3,0.55,8.3,10.4,0.06,boa,,3.22,0.087,3.04,3.39,boa
+2019,sem_pos_estratificacao,principal,frequente,cor_raca,Branca,11380,1080,24910000,36.2,35,37.3,10,0.51,9,11,0.05,boa,,3.2,0.076,3.05,3.35,boa
+2019,sem_pos_estratificacao,principal,infrequente,cor_raca,Branca,21030,2140,43950000,63.8,62.7,65,10.9,0.38,10.2,11.7,0.03,boa,,3.47,0.061,3.35,3.59,boa
+2019,sem_pos_estratificacao,principal,frequente,cor_raca,Preta,3840,450,7160000,39.2,37.6,40.9,12.3,0.89,10.6,14.2,0.07,boa,,3.79,0.141,3.51,4.06,boa
+2019,sem_pos_estratificacao,principal,infrequente,cor_raca,Preta,6290,720,11100000,60.8,59.1,62.4,11.4,0.65,10.2,12.7,0.06,boa,,3.6,0.107,3.39,3.81,boa
+2019,sem_pos_estratificacao,principal,frequente,cor_raca,Amarela,190,20,380000,26.3,20.9,32.4,5.5,2.15,2.5,11.7,0.39,imprecisa,,2.98,0.354,2.27,3.68,boa
+2019,sem_pos_estratificacao,principal,infrequente,cor_raca,Amarela,480,40,1080000,73.7,67.6,79.1,10.3,3.69,5,20.1,0.36,imprecisa,,2.9,0.445,2.03,3.78,cautela
+2019,sem_pos_estratificacao,principal,frequente,cor_raca,Parda,16860,1860,26990000,38.7,37.8,39.6,11.1,0.45,10.3,12,0.04,boa,,3.56,0.074,3.41,3.7,boa
+2019,sem_pos_estratificacao,principal,infrequente,cor_raca,Parda,27780,2860,42730000,61.3,60.4,62.2,10.7,0.35,10,11.4,0.03,boa,,3.33,0.052,3.23,3.44,boa
+2019,sem_pos_estratificacao,principal,frequente,cor_raca,Indígena,260,30,290000,34,27.1,41.5,14.8,4.42,8,25.8,0.3,cautela,,4.14,0.573,3.01,5.28,boa
+2019,sem_pos_estratificacao,principal,infrequente,cor_raca,Indígena,410,50,570000,66,58.5,72.9,11,2.46,7,16.9,0.22,cautela,,3.16,0.469,2.23,4.08,boa
+2019,sem_pos_estratificacao,principal,frequente,regiao,Norte,7240,670,5380000,43.1,41.6,44.6,8.2,0.49,7.2,9.2,0.06,boa,,3.1,0.085,2.94,3.27,boa
+2019,sem_pos_estratificacao,principal,infrequente,regiao,Norte,9690,830,7110000,56.9,55.4,58.4,8.4,0.46,7.5,9.3,0.06,boa,,2.95,0.081,2.8,3.11,boa
+2019,sem_pos_estratificacao,principal,frequente,regiao,Nordeste,9960,1180,14080000,33.4,32.5,34.4,11.1,0.46,10.3,12.1,0.04,boa,,3.66,0.07,3.52,3.8,boa
+2019,sem_pos_estratificacao,principal,infrequente,regiao,Nordeste,20740,2200,28030000,66.6,65.6,67.5,10.4,0.34,9.8,11.1,0.03,boa,,3.41,0.054,3.3,3.51,boa
+2019,sem_pos_estratificacao,principal,frequente,regiao,Sudeste,7810,850,28220000,40.8,39.4,42.2,11.3,0.6,10.2,12.5,0.05,boa,,3.43,0.095,3.25,3.62,boa
+2019,sem_pos_estratificacao,principal,infrequente,regiao,Sudeste,11620,1310,40930000,59.2,57.8,60.6,11.6,0.47,10.7,12.6,0.04,boa,,3.53,0.077,3.38,3.69,boa
+2019,sem_pos_estratificacao,principal,frequente,regiao,Sul,3390,320,7200000,30.8,29.4,32.2,9.9,0.83,8.4,11.6,0.08,boa,,3.17,0.122,2.93,3.41,boa
+2019,sem_pos_estratificacao,principal,infrequente,regiao,Sul,7880,790,16180000,69.2,67.8,70.6,10.4,0.5,9.4,11.4,0.05,boa,,3.3,0.082,3.14,3.46,boa
+2019,sem_pos_estratificacao,principal,frequente,regiao,Centro-Oeste,4130,430,4850000,40.3,38.7,41.9,10.8,0.75,9.4,12.4,0.07,boa,,3.53,0.124,3.29,3.78,boa
+2019,sem_pos_estratificacao,principal,infrequente,regiao,Centro-Oeste,6050,670,7190000,59.7,58.1,61.3,11.7,0.76,10.3,13.3,0.06,boa,,3.49,0.117,3.26,3.72,boa

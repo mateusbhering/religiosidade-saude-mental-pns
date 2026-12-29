@@ -1,0 +1,27 @@
+tipo,agrupamento,item,n,n_publicado,estimativa,ic_inf,ic_sup,publicado,inversa,inversa_ic_inf,inversa_ic_sup
+distribuicao_pct,,saúde: muito boa ou boa,10210,10210,47.0524,,,47.1,,,
+distribuicao_pct,,saúde: regular,9777,9777,41.7293,,,41.7,,,
+distribuicao_pct,,saúde: ruim ou muito ruim,2741,2741,11.2182,,,11.2,,,
+distribuicao_pct,,duas doenças ou mais,12234,12043,56.7089,,,58.1,,,
+distribuicao_pct,,fuma,2680,2680,11.4336,,,11.4,,,
+distribuicao_pct,,ativo no lazer,4211,4211,19.4629,,,19.5,,,
+distribuicao_pct,,apoio frequente para atividade física,4921,4921,22.4313,,,22.4,,,
+distribuicao_pct,,renda: até 1 salário mínimo,10250,10250,41.7346,,,41.7,,,
+distribuicao_pct,,renda: mais de 1 a 3,8904,8904,42.6692,,,42.7,,,
+distribuicao_pct,,renda: mais de 3,3571,3571,15.5962,,,15.6,,,
+rp_infrequente_frequente,alternativo,sem ajuste,22730,,1.29218,1.13457,1.47167,1.29,0.773888,0.679499,0.881388
+rp_infrequente_frequente,alternativo,ajuste do projeto,22720,,1.47258,1.29562,1.67371,,0.67908,0.597474,0.771831
+rp_infrequente_frequente,alternativo,"sexo, idade, escolaridade e renda, como no artigo",22720,,1.47015,1.29241,1.67234,,0.680201,0.597964,0.773747
+rp_infrequente_frequente,alternativo,+ número de doenças,22720,,1.53195,1.34813,1.74084,,0.652762,0.574436,0.741769
+rp_infrequente_frequente,alternativo,+ saúde percebida,22720,,1.278,1.1326,1.44207,,0.782472,0.693446,0.882927
+rp_infrequente_frequente,alternativo,+ número de doenças e saúde percebida,22720,,1.30697,1.15902,1.47382,,0.765126,0.67851,0.862799
+rp_infrequente_frequente,alternativo,"+ doenças, saúde percebida, fumo e exercício",22720,,1.22174,1.08448,1.37637,,0.818506,0.72655,0.9221
+rp_infrequente_frequente,alternativo,"+ doenças, saúde percebida, fumo, exercício e apoio para atividade física (variáveis do modelo final do artigo)",22720,,1.21372,1.07816,1.36633,1.2,0.823911,0.731886,0.927507
+rp_infrequente_frequente,principal,sem ajuste,22730,,1.23179,1.07601,1.41012,,0.811828,0.709157,0.929363
+rp_infrequente_frequente,principal,ajuste do projeto,22720,,1.37947,1.20698,1.57661,,0.724917,0.634272,0.828517
+rp_infrequente_frequente,principal,"sexo, idade, escolaridade e renda, como no artigo",22720,,1.36527,1.19351,1.56175,,0.732454,0.640307,0.837862
+rp_infrequente_frequente,principal,+ número de doenças,22720,,1.41516,1.23887,1.61655,,0.706633,0.618602,0.80719
+rp_infrequente_frequente,principal,+ saúde percebida,22720,,1.23036,1.08546,1.3946,,0.812771,0.717051,0.921269
+rp_infrequente_frequente,principal,+ número de doenças e saúde percebida,22720,,1.25107,1.10501,1.41644,,0.799313,0.705994,0.904966
+rp_infrequente_frequente,principal,"+ doenças, saúde percebida, fumo e exercício",22720,,1.16497,1.0296,1.31813,,0.858393,0.758652,0.971247
+rp_infrequente_frequente,principal,"+ doenças, saúde percebida, fumo, exercício e apoio para atividade física (variáveis do modelo final do artigo)",22720,,1.15765,1.02365,1.30919,,0.863816,0.763828,0.976893

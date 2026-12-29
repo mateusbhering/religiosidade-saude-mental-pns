@@ -1,0 +1,63 @@
+ano,metodo,grupo,medida,projeto,outro,ep_projeto,ep_outro,razao_ep
+2013,svy,Todos,prevalencia frequente,0.0834829,0.0834829,0.00328196,0.00328196,1
+2013,svy,Todos,prevalencia infrequente,0.075941,0.075941,0.00237675,0.00237675,1
+2013,svy,Todos,log rp_bruta,0.0946849,0.0946849,0.0481676,0.0481676,1
+2013,svy,Todos,log rp_ajustada,-0.0209563,-0.0209563,0.048316,0.048316,1
+2013,svy,60 anos ou mais,prevalencia frequente,0.0827294,0.0827294,0.00671912,0.00671912,1
+2013,svy,60 anos ou mais,prevalencia infrequente,0.0990887,0.0990887,0.00611308,0.00611308,1
+2013,svy,60 anos ou mais,log rp_bruta,-0.18044,-0.18044,0.0974068,0.0974068,1
+2013,svy,60 anos ou mais,log rp_ajustada,-0.248524,-0.248524,0.0984484,0.0984484,1
+2013,svy,18 a 24 anos,prevalencia frequente,0.0687929,0.0687929,0.00792833,0.00792833,1
+2013,svy,18 a 24 anos,prevalencia infrequente,0.0503264,0.0503264,0.00457652,0.00457652,1
+2013,svy,18 a 24 anos,log rp_bruta,0.312569,0.312569,0.146387,0.146387,1
+2013,svy,18 a 24 anos,log rp_ajustada,0.206244,0.206244,0.150185,0.150185,1
+2013,svy,Amarela,prevalencia frequente,0.0716281,0.0716281,0.0223852,0.0223852,1
+2013,svy,Amarela,prevalencia infrequente,0.0803787,0.0803787,0.0214991,0.0214991,1
+2013,svy,Amarela,log rp_bruta,-0.115262,-0.115262,0.334563,0.334563,1
+2013,svy,Amarela,log rp_ajustada,-0.0744619,-0.0744619,0.341156,0.341156,1
+2013,bootstrap de 2000 réplicas,Todos,prevalencia frequente,0.0834829,0.0834279,0.00328196,0.00332494,0.987072
+2013,bootstrap de 2000 réplicas,Todos,prevalencia infrequente,0.075941,0.0759996,0.00237675,0.00240447,0.988471
+2013,bootstrap de 2000 réplicas,Todos,log rp_bruta,0.0946849,0.0929575,0.0481676,0.0496028,0.971068
+2013,bootstrap de 2000 réplicas,Todos,log rp_ajustada,-0.0209563,-0.0217467,0.048316,0.0504993,0.956766
+2013,bootstrap de 2000 réplicas,60 anos ou mais,prevalencia frequente,0.0827294,0.0826246,0.00671912,0.00675988,0.99397
+2013,bootstrap de 2000 réplicas,60 anos ou mais,prevalencia infrequente,0.0990887,0.0988317,0.00611308,0.00606628,1.00771
+2013,bootstrap de 2000 réplicas,60 anos ou mais,log rp_bruta,-0.18044,-0.180571,0.0974068,0.0995452,0.978518
+2013,bootstrap de 2000 réplicas,60 anos ou mais,log rp_ajustada,-0.248524,-0.248704,0.0984484,0.100975,0.97498
+2013,bootstrap de 2000 réplicas,18 a 24 anos,prevalencia frequente,0.0687929,0.0689444,0.00792833,0.00819897,0.966991
+2013,bootstrap de 2000 réplicas,18 a 24 anos,prevalencia infrequente,0.0503264,0.0504914,0.00457652,0.00467221,0.979519
+2013,bootstrap de 2000 réplicas,18 a 24 anos,log rp_bruta,0.312569,0.308681,0.146387,0.147853,0.990084
+2013,bootstrap de 2000 réplicas,18 a 24 anos,log rp_ajustada,0.206244,0.205823,0.150185,0.152998,0.981617
+2013,bootstrap de 2000 réplicas,Amarela,prevalencia frequente,0.0716281,0.0716919,0.0223852,0.0227545,0.983771
+2013,bootstrap de 2000 réplicas,Amarela,prevalencia infrequente,0.0803787,0.0804199,0.0214991,0.0215457,0.997837
+2013,bootstrap de 2000 réplicas,Amarela,log rp_bruta,-0.115262,-0.129065,0.334563,0.375728,0.890438
+2019,svy,Todos,prevalencia frequente,0.107604,0.107604,0.00322792,0.00322792,1
+2019,svy,Todos,prevalencia infrequente,0.108696,0.108696,0.00233597,0.00233597,1
+2019,svy,Todos,log rp_bruta,-0.0101016,-0.0101016,0.0353092,0.0353092,1
+2019,svy,Todos,log rp_ajustada,-0.118712,-0.118712,0.0347593,0.0347593,1
+2019,svy,60 anos ou mais,prevalencia frequente,0.0939071,0.0939071,0.00556806,0.00556806,1
+2019,svy,60 anos ou mais,prevalencia infrequente,0.115674,0.115674,0.00489046,0.00489046,1
+2019,svy,60 anos ou mais,log rp_bruta,-0.208467,-0.208467,0.0689742,0.0689742,1
+2019,svy,60 anos ou mais,log rp_ajustada,-0.321698,-0.321698,0.0681418,0.0681418,1
+2019,svy,18 a 24 anos,prevalencia frequente,0.100341,0.100341,0.0107057,0.0107057,1
+2019,svy,18 a 24 anos,prevalencia infrequente,0.115628,0.115628,0.00807812,0.00807812,1
+2019,svy,18 a 24 anos,log rp_bruta,-0.141798,-0.141798,0.129289,0.129289,1
+2019,svy,18 a 24 anos,log rp_ajustada,-0.181987,-0.181987,0.124209,0.124209,1
+2019,svy,Amarela,prevalencia frequente,0.0548896,0.0548896,0.0214682,0.0214682,1
+2019,svy,Amarela,prevalencia infrequente,0.102895,0.102895,0.0360099,0.0360099,1
+2019,svy,Amarela,log rp_bruta,-0.628388,-0.628388,0.525375,0.525375,1
+2019,svy,Amarela,log rp_ajustada,-0.81651,-0.81651,0.403526,0.403526,1
+2019,bootstrap de 2000 réplicas,Todos,prevalencia frequente,0.107604,0.107462,0.00322792,0.00324997,0.993217
+2019,bootstrap de 2000 réplicas,Todos,prevalencia infrequente,0.108696,0.108711,0.00233597,0.00235846,0.990466
+2019,bootstrap de 2000 réplicas,Todos,log rp_bruta,-0.0101016,-0.0117817,0.0353092,0.0352047,1.00297
+2019,bootstrap de 2000 réplicas,Todos,log rp_ajustada,-0.118712,-0.120455,0.0347593,0.034408,1.01021
+2019,bootstrap de 2000 réplicas,60 anos ou mais,prevalencia frequente,0.0939071,0.0936785,0.00556806,0.0054663,1.01862
+2019,bootstrap de 2000 réplicas,60 anos ou mais,prevalencia infrequente,0.115674,0.115911,0.00489046,0.00501143,0.975862
+2019,bootstrap de 2000 réplicas,60 anos ou mais,log rp_bruta,-0.208467,-0.213718,0.0689742,0.069597,0.991052
+2019,bootstrap de 2000 réplicas,60 anos ou mais,log rp_ajustada,-0.321698,-0.326635,0.0681418,0.0683967,0.996273
+2019,bootstrap de 2000 réplicas,18 a 24 anos,prevalencia frequente,0.100341,0.100225,0.0107057,0.0107425,0.996578
+2019,bootstrap de 2000 réplicas,18 a 24 anos,prevalencia infrequente,0.115628,0.115441,0.00807812,0.00827702,0.97597
+2019,bootstrap de 2000 réplicas,18 a 24 anos,log rp_bruta,-0.141798,-0.14456,0.129289,0.131365,0.984197
+2019,bootstrap de 2000 réplicas,18 a 24 anos,log rp_ajustada,-0.181987,-0.18415,0.124209,0.125332,0.991041
+2019,bootstrap de 2000 réplicas,Amarela,prevalencia frequente,0.0548896,0.0556848,0.0214682,0.0213554,1.00528
+2019,bootstrap de 2000 réplicas,Amarela,prevalencia infrequente,0.102895,0.10149,0.0360099,0.0346283,1.0399
+2019,bootstrap de 2000 réplicas,Amarela,log rp_bruta,-0.628388,-0.616431,0.525375,0.562001,0.934831
