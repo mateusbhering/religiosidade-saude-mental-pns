@@ -9,7 +9,7 @@ substituída por inteiro. No primeiro erro o programa para e termina com código
 import sys
 import time
 
-from src import analise, baixar_ibge, bronze, conferir_variaveis, contagens, ouro, prata
+from src import analise, baixar_ibge, bronze, conferir_variaveis, contagens, graficos, ouro, prata
 from src.config import carregar_config
 from src.desenho import ErroEstimacao
 from src.sessao_spark import obter_spark
@@ -72,6 +72,11 @@ def main():
         return 1
     finally:
         spark.stop()
+    try:
+        graficos.executar(config)
+    except FileNotFoundError as erro:
+        print(f"ERRO: {erro}", file=sys.stderr)
+        return 1
     print(f"Pipeline concluído em {time.monotonic() - inicio:.0f} s.")
     return 0
 
