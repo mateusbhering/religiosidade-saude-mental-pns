@@ -1,0 +1,18 @@
+# Configuração do projeto.
+#
+# Caminhos relativos partem da raiz do projeto; caminhos absolutos são usados
+# como estão. Para usar outro arquivo (no Databricks, por exemplo), copie este,
+# troque os valores e aponte a variável de ambiente PNS_CONFIG para a cópia.
+
+caminhos:
+  brutos: data/brutos              # arquivos baixados do IBGE
+  warehouse: data/warehouse        # tabelas Delta
+  metastore: data/metastore_db     # catálogo local das tabelas (Derby)
+  ivy: .ivy2                       # cache dos JARs do Delta
+  temporarios: .cache/spark        # arquivos temporários do Spark
+
+# Usado só na execução local. No Databricks a sessão já vem pronta.
+spark_local:
+  master: local[*]
+  memoria: 4g
+  particoes_shuffle: 8
