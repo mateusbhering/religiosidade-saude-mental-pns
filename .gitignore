@@ -1,0 +1,26 @@
+# dados (nunca versionar microdados)
+data/
+*.zip
+*.parquet
+_delta_log/
+
+# artigos
+*.pdf
+
+# ambiente local
+.venv/
+.tools/
+.python/
+.cache/
+.ivy2/
+spark-warehouse/
+metastore_db/
+derby.log
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# sistema e segredos
+.DS_Store
+.env
+.streamlit/secrets.toml
