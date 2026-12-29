@@ -1,0 +1,1028 @@
+# Variáveis da PNS usadas no projeto, por ano. A camada prata lê este arquivo.
+#
+# Posição, largura, texto, categorias e ausentes foram conferidos no dicionário e
+# no arquivo de leitura SAS do IBGE. Para repetir a conferência, inclusive com os
+# microdados: python -m src.conferir_variaveis
+#
+# Convenções
+#   posicao     primeira coluna, contada a partir de 1
+#   tipo        texto (identificador), categoria, inteiro ou decimal. Os decimais
+#               já trazem o ponto escrito no microdado.
+#   categorias  códigos como aparecem no microdado, com zeros à esquerda
+#   faixa       menor e maior valor previstos no dicionário
+#   ausentes    códigos sem informação. "" é o campo em branco.
+#   linha_*     linha do dicionário (planilha) e do input SAS
+#   excecoes_no_dado  valores observados que o dicionário não prevê
+#
+# Em qualquer variável, campo em branco OU só com um ponto é ausente. O ponto é a
+# marca do SAS e aparece nas variáveis numéricas de 2013.
+#
+# Explicações e fontes: docs/variaveis.md e docs/comparabilidade_religiao.md
+
+leitura:
+  codificacao: latin-1
+  marcas_vazio: ["", "."]
+
+anos:
+  2013:
+    arquivos:  # relativos à pasta de brutos
+      microdados: 2013/extraidos/PNS_2013/PNS_2013.txt
+      dicionario: 2013/extraidos/Dicionario_e_input_20200930/dicionario_PNS_microdados_2013.xls
+      aba: PNS 2013
+      input_sas: 2013/extraidos/Dicionario_e_input_20200930/input_PNS_2013.sas
+      largura_registro: 1484
+      registros: 222385
+    variaveis:
+      # Identificação e controle
+      uf:
+        codigo: V0001
+        posicao: 1
+        largura: 2
+        tipo: categoria
+        rotulo: "Unidade da Federação"
+        categorias:
+          "11": "Rondônia"
+          "12": "Acre"
+          "13": "Amazonas"
+          "14": "Roraima"
+          "15": "Pará"
+          "16": "Amapá"
+          "17": "Tocantins"
+          "21": "Maranhão"
+          "22": "Piauí"
+          "23": "Ceará"
+          "24": "Rio Grande do Norte"
+          "25": "Paraíba"
+          "26": "Pernambuco"
+          "27": "Alagoas"
+          "28": "Sergipe"
+          "29": "Bahia"
+          "31": "Minas Gerais"
+          "32": "Espírito Santo"
+          "33": "Rio de Janeiro"
+          "35": "São Paulo"
+          "41": "Paraná"
+          "42": "Santa Catarina"
+          "43": "Rio Grande do Sul"
+          "50": "Mato Grosso do Sul"
+          "51": "Mato Grosso"
+          "52": "Goiás"
+          "53": "Distrito Federal"
+        linha_dicionario: 5
+        linha_input: 11
+      estrato:
+        codigo: V0024
+        posicao: 3
+        largura: 7
+        tipo: texto
+        rotulo: "Estrato"
+        linha_dicionario: 32
+        linha_input: 12
+      upa:
+        codigo: UPA_PNS
+        posicao: 10
+        largura: 7
+        tipo: texto
+        rotulo: "UPA"
+        linha_dicionario: 33
+        linha_input: 13
+      domicilio:
+        codigo: V0006_PNS
+        posicao: 17
+        largura: 4
+        tipo: texto
+        rotulo: "Número de ordem do domicílio na PNS"
+        linha_dicionario: 34
+        linha_input: 14
+      tipo_entrevista:
+        codigo: V0015
+        posicao: 30
+        largura: 2
+        tipo: categoria
+        rotulo: "Tipo de entrevista"
+        categorias:
+          "01": "TIPO A - Realizada"
+          "02": "TIPO A - Fechada"
+          "03": "TIPO A - Recusa"
+          "04": "TIPO A - Outra"
+          "05": "TIPO B - Em condições de ser habitada"
+          "06": "TIPO B - Uso ocasional"
+          "07": "TIPO B - Em construção ou reforma"
+          "08": "TIPO B - Em ruínas"
+          "09": "TIPO C - Demolida"
+          "10": "TIPO C - Não foi encontrada"
+          "11": "TIPO C - Não residencial"
+          "12": "TIPO C - Fora do setor"
+        linha_dicionario: 36
+        linha_input: 16
+      ano:
+        codigo: V0020
+        posicao: 32
+        largura: 4
+        tipo: texto
+        rotulo: "Ano de referência"
+        linha_dicionario: 48
+        linha_input: 17
+      selecionado:
+        codigo: V0025
+        posicao: 40
+        largura: 1
+        tipo: categoria
+        rotulo: "Seleção do morador de 18 anos ou mais para responder o questionário individual"
+        categorias: {"0": "Não selecionada", "1": "Selecionada"}
+        ausentes: {"9": "Não aplicável"}
+        linha_dicionario: 57
+        linha_input: 21
+      morador:
+        codigo: C00301
+        quesito: C3
+        posicao: 102
+        largura: 2
+        tipo: texto
+        rotulo: "Número de ordem do morador"
+        linha_dicionario: 250
+        linha_input: 71
+      condicao_domicilio:
+        codigo: C004
+        quesito: C4
+        posicao: 104
+        largura: 2
+        tipo: categoria
+        rotulo: "Condição no domicílio:"
+        categorias:
+          "01": "Pessoa responsável pelo domicílio"
+          "02": "Cônjuge ou companheiro(a) de sexo diferente"
+          "03": "Cônjuge ou companheiro(a) do mesmo sexo"
+          "04": "Filho(a) do responsável e do cônjuge"
+          "05": "Filho(a) somente do responsável"
+          "06": "Enteado(a)"
+          "07": "Genro ou nora"
+          "08": "Pai, mãe, padrasto ou madrasta"
+          "09": "Sogro(a)"
+          "10": "Neto(a)"
+          "11": "Bisneto(a)"
+          "12": "Irmão ou irmã"
+          "13": "Avô ou avó"
+          "14": "Outro parente"
+          "15": "Agregado(a) – Não parente que não compartilha despesas"
+          "16": "Convivente – Não parente que compartilha despesas"
+          "17": "Pensionista"
+          "18": "Empregado(a) doméstico(a)"
+          "19": "Parente do(a) empregado(a) doméstico(a)"
+        linha_dicionario: 251
+        linha_input: 72
+      # Características da pessoa
+      sexo:
+        codigo: C006
+        quesito: C6
+        posicao: 106
+        largura: 1
+        tipo: categoria
+        rotulo: "Sexo"
+        categorias: {"1": "Masculino", "2": "Feminino"}
+        linha_dicionario: 270
+        linha_input: 73
+      idade:
+        codigo: C008
+        quesito: C8
+        posicao: 115
+        largura: 3
+        tipo: inteiro
+        rotulo: "Idade do morador na data de referência"
+        faixa: [0, 130]
+        linha_dicionario: 278
+        linha_input: 77
+      cor_raca:
+        codigo: C009
+        quesito: C9
+        posicao: 118
+        largura: 1
+        tipo: categoria
+        rotulo: "Cor ou raça"
+        categorias: {"1": "Branca", "2": "Preta", "3": "Amarela", "4": "Parda", "5": "Indígena"}
+        ausentes: {"9": "Ignorado"}
+        linha_dicionario: 279
+        linha_input: 78
+      escolaridade:
+        codigo: VDD004A
+        posicao: 1458
+        largura: 1
+        tipo: categoria
+        rotulo: "Nível de instrução mais elevado alcançado (pessoas de 5 anos ou mais de idade) padronizado para o Ensino Fundamental - SISTEMA DE 9 ANOS"
+        categorias:
+          "1": "Sem instrução"
+          "2": "Fundamental incompleto ou equivalente"
+          "3": "Fundamental completo ou equivalente"
+          "4": "Médio incompleto ou equivalente"
+          "5": "Médio completo ou equivalente"
+          "6": "Superior incompleto ou equivalente"
+          "7": "Superior completo"
+        ausentes: {"": "Não aplicável"}
+        linha_dicionario: 4078
+        linha_input: 1005
+      deficiencia_intelectual:  # decide se M003 é perguntada; ver quem_respondeu
+        codigo: G001
+        quesito: G1
+        posicao: 257
+        largura: 1
+        tipo: categoria
+        rotulo: "_______tem deficiência intelectual?"
+        categorias: {"1": "Sim", "2": "Não"}
+        linha_dicionario: 522
+        linha_input: 142
+      # Entrevista individual do morador selecionado
+      entrevista_individual:
+        codigo: M001
+        quesito: M1
+        posicao: 521
+        largura: 1
+        tipo: categoria
+        rotulo: "Entrevista do adulto selecionado"
+        categorias: {"1": "Realizada", "2": "Recusa", "3": "Morador não encontrado"}
+        ausentes: {"": "Não aplicável"}
+        linha_dicionario: 1498
+        linha_input: 353
+      informante:
+        codigo: M003
+        quesito: M3
+        posicao: 523
+        largura: 1
+        tipo: categoria
+        rotulo: "O informante dessa parte foi?"
+        categorias: {"1": "O próprio selecionado", "2": "Outro morador do domicílio", "3": "Outra pessoa não moradora"}
+        ausentes: {"": "Não aplicável"}
+        linha_dicionario: 1506
+        linha_input: 355
+      # Religião
+      freq_religiao:
+        codigo: M019
+        quesito: M19
+        posicao: 551
+        largura: 1
+        tipo: categoria
+        rotulo: "Nos últimos 12 meses, com que frequência o(a) Sr(a) compareceu a cultos ou atividades da sua religião ou de outra religião? (sem contar com situações como casamento, batizado, ou enterro)"
+        categorias:
+          "1": "Mais de uma vez por semana"
+          "2": "Uma vez por semana"
+          "3": "De 2 a 3 vezes por mês"
+          "4": "Algumas vezes no ano"
+          "5": "Uma vez no ano"
+          "6": "Nenhuma vez"
+        ausentes: {"": "Não aplicável"}
+        linha_dicionario: 1597
+        linha_input: 378
+      # PHQ-9, na ordem em que a PNS pergunta; o número do nome é o do item original
+      phq3_sono:
+        codigo: N010
+        quesito: N10
+        posicao: 560
+        largura: 1
+        tipo: categoria
+        rotulo: "Nas duas últimas semanas, com que frequência o(a) Sr(a) teve problemas no sono, como dificuldade para adormecer, acordar frequentemente à noite ou dormir mais do que de costume?"
+        categorias:
+          "1": "Nenhum dia"
+          "2": "Menos da metade dos dias"
+          "3": "Mais da metade dos dias"
+          "4": "Quase todos os dias"
+        ausentes: {"": "Não aplicável"}
+        linha_dicionario: 1640
+        linha_input: 387
+      phq4_energia:
+        codigo: N011
+        quesito: N11
+        posicao: 561
+        largura: 1
+        tipo: categoria
+        rotulo: "Nas duas últimas semanas, com que frequência o(a) Sr(a) teve problemas por não se sentir descansado(a) e disposto(a) durante o dia, sentindo-se cansado(a), sem ter energia?"
+        categorias:
+          "1": "Nenhum dia"
+          "2": "Menos da metade dos dias"
+          "3": "Mais da metade dos dias"
+          "4": "Quase todos os dias"
+        ausentes: {"": "Não aplicável"}
+        linha_dicionario: 1645
+        linha_input: 388
+      phq1_interesse:
+        codigo: N012
+        quesito: N12
+        posicao: 562
+        largura: 1
+        tipo: categoria
+        rotulo: "Nas duas últimas semanas, com que frequência o(a) Sr(a) teve pouco interesse ou não senitiu prazer em fazer as coisas?"
+        categorias:
+          "1": "Nenhum dia"
+          "2": "Menos da metade dos dias"
+          "3": "Mais da metade dos dias"
+          "4": "Quase todos os dias"
+        ausentes: {"": "Não aplicável"}
+        linha_dicionario: 1650
+        linha_input: 389
+      phq7_concentracao:
+        codigo: N013
+        quesito: N13
+        posicao: 563
+        largura: 1
+        tipo: categoria
+        rotulo: "Nas duas últimas semanas, com que frequência o(a) Sr(a) teve problemas para se concentrar nas suas atividades habituais?"
+        categorias:
+          "1": "Nenhum dia"
+          "2": "Menos da metade dos dias"
+          "3": "Mais da metade dos dias"
+          "4": "Quase todos dias"
+        ausentes: {"": "Não aplicável"}
+        linha_dicionario: 1655
+        linha_input: 390
+      phq5_apetite:
+        codigo: N014
+        quesito: N14
+        posicao: 564
+        largura: 1
+        tipo: categoria
+        rotulo: "Nas duas últimas semanas, com que frequência o(a) Sr(a) teve problemas na alimentação, como ter falta de apetite ou comer muito mais do que de costume?"
+        categorias:
+          "1": "Nenhum dia"
+          "2": "Menos da metade dos dias"
+          "3": "Mais da metade dos dias"
+          "4": "Quase todos dias"
+        ausentes: {"": "Não aplicável"}
+        linha_dicionario: 1660
+        linha_input: 391
+      phq8_movimento:
+        codigo: N015
+        quesito: N15
+        posicao: 565
+        largura: 1
+        tipo: categoria
+        rotulo: "Nas duas últimas semanas, com que frequência o(a) Sr(a) teve lentidão para se movimentar ou falar, ou ao contrário ficou muito agitado(a) ou inquieto(a)?"
+        categorias:
+          "1": "Nenhum dia"
+          "2": "Menos da metade dos dias"
+          "3": "Mais da metade dos dias"
+          "4": "Quase todos dias"
+        ausentes: {"": "Não aplicável"}
+        linha_dicionario: 1665
+        linha_input: 392
+      phq2_humor:
+        codigo: N016
+        quesito: N16
+        posicao: 566
+        largura: 1
+        tipo: categoria
+        rotulo: "Nas duas últimas semanas, com que frequência o(a) Sr(a) se sentiu deprimido(a), “pra baixo” ou sem perspectiva?"
+        categorias:
+          "1": "Nenhum dia"
+          "2": "Menos da metade dos dias"
+          "3": "Mais da metade dos dias"
+          "4": "Quase todos dias"
+        ausentes: {"": "Não aplicável"}
+        linha_dicionario: 1670
+        linha_input: 393
+      phq6_fracasso:
+        codigo: N017
+        quesito: N17
+        posicao: 567
+        largura: 1
+        tipo: categoria
+        rotulo: "Nas duas últimas semanas, com que frequência o(a) Sr(a) se sentiu mal consigo mesmo, se achando um fracasso ou achando que decepcionou sua família?"
+        categorias:
+          "1": "Nenhum dia"
+          "2": "Menos da metade dos dias"
+          "3": "Mais da metade dos dias"
+          "4": "Quase todos dias"
+        ausentes: {"": "Não aplicável"}
+        linha_dicionario: 1675
+        linha_input: 394
+      phq9_morte:
+        codigo: N018
+        quesito: N18
+        posicao: 568
+        largura: 1
+        tipo: categoria
+        rotulo: "Nas duas últimas semanas, com que frequência o(a) Sr(a) pensou em se ferir de alguma maneira ou achou que seria melhor estar morto?"
+        categorias:
+          "1": "Nenhum dia"
+          "2": "Menos da metade dos dias"
+          "3": "Mais da metade dos dias"
+          "4": "Quase todos dias"
+        ausentes: {"": "Não aplicável"}
+        linha_dicionario: 1680
+        linha_input: 395
+      # Pesos e pós-estratificação do morador selecionado
+      peso_sem_calibracao:
+        codigo: V0029
+        posicao: 1377
+        largura: 14
+        tipo: decimal
+        casas_decimais: 8
+        rotulo: "Peso do morador selecionado sem calibração"
+        linha_dicionario: 4058
+        linha_input: 995
+      peso:
+        codigo: V00291
+        posicao: 1405
+        largura: 14
+        tipo: decimal
+        casas_decimais: 8
+        rotulo: "Peso do morador selecionado com calibração"
+        linha_dicionario: 4060
+        linha_input: 997
+      projecao:
+        codigo: V00292
+        posicao: 1428
+        largura: 17
+        tipo: decimal
+        casas_decimais: 8
+        rotulo: "Projeção da população para moradores selecionados"
+        linha_dicionario: 4062
+        linha_input: 999
+      pos_estrato:
+        codigo: V00293
+        posicao: 1448
+        largura: 5
+        tipo: texto
+        rotulo: "Domínio de projeção para morador selecionado"
+        linha_dicionario: 4064
+        linha_input: 1001
+      # Renda, em reais de julho do ano da pesquisa
+      componentes_domicilio:
+        codigo: VDC001
+        posicao: 1453
+        largura: 2
+        tipo: inteiro
+        rotulo: "Número de componentes do domicílio (exclusive as pessoas cuja condição na família era pensionista, empregado doméstico ou parente do empregado doméstico)"
+        faixa: [1, 30]
+        ausentes: {"": "Não aplicável"}
+        linha_dicionario: 4066
+        linha_input: 1002
+      renda_domiciliar:
+        codigo: VDF002
+        posicao: 1461
+        largura: 8
+        tipo: inteiro
+        rotulo: "Rendimento domiciliar (exclusive o rendimento das pessoas cuja condição na unidade domiciliar era pensionista, empregado doméstico ou parente do empregado doméstico)"
+        faixa: [1, 99999999]
+        ausentes: {"": "Não aplicável"}
+        excecoes_no_dado: {"00000000": "renda zero; o dicionário de 2013 começa em 1"}
+        linha_dicionario: 4092
+        linha_input: 1008
+      renda_per_capita:
+        codigo: VDF003
+        posicao: 1469
+        largura: 8
+        tipo: inteiro
+        rotulo: "Rendimento domiciliar per capita (exclusive o rendimento das pessoas cuja condição na unidade domiciliar era pensionista, empregado doméstico ou parente do empregado doméstico)"
+        faixa: [1, 99999999]
+        ausentes: {"": "Não aplicável"}
+        excecoes_no_dado: {"00000000": "renda zero; o dicionário de 2013 começa em 1"}
+        linha_dicionario: 4094
+        linha_input: 1009
+
+  2019:
+    arquivos:  # relativos à pasta de brutos
+      microdados: 2019/extraidos/PNS_2019_20220525/PNS_2019.txt
+      dicionario: 2019/extraidos/Dicionario_e_input_20220530/dicionario_PNS_microdados_2019.xls
+      aba: dicionário pns
+      input_sas: 2019/extraidos/Dicionario_e_input_20220530/input_PNS_2019.sas
+      largura_registro: 1548
+      registros: 293726
+    variaveis:
+      # Identificação e controle
+      uf:
+        codigo: V0001
+        posicao: 1
+        largura: 2
+        tipo: categoria
+        rotulo: "Unidade da Federação"
+        categorias:
+          "11": "Rondônia"
+          "12": "Acre"
+          "13": "Amazonas"
+          "14": "Roraima"
+          "15": "Pará"
+          "16": "Amapá"
+          "17": "Tocantins"
+          "21": "Maranhão"
+          "22": "Piauí"
+          "23": "Ceará"
+          "24": "Rio Grande do Norte"
+          "25": "Paraíba"
+          "26": "Pernambuco"
+          "27": "Alagoas"
+          "28": "Sergipe"
+          "29": "Bahia"
+          "31": "Minas Gerais"
+          "32": "Espírito Santo"
+          "33": "Rio de Janeiro"
+          "35": "São Paulo"
+          "41": "Paraná"
+          "42": "Santa Catarina"
+          "43": "Rio Grande do Sul"
+          "50": "Mato Grosso do Sul"
+          "51": "Mato Grosso"
+          "52": "Goiás"
+          "53": "Distrito Federal"
+        linha_dicionario: 6
+        linha_input: 11
+      estrato:
+        codigo: V0024
+        posicao: 3
+        largura: 7
+        tipo: texto
+        rotulo: "Estrato"
+        linha_dicionario: 33
+        linha_input: 12
+      upa:
+        codigo: UPA_PNS
+        posicao: 10
+        largura: 9
+        tipo: texto
+        rotulo: "UPA"
+        linha_dicionario: 34
+        linha_input: 13
+      domicilio:
+        codigo: V0006_PNS
+        posicao: 19
+        largura: 4
+        tipo: texto
+        rotulo: "Número de ordem do domicílio na PNS"
+        linha_dicionario: 35
+        linha_input: 14
+      tipo_entrevista:
+        codigo: V0015
+        posicao: 23
+        largura: 2
+        tipo: categoria
+        rotulo: "Tipo da entrevista"
+        categorias:
+          "01": "Realizada"
+          "02": "Domicilio Fechado"
+          "03": "Recusa"
+          "04": "Outro Motivo"
+          "05": "Domicílio vago"
+          "06": "Domicílio de uso ocasional"
+          "07": "Domicílio coletivo ou improvisado"
+          "08": "Domicílio em obras ou em ruínas"
+          "09": "Domicilio demolido"
+          "10": "Domicílio não encontrado"
+          "11": "Unidade não residencial"
+          "12": "Domicílio fora do setor"
+        linha_dicionario: 36
+        linha_input: 15
+      ano:
+        codigo: V0020
+        posicao: 25
+        largura: 4
+        tipo: texto
+        rotulo: "Ano de referência"
+        linha_dicionario: 48
+        linha_input: 16
+      selecionado:
+        codigo: V0025A
+        posicao: 33
+        largura: 1
+        tipo: categoria
+        rotulo: "Seleção do morador de 15 anos ou mais para responder o questionário individual"
+        categorias: {"0": "Não selecionado", "1": "Selecionado"}
+        ausentes: {"9": "Não aplicável"}
+        linha_dicionario: 57
+        linha_input: 20
+      morador:
+        codigo: C00301
+        quesito: C2
+        posicao: 104
+        largura: 2
+        tipo: texto
+        rotulo: "Número de ordem do morador"
+        faixa: [1, 30]
+        ausentes: {"": "Não aplicável"}
+        linha_dicionario: 278
+        linha_input: 70
+      condicao_domicilio:
+        codigo: C004
+        quesito: C4
+        posicao: 106
+        largura: 2
+        tipo: categoria
+        rotulo: "Condição no domicílio"
+        categorias:
+          "01": "Pessoa responsável pelo domicílio"
+          "02": "Cônjuge ou companheiro(a) de sexo diferente"
+          "03": "Cônjuge ou companheiro(a) do mesmo sexo"
+          "04": "Filho(a) do responsável e do cônjuge"
+          "05": "Filho(a) somente do responsável"
+          "06": "Filho(a) somente do cônjuge"
+          "07": "Genro ou nora"
+          "08": "Pai, mãe, padrasto ou madrasta"
+          "09": "Sogro(a)"
+          "10": "Neto(a)"
+          "11": "Bisneto(a)"
+          "12": "Irmão ou irmã"
+          "13": "Avô ou avó"
+          "14": "Outro parente"
+          "15": "Agregado(a) - Não parente que não compartilha despesas"
+          "16": "Convivente - Não parente que compartilha despesas"
+          "17": "Pensionista"
+          "18": "Empregado(a) doméstico(a)"
+          "19": "Parente do(a) empregado(a) doméstico(a)"
+        ausentes: {"": "Não aplicável"}
+        linha_dicionario: 280
+        linha_input: 71
+      # Características da pessoa
+      sexo:
+        codigo: C006
+        quesito: C6
+        posicao: 108
+        largura: 1
+        tipo: categoria
+        rotulo: "Sexo"
+        categorias: {"1": "Homem", "2": "Mulher"}
+        ausentes: {"": "Não aplicável"}
+        linha_dicionario: 300
+        linha_input: 72
+      idade:
+        codigo: C008
+        quesito: C8
+        posicao: 117
+        largura: 3
+        tipo: inteiro
+        rotulo: "Idade do morador na data de referência"
+        faixa: [0, 130]
+        ausentes: {"": "Não aplicável"}
+        linha_dicionario: 312
+        linha_input: 76
+      cor_raca:
+        codigo: C009
+        quesito: C9
+        posicao: 120
+        largura: 1
+        tipo: categoria
+        rotulo: "Cor ou raça"
+        categorias: {"1": "Branca", "2": "Preta", "3": "Amarela", "4": "Parda", "5": "Indígena"}
+        ausentes: {"9": "Ignorado", "": "Não aplicável"}
+        linha_dicionario: 314
+        linha_input: 77
+      escolaridade:
+        codigo: VDD004A
+        posicao: 1514
+        largura: 1
+        tipo: categoria
+        rotulo: "Nível de instrução mais elevado alcançado (pessoas de 5 anos ou mais de idade) padronizado para o Ensino Fundamental - SISTEMA DE 9 ANOS"
+        categorias:
+          "1": "Sem instrução"
+          "2": "Fundamental incompleto ou equivalente"
+          "3": "Fundamental completo ou equivalente"
+          "4": "Médio incompleto ou equivalente"
+          "5": "Médio completo ou equivalente"
+          "6": "Superior incompleto ou equivalente"
+          "7": "Superior completo"
+        ausentes: {"": "Não aplicável"}
+        linha_dicionario: 5163
+        linha_input: 1087
+      # Entrevista individual do morador selecionado
+      entrevista_individual:
+        codigo: M001
+        quesito: M1
+        posicao: 527
+        largura: 1
+        tipo: categoria
+        rotulo: "Entrevista do adulto selecionado"
+        categorias: {"1": "Realizada", "2": "Recusa", "3": "Morador não encontrado"}
+        ausentes: {"9": "Ignorado", "": "Não aplicável"}
+        linha_dicionario: 1824
+        linha_input: 380
+      apto_responder:
+        codigo: M00203
+        quesito: M2a
+        posicao: 529
+        largura: 1
+        tipo: categoria
+        rotulo: "Morador selecionado está apto para responder?"
+        categorias: {"1": "Sim", "2": "Não"}
+        ausentes: {"9": "Ignorado", "": "Não aplicável"}
+        linha_dicionario: 1834
+        linha_input: 382
+      informante:
+        codigo: M00302
+        quesito: M3a
+        posicao: 530
+        largura: 1
+        tipo: categoria
+        rotulo: "O informante desta parte é:"
+        categorias: {"1": "Pessoa moradora", "2": "Não morador"}
+        ausentes: {"": "Não aplicável"}
+        linha_dicionario: 1838
+        linha_input: 383
+      # Religião
+      freq_religiao:
+        codigo: M01901
+        quesito: M19a
+        posicao: 556
+        largura: 1
+        tipo: categoria
+        rotulo: "Nos últimos doze meses, com que frequência o(a) Sr(a) compareceu a atividades coletivas da sua religião ou de outra religião sem contar com situações como casamento, batizado, ou enterro)"
+        categorias:
+          "1": "Mais de uma vez por semana"
+          "2": "Uma vez por semana"
+          "3": "De 2 a 3 vezes por mês"
+          "4": "Algumas vezes no ano"
+          "5": "Uma vez no ano"
+          "6": "Nenhuma vez"
+        ausentes: {"": "Não aplicável"}
+        linha_dicionario: 1930
+        linha_input: 406
+      # PHQ-9, na ordem em que a PNS pergunta; o número do nome é o do item original
+      phq3_sono:
+        codigo: N010
+        quesito: N10
+        posicao: 564
+        largura: 1
+        tipo: categoria
+        rotulo: "Nas duas últimas semanas, com que frequência o(a) Sr(a) teve problemas no sono, como dificuldade para adormecer, acordar frequentemente à noite ou dormir mais do que de costume?"
+        categorias:
+          "1": "Nenhum dia"
+          "2": "Menos da metade dos dias"
+          "3": "Mais da metade dos dias"
+          "4": "Quase todos dias"
+        ausentes: {"9": "Ignorado", "": "Não aplicável"}
+        linha_dicionario: 1976
+        linha_input: 414
+      phq4_energia:
+        codigo: N011
+        quesito: N11
+        posicao: 565
+        largura: 1
+        tipo: categoria
+        rotulo: "Nas duas últimas semanas, com que frequência o(a) Sr(a) teve problemas por não se sentir descansado(a) e disposto(a) durante o dia, sentindo-se cansado(a), sem ter energia?"
+        categorias:
+          "1": "Nenhum dia"
+          "2": "Menos da metade dos dias"
+          "3": "Mais da metade dos dias"
+          "4": "Quase todos dias"
+        ausentes: {"9": "Ignorado", "": "Não aplicável"}
+        linha_dicionario: 1982
+        linha_input: 415
+      phq1_interesse:
+        codigo: N012
+        quesito: N12
+        posicao: 566
+        largura: 1
+        tipo: categoria
+        rotulo: "Nas duas últimas semanas, com que frequência o(a) Sr(a) teve pouco interesse ou não senitiu prazer em fazer as coisas?"
+        categorias:
+          "1": "Nenhum dia"
+          "2": "Menos da metade dos dias"
+          "3": "Mais da metade dos dias"
+          "4": "Quase todos dias"
+        ausentes: {"9": "Ignorado", "": "Não aplicável"}
+        linha_dicionario: 1988
+        linha_input: 416
+      phq7_concentracao:
+        codigo: N013
+        quesito: N13
+        posicao: 567
+        largura: 1
+        tipo: categoria
+        rotulo: "Nas duas últimas semanas, com que frequência o(a) Sr(a) teve problemas para se concentrar nas suas atividades habituais?"
+        categorias:
+          "1": "Nenhum dia"
+          "2": "Menos da metade dos dias"
+          "3": "Mais da metade dos dias"
+          "4": "Quase todos dias"
+        ausentes: {"9": "Ignorado", "": "Não aplicável"}
+        linha_dicionario: 1994
+        linha_input: 417
+      phq5_apetite:
+        codigo: N014
+        quesito: N14
+        posicao: 568
+        largura: 1
+        tipo: categoria
+        rotulo: "Nas duas últimas semanas, com que frequência o(a) Sr(a) teve problemas na alimentação, como ter falta de apetite ou comer muito mais do que de costume?"
+        categorias:
+          "1": "Nenhum dia"
+          "2": "Menos da metade dos dias"
+          "3": "Mais da metade dos dias"
+          "4": "Quase todos dias"
+        ausentes: {"9": "Ignorado", "": "Não aplicável"}
+        linha_dicionario: 2000
+        linha_input: 418
+      phq8_movimento:
+        codigo: N015
+        quesito: N15
+        posicao: 569
+        largura: 1
+        tipo: categoria
+        rotulo: "Nas duas últimas semanas, com que frequência o(a) Sr(a) teve lentidão para se movimentar ou falar, ou ao contrário ficou muito agitado(a) ou inquieto(a)?"
+        categorias:
+          "1": "Nenhum dia"
+          "2": "Menos da metade dos dias"
+          "3": "Mais da metade dos dias"
+          "4": "Quase todos dias"
+        ausentes: {"9": "Ignorado", "": "Não aplicável"}
+        linha_dicionario: 2006
+        linha_input: 419
+      phq2_humor:
+        codigo: N016
+        quesito: N16
+        posicao: 570
+        largura: 1
+        tipo: categoria
+        rotulo: "Nas duas últimas semanas, com que frequência o(a) Sr(a) se sentiu deprimido(a), “pra baixo” ou sem perspectiva?"
+        categorias:
+          "1": "Nenhum dia"
+          "2": "Menos da metade dos dias"
+          "3": "Mais da metade dos dias"
+          "4": "Quase todos dias"
+        ausentes: {"9": "Ignorado", "": "Não aplicável"}
+        linha_dicionario: 2012
+        linha_input: 420
+      phq6_fracasso:
+        codigo: N017
+        quesito: N17
+        posicao: 571
+        largura: 1
+        tipo: categoria
+        rotulo: "Nas duas últimas semanas, com que frequência o(a) Sr(a) se sentiu mal consigo mesmo, se achando um fracasso ou achando que decepcionou sua família?"
+        categorias:
+          "1": "Nenhum dia"
+          "2": "Menos da metade dos dias"
+          "3": "Mais da metade dos dias"
+          "4": "Quase todos dias"
+        ausentes: {"9": "Ignorado", "": "Não aplicável"}
+        linha_dicionario: 2018
+        linha_input: 421
+      phq9_morte:
+        codigo: N018
+        quesito: N18
+        posicao: 572
+        largura: 1
+        tipo: categoria
+        rotulo: "Nas duas últimas semanas, com que frequência o(a) Sr(a) pensou em se ferir de alguma maneira ou achou que seria melhor estar morto?"
+        categorias:
+          "1": "Nenhum dia"
+          "2": "Menos da metade dos dias"
+          "3": "Mais da metade dos dias"
+          "4": "Quase todos dias"
+        ausentes: {"9": "Ignorado", "": "Não aplicável"}
+        linha_dicionario: 2024
+        linha_input: 422
+      # Pesos e pós-estratificação do morador selecionado
+      peso_sem_calibracao:
+        codigo: V0029
+        posicao: 1381
+        largura: 14
+        tipo: decimal
+        casas_decimais: 8
+        rotulo: "Peso do morador selecionado sem calibração"
+        linha_dicionario: 5147
+        linha_input: 1074
+      peso:
+        codigo: V00291
+        posicao: 1426
+        largura: 14
+        tipo: decimal
+        casas_decimais: 8
+        rotulo: "Peso do morador selecionado com calibração"
+        linha_dicionario: 5150
+        linha_input: 1077
+      projecao:
+        codigo: V00292
+        posicao: 1466
+        largura: 17
+        tipo: decimal
+        casas_decimais: 8
+        rotulo: "Projeção da população para moradores selecionados"
+        linha_dicionario: 5153
+        linha_input: 1080
+      pos_estrato:
+        codigo: V00293
+        posicao: 1503
+        largura: 5
+        tipo: texto
+        rotulo: "Domínio de projeção para morador selecionado"
+        linha_dicionario: 5156
+        linha_input: 1083
+      # Renda, em reais de julho do ano da pesquisa
+      componentes_domicilio:
+        codigo: VDC001
+        posicao: 1510
+        largura: 2
+        tipo: inteiro
+        rotulo: "Número de componentes do domicílio (exclusive as pessoas cuja condição na família era pensionista, empregado doméstico ou parente do empregado doméstico)"
+        faixa: [1, 30]
+        ausentes: {"": "Não aplicável"}
+        linha_dicionario: 5159
+        linha_input: 1085
+      renda_domiciliar:
+        codigo: VDF002
+        posicao: 1519
+        largura: 8
+        tipo: inteiro
+        rotulo: "Rendimento domiciliar (exclusive o rendimento das pessoas cuja condição na unidade domiciliar era pensionista, empregado doméstico ou parente do empregado doméstico)"
+        faixa: [0, 99999999]
+        ausentes: {"": "Não aplicável"}
+        linha_dicionario: 5190
+        linha_input: 1091
+      renda_per_capita:
+        codigo: VDF003
+        posicao: 1527
+        largura: 8
+        tipo: inteiro
+        rotulo: "Rendimento domiciliar per capita (exclusive o rendimento das pessoas cuja condição na unidade domiciliar era pensionista, empregado doméstico ou parente do empregado doméstico)"
+        faixa: [0, 99999999]
+        ausentes: {"": "Não aplicável"}
+        linha_dicionario: 5192
+        linha_input: 1092
+      faixa_renda:
+        codigo: VDF004
+        posicao: 1535
+        largura: 1
+        tipo: categoria
+        rotulo: "Faixa de rendimento domiciliar per capita (exclusive o rendimento das pessoas cuja condição na unidade domiciliar era pensionista, empregado doméstico ou parente do empregado doméstico)"
+        categorias:
+          "1": "Até ¼ salário mínimo"
+          "2": "Mais de ¼ até ½ salário mínimo"
+          "3": "Mais de ½ até 1 salário mínimo"
+          "4": "Mais de 1 até 2 salários mínimos"
+          "5": "Mais de 2 até 3 salários mínimos"
+          "6": "Mais de 3 até 5 salários mínimos"
+          "7": "Mais de 5 salários mínimos"
+        ausentes: {"": "Não aplicável"}
+        linha_dicionario: 5194
+        linha_input: 1093
+
+# Regras para construir variáveis novas. Valem para os dois anos, salvo onde o ano aparece.
+# O programa de conferência guarda uma cópia destes valores: mudar uma regra exige
+# mudar nos dois lugares, de propósito.
+derivadas:
+  # População analisada: entrevista_individual = 1 e idade a partir de 18 anos.
+  idade_minima: 18
+  # Menor idade que podia ser sorteada para a entrevista individual em cada ano.
+  idade_minima_amostra: {2013: 18, 2019: 15}
+
+  # Regiões conforme a tabela 3 do plano amostral de 2013 (p. 8).
+  regiao:
+    Norte: ["11", "12", "13", "14", "15", "16", "17"]
+    Nordeste: ["21", "22", "23", "24", "25", "26", "27", "28", "29"]
+    Sudeste: ["31", "32", "33", "35"]
+    Sul: ["41", "42", "43"]
+    Centro-Oeste: ["50", "51", "52", "53"]
+
+  # Reais por mês em julho de cada ano. Banco Central, SGS, série 1619.
+  salario_minimo: {2013: 678, 2019: 998}
+
+  # Faixas de renda per capita em salários mínimos, com os códigos 1 a 7 de VDF004.
+  # Comparar sem dividir nem arredondar: a renda passa do limite quando
+  #   renda_domiciliar > limite x salário mínimo x componentes_domicilio.
+  # VDF003 está arredondada para reais e erra a faixa de quem está perto do limite.
+  faixas_salario_minimo: [0.25, 0.5, 1, 2, 3, 5]
+
+  # Quem respondeu à entrevista individual. Cada item da lista é um conjunto de
+  # condições que valem juntas; "" é o campo vazio. O que não se encaixa em nenhuma
+  # é "indeterminado". Exceções observadas: docs/variaveis.md, "Quem respondeu".
+  quem_respondeu:
+    2013:
+      proprio:
+        - {informante: ["1"]}
+        # O questionário não manda perguntar M3 a quem não tem deficiência intelectual.
+        - {informante: [""], deficiencia_intelectual: ["2"]}
+      outra_pessoa:
+        - {informante: ["2", "3"]}
+    2019:
+      proprio:
+        - {apto_responder: ["1"], informante: [""]}
+      outra_pessoa:
+        - {apto_responder: ["2"], informante: ["1", "2"]}
+
+  phq9:
+    # Ordem original do PHQ-9. A PNS pergunta em outra ordem (N010 a N018).
+    itens:
+      - phq1_interesse
+      - phq2_humor
+      - phq3_sono
+      - phq4_energia
+      - phq5_apetite
+      - phq6_fracasso
+      - phq7_concentracao
+      - phq8_movimento
+      - phq9_morte
+    # Código da PNS -> pontos do PHQ-9.
+    pontos: {"1": 0, "2": 1, "3": 2, "4": 3}
+    corte: 10
+
+  # Agrupamentos de freq_religiao, fixados antes de cruzar religião com sintomas
+  # depressivos nos dados. O motivo de cada um está em DECISOES.md.
+  participacao_religiosa:
+    principal:  # pelo menos uma vez por semana
+      frequente: ["1", "2"]
+      infrequente: ["3", "4", "5", "6"]
+    # Pelo menos duas a três vezes por mês. É também o corte que reproduz a
+    # distribuição da participação publicada nos dois artigos comparados.
+    alternativo:
+      frequente: ["1", "2", "3"]
+      infrequente: ["4", "5", "6"]
+    # Análise complementar própria: foi alguma vez no ano ou nenhuma. Não
+    # corresponde ao "sim/não" do estudo de jovens.
+    alguma_vez:
+      participa: ["1", "2", "3", "4", "5"]
+      nao_participa: ["6"]

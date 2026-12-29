@@ -7,6 +7,7 @@
 caminhos:
   brutos: data/brutos              # arquivos baixados do IBGE
   fontes: config/fontes_ibge.yaml  # endereços oficiais dos arquivos
+  variaveis: config/variaveis.yaml  # posição e categorias de cada variável
   manifesto: manifesto/downloads_ibge.json  # origem e hash (versionado)
   warehouse: data/warehouse        # tabelas Delta
   metastore: data/metastore_db     # catálogo local das tabelas (Derby)

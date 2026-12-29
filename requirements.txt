@@ -157,5 +157,7 @@ watchdog==7.1.1 ; sys_platform != 'emscripten'
     # via streamlit
 websockets==17.4
     # via streamlit
+xlrd==2.0.2
+    # via -r requirements.in
 zipp==4.1.2
     # via importlib-metadata
