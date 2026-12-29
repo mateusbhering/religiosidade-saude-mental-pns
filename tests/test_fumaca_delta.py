@@ -2,23 +2,7 @@
 
 import sys
 
-import pytest
 from pyspark.sql import functions as F
-
-from src.config import carregar_config
-from src.sessao_spark import obter_spark
-
-
-@pytest.fixture(scope="module")
-def spark(tmp_path_factory):
-    # Warehouse e metastore temporários: o teste não toca nas tabelas do projeto.
-    pasta = tmp_path_factory.mktemp("pasta com espaço")
-    config = carregar_config()
-    config["caminhos"]["warehouse"] = pasta / "warehouse"
-    config["caminhos"]["metastore"] = pasta / "metastore_db"
-    sessao = obter_spark(config)
-    yield sessao
-    sessao.stop()
 
 
 def test_grava_e_le_tabela_delta(spark):
