@@ -1,6 +1,6 @@
 # PLANO — religiosidade-saude-mental-pns
 
-Situação: **aprovado, em construção**. O andamento fica no histórico de commits.
+Situação: **construído e executado do zero**. O que funciona e o que falta revisar está em [STATUS.md](STATUS.md).
 
 ## 1. Pergunta e postura
 
