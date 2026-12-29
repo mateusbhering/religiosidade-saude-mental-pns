@@ -4,7 +4,7 @@
 .venv/bin/python -m src.pipeline
 ```
 
-O comando baixa ou confere os arquivos do IBGE, confere as variáveis e gera as três camadas. Pode ser repetido: cada tabela é substituída por inteiro. As contagens ficam em [`resultados/contagens.csv`](../resultados/contagens.csv).
+O comando baixa ou confere os arquivos do IBGE, confere as variáveis e gera as três camadas e a análise. Pode ser repetido: cada tabela é substituída por inteiro. As contagens ficam em [`resultados/contagens.csv`](../resultados/contagens.csv).
 
 | Tabela | Uma linha por | Conteúdo |
 |---|---|---|
@@ -13,6 +13,7 @@ O comando baixa ou confere os arquivos do IBGE, confere as variáveis e gera as 
 | `ouro.base_analitica` | entrevista individual realizada | variáveis de análise e desenho amostral |
 | `ouro.categorias` | valor de cada variável de texto | ordem certa e texto para exibir |
 | `ouro.contagens` | medida, por camada e ano | o mesmo que `resultados/contagens.csv` |
+| `ouro.analise_*` | estimativa | resultados da análise, já com a [regra de sigilo](analise.md#sigilo). `python -m src.analise` refaz só esta parte ([colunas](analise.md#tabelas)) |
 
 As definições (posições, códigos, faixas, agrupamentos) estão em [`config/variaveis.yaml`](../config/variaveis.yaml), e os motivos, em [`DECISOES.md`](../DECISOES.md).
 
@@ -61,7 +62,7 @@ O dashboard deve usar esta função: ela não precisa de Java nem do catálogo l
 O pipeline ainda não foi executado lá. O que foi preparado:
 
 - os caminhos e os nomes dos esquemas vêm da configuração. Copie `config/config.yaml`, troque os valores (`workspace.bronze`, por exemplo) e aponte `PNS_CONFIG` para a cópia;
-- o notebook só precisa chamar `src.pipeline.executar(spark, config, conteudo)`, com os arquivos do IBGE já enviados. A função confere as regras, as chaves, os pesos e o desenho antes de gravar;
+- o notebook só precisa chamar `src.pipeline.executar(spark, config, conteudo)`, com os arquivos do IBGE já enviados. A função confere as regras, as chaves, os pesos e o desenho antes de gravar. Depois, `src.analise.executar(spark, config)` faz a análise;
 - `ler_sem_spark` vale só para a execução local. Lá, use `spark.table`.
 
 ## Recomeçar
