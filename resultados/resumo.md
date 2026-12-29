@@ -7,7 +7,7 @@ Gerado por `python -m src.analise`. Não edite: os textos do projeto citam estes
 - **Frequente:** foi a atividades religiosas coletivas pelo menos uma vez por semana nos últimos 12 meses. **Infrequente:** todas as outras respostas, inclusive nenhuma vez.
 - **Razão de prevalência (RP):** frequente dividido por infrequente. Abaixo de 1, menos sintomas entre os frequentes; acima de 1, mais. A ajustada leva em conta idade, sexo, renda, escolaridade, cor ou raça e região.
 - **Limites:** é um retrato de um momento. Mostra associação, não causa: quem está com sintomas pode deixar de frequentar. A PNS não informa a religião da pessoa.
-- **Sigilo:** as contagens estão arredondadas à dezena, e partes que isolariam menos de 10 pessoas não aparecem. A regra está em `docs/analise.md`. Os n exatos por ano e faixa etária estão em `contagens.csv`.
+- **Sigilo:** as contagens estão arredondadas à dezena, e partes que isolariam menos de 10 pessoas não aparecem. É uma precaução parcial, não uma garantia: o que ela cobre e o que não cobre está em `docs/analise.md`. Os n exatos por ano estão em `contagens.csv`.
 
 ## Resultado principal no total
 
@@ -298,9 +298,9 @@ Valor de p da interação com a idade (RP ajustada): 2013, resultado principal: 
 
 ## Comparação com os resultados publicados
 
-Com o corte que reproduz os artigos (pelo menos 2 a 3 vezes por mês). A RP desta tabela é infrequente dividido por frequente, como no artigo dos idosos.
+O corte, pelo menos 2 a 3 vezes por mês, foi inferido pelo projeto: os artigos não informam quais respostas entram em cada grupo, e este reproduz a distribuição que eles publicaram. "Infrequente" é quem fica abaixo do corte. A RP desta tabela é infrequente dividido por frequente, como no artigo dos idosos. O n é o do grupo, antes do ajuste: a RP ajustada usa algumas pessoas a menos.
 
-| Estudo | Medida | Sexo | Participação | n do projeto | Publicado | Projeto | IC simétrico do projeto | Valor igual? |
+| Estudo | Medida | Sexo | Participação | n do grupo | Publicado | Projeto | IC simétrico do projeto | Valor igual? |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Jovens, 2013 | Prevalência (%) | Todos | total | 7.823 | 5,6 (4,8 a 6,4) | 5,6 (4,9 a 6,5) | 4,8 a 6,4 | sim |
 | Jovens, 2013 | Prevalência (%) | Todos | frequente | 3.407 | 6,8 (5,8 a 8,1) | 6,8 (5,5 a 8,2) | 5,4 a 8,1 | sim |
@@ -328,7 +328,7 @@ Com o corte que reproduz os artigos (pelo menos 2 a 3 vezes por mês). A RP dest
 | Jovens, 2019 | Prevalência (%) | Mulher | frequente | 1.854 | 14,3 (11,1 a 17,5) | 14,3 (11,4 a 17,7) | 11,1 a 17,4 | sim |
 | Jovens, 2019 | Prevalência (%) | Mulher | infrequente | 2.393 | 16,5 (13,8 a 19,3) | 16,5 (14,0 a 19,4) | 13,9 a 19,2 | sim |
 
-Valores iguais, depois de arredondar: 24 de 25. O motivo da diferença está em `docs/analise.md`.
+Estimativas pontuais iguais, depois de arredondar: 24 de 25. O intervalo de confiança também é idêntico em 5. O motivo da diferença está em `docs/analise.md`.
 
 **Jovens: o filtro muda de um ano para o outro.** Para chegar aos n publicados é preciso incluir todas as respostas em 2013 e, em 2019, só as da própria pessoa. A tabela mostra as prevalências (%) com os dois filtros. Não sabemos se a diferença foi intencional: é uma incerteza do método ao comparar os anos.
 

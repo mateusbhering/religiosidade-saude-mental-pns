@@ -1,4 +1,4 @@
-"""Por que a nossa razão ajustada dos idosos difere da publicada (PMC11805524)?
+"""O que pode afastar a nossa razão ajustada dos idosos da publicada (PMC11805524)?
 
 Uso, depois do pipeline: python -m src.investigar_idosos
 
@@ -8,7 +8,9 @@ social para atividade física. Elas
 são lidas direto do microdado, só para esta verificação: não entram na ouro nem no
 resultado do projeto. É uma análise não planejada, feita depois de ver a diferença.
 
-Grava resultados/investigacao_idosos.csv, com agregados. Roda só localmente, sem Spark.
+Grava resultados/investigacao_idosos.csv, com agregados e os n à dezena. A igualdade com os
+n do artigo é conferida com os valores exatos (`n_igual_ao_artigo`). Roda só localmente, sem
+Spark.
 """
 
 import re
@@ -21,7 +23,7 @@ from src import conferir_variaveis, ouro
 from src.analise import Ano, carregar_plano
 from src.config import carregar_config
 from src.desenho import intervalo
-from src.sigilo import DEZENA
+from src.sigilo import contagem_publicavel
 from src.tabelas import ErroPipeline, ler_sem_spark
 
 NUMERO = 2019
@@ -183,16 +185,17 @@ def executar(config):
     for nome, (coluna, valor, n_publicado, publicado) in PUBLICADO.items():
         com_valor = idosos & ano.base[coluna].notna().to_numpy()
         parte = ano.desenho.media(ano.igual(coluna, valor), com_valor)
+        n = int((com_valor & ano.igual(coluna, valor)).sum())
+        # À dezena: os 22.728 idosos menos a soma das rendas exatas seriam os sem renda.
         linhas.append({"tipo": "distribuicao_pct", "item": nome,
-                       "n": int((com_valor & ano.igual(coluna, valor)).sum()),
-                       "n_publicado": n_publicado,
+                       "n": contagem_publicavel(n), "n_igual_ao_artigo": n == n_publicado,
                        "estimativa": 100 * parte.valor[0], "publicado": publicado})
 
     for corte in CORTES:
         for nome, ajuste in MODELOS.items():
             linhas.append(_razao(ano, idosos, corte, nome, ajuste))
-    tabela = pd.DataFrame(linhas).astype({"n_publicado": "Int64"})[
-        ["tipo", "agrupamento", "item", "n", "n_publicado", "estimativa", "ic_inf", "ic_sup", "publicado",
+    tabela = pd.DataFrame(linhas).astype({"n_igual_ao_artigo": "boolean"})[
+        ["tipo", "agrupamento", "item", "n", "n_igual_ao_artigo", "estimativa", "ic_inf", "ic_sup", "publicado",
          "inversa", "inversa_ic_inf", "inversa_ic_sup"]]
     tabela.to_csv(config["caminhos"]["resultados"] / "investigacao_idosos.csv", index=False,
                   float_format="%.6g", lineterminator="\n", encoding="utf-8")
@@ -216,7 +219,8 @@ def _razao(ano, idosos, corte, nome, ajuste):
         "tipo": "rp_infrequente_frequente", "agrupamento": corte, "item": nome,
         # À dezena, como nas tabelas da análise: a diferença entre dois modelos são poucas
         # pessoas sem cor ou renda (src/sigilo.py).
-        "n": DEZENA * round(dominio.sum() / DEZENA), "estimativa": razao, "ic_inf": inferior, "ic_sup": superior,
+        "n": contagem_publicavel(dominio.sum()),
+        "estimativa": razao, "ic_inf": inferior, "ic_sup": superior,
         "publicado": publicado if corte == "alternativo" else np.nan,
         "inversa": 1 / razao, "inversa_ic_inf": 1 / superior, "inversa_ic_sup": 1 / inferior,
     }

@@ -13,7 +13,7 @@ O comando baixa ou confere os arquivos do IBGE, confere as variáveis e gera as 
 | `ouro.base_analitica` | entrevista individual realizada | variáveis de análise e desenho amostral |
 | `ouro.categorias` | valor de cada variável de texto | ordem certa e texto para exibir |
 | `ouro.contagens` | medida, por camada e ano | o mesmo que `resultados/contagens.csv` |
-| `ouro.analise_*` | estimativa | resultados da análise, já com a [regra de sigilo](analise.md#sigilo). `python -m src.analise` refaz só esta parte ([colunas](analise.md#tabelas)) |
+| `ouro.analise_*` | estimativa | resultados da análise, já com a [precaução de sigilo](analise.md#sigilo). `python -m src.analise` refaz só esta parte ([colunas](analise.md#tabelas)) |
 
 As definições (posições, códigos, faixas, agrupamentos) estão em [`config/variaveis.yaml`](../config/variaveis.yaml), e os motivos, em [`DECISOES.md`](../DECISOES.md).
 

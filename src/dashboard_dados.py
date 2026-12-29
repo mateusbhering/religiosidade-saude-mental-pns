@@ -1,8 +1,7 @@
 """Camada de dados, filtros e gráficos interativos para o dashboard Streamlit.
 
 Lê SOMENTE as tabelas publicadas da camada ouro via `ler_sem_spark` (sem Spark/Java
-e sem acessar `ouro.base_analitica`, preservando integralmente as regras de sigilo
-de `src/sigilo.py`).
+e sem acessar `ouro.base_analitica`: nada aqui vai além do que `src/sigilo.py` liberou).
 """
 
 import os
@@ -26,7 +25,7 @@ from src.graficos import (
     _limpar_eixo,
     carregar_dados_ouro,
 )
-from src.resumo import com_ic, numero, probabilidade
+from src.resumo import com_ic, numero, p_com_sinal, probabilidade
 
 _CACHE_MPL = RAIZ / ".cache" / "matplotlib"
 _CACHE_MPL.mkdir(parents=True, exist_ok=True)
@@ -68,19 +67,30 @@ ROTULOS_PARTICIPACAO = {
     "total": "Total",
 }
 
-ROTULOS_PRECISAO = {
-    "boa": "Boa",
-    "cautela": "Cautela (CV > 15%)",
-    "imprecisa": "Imprecisa (< 30 casos ou CV > 30%)",
+# A média do PHQ-9 usa toda pessoa do grupo, e não só os casos: o mínimo é de pessoas.
+CRITERIO_IMPRECISA = {
+    "sintomas": "< 30 casos ou CV > 30%",
+    "phq9": "< 30 pessoas ou CV > 30%",
 }
 
+# Marcas do eixo da RP. Só aparecem as que cabem nos limites de cada gráfico.
+MARCAS_RP = (0.05, 0.1, 0.2, 0.3, 0.5, 0.7, 0.85, 1.0, 1.2, 1.5, 2.0, 3.0, 4.0, 6.0, 10.0, 20.0)
+
 ROTULOS_MEDIDAS = {
+    "prevalencia_pct": "Prevalência (%)",
     "diferenca_pp": "Diferença (p.p.)",
     "rp_bruta": "RP bruta",
     "rp_ajustada": "RP ajustada",
     "diferenca_media_bruta": "Diferença média bruta (pontos)",
     "diferenca_media_ajustada": "Diferença média ajustada (pontos)",
 }
+
+
+def ajuda_rp_ajustada(linha):
+    """n, p e q da medida ajustada, para o cartão de resumo."""
+    q = f" | {p_com_sinal(linha['q_valor'], 'q')}" if pd.notna(linha["q_valor"]) else ""
+    return (f"n no modelo ≈ {formatar_contagem_sigilo(linha['n_modelo'])} | "
+            f"{p_com_sinal(linha['p_valor'])}{q}")
 
 
 def carregar_tabelas_dashboard(config=None):
@@ -107,6 +117,81 @@ def formatar_populacao(valor):
     if pd.isna(valor):
         return "–"
     return f"{numero(float(valor) / 1_000_000, 2)} mi"
+
+
+def rotulo_precisao(nivel, desfecho):
+    """A classificação com o critério, que muda conforme o desfecho."""
+    return {
+        "boa": "Boa",
+        "cautela": "Cautela (CV > 15%)",
+        "imprecisa": f"Imprecisa ({CRITERIO_IMPRECISA[desfecho]})",
+    }.get(nivel, str(nivel))
+
+
+def alertas_precisao(df_prev, df_assoc, desfecho):
+    """{"sem_ic", "imprecisa", "cautela"}: as estimativas exibidas que pedem aviso.
+
+    A tabela de prevalência traz duas classificações: `precisao`, da prevalência, e
+    `phq9_precisao`, da pontuação média. Vale a do desfecho escolhido.
+    """
+    alertas = {"sem_ic": [], "imprecisa": set(), "cautela": set()}
+    if not df_prev.empty:
+        for _, r in df_prev[df_prev["motivo_sem_ic"].fillna("").str.strip() != ""].iterrows():
+            alertas["sem_ic"].append(
+                f"{int(r['ano'])} — {r['grupo']} ({r['participacao']}: {r['motivo_sem_ic']})")
+    coluna_prev = "precisao" if desfecho == "sintomas" else "phq9_precisao"
+    for df, coluna in ((df_prev, coluna_prev), (df_assoc, "precisao")):
+        for nivel in ("imprecisa", "cautela"):
+            if not df.empty:
+                alertas[nivel] |= {f"{int(r['ano'])} — {r['grupo']}"
+                                   for _, r in df[df[coluna] == nivel].iterrows()}
+    return {nome: sorted(itens) for nome, itens in alertas.items()}
+
+
+def filtrar_testes(dados, anos, amostra, desfecho):
+    """Testes conjuntos da amostra pedida. Vazio se não foram feitos: nunca troca a amostra."""
+    testes = dados["analise_testes"]
+    return testes[testes["ano"].isin(anos) & (testes["amostra"] == amostra)
+                  & (testes["desfecho"] == desfecho)].copy()
+
+
+def aviso_testes(testes, amostra):
+    """O que falta nos testes conjuntos desta amostra; None no resultado principal."""
+    if amostra == "principal":
+        return None
+    nome = ROTULOS_AMOSTRAS[amostra]
+    if (testes["amostra"] == amostra).any():
+        return (f"Para a amostra **{nome}**, só foi testada a interação com a idade, no "
+                "agrupamento principal. Os outros testes existem apenas para o resultado principal.")
+    return (f"**Não há testes conjuntos para a amostra {nome}.** Para vê-los, escolha "
+            "\"Resultado principal\" no filtro de amostra.")
+
+
+def filtrar_comparacoes(dados, amostra, desfecho):
+    """Famílias de testes dos subgrupos, com os dois anos juntos."""
+    comp = dados["analise_comparacoes"]
+    return comp[(comp["amostra"] == amostra) & (comp["desfecho"] == desfecho)
+                & (comp["nivel"] == "subgrupos")].copy()
+
+
+def texto_comparacoes(comparacoes):
+    """Explica o acaso esperado com o tamanho das famílias que estão na tabela exibida."""
+    partes = []
+    for testes, familia in comparacoes.groupby("testes", sort=False):
+        nomes = dict.fromkeys(
+            ROTULOS_AGRUPAMENTOS[a].split(":")[0] for a in familia["agrupamento"])
+        partes.append(f"em {testes} testes ({', '.join(nomes)}), cerca de "
+                      f"{numero(familia['esperados_ao_acaso'].iloc[0], 1)}")
+    return ("Cada linha é uma família de testes, com 2013 e 2019 juntos. Se não houvesse diferença "
+            f"alguma, alguns ficariam com p < 0,05 apenas por acaso: {'; '.join(partes)}. "
+            "As colunas q < 0,05 aplicam a correção de Benjamini-Hochberg.")
+
+
+def limites_rp(estimativas):
+    """Limites e marcas do eixo log da RP: todo IC cabe inteiro, sem cortar pontas."""
+    minimo = min(0.72, float(estimativas["ic_inf"].min()) * 0.88)
+    maximo = max(1.38, float(estimativas["ic_sup"].max()) * 1.12)
+    return minimo, maximo, [t for t in MARCAS_RP if minimo * 0.98 <= t <= maximo * 1.02]
 
 
 def diagnosticar_disponibilidade(dados, anos, amostra, agrupamento, variavel, desfecho):
@@ -240,14 +325,14 @@ def tabela_prevalencia_formatada(df, desfecho="sintomas"):
         sem_ic = pd.notna(r["motivo_sem_ic"]) and str(r["motivo_sem_ic"]).strip() != ""
         if desfecho == "sintomas":
             valor_ic = com_ic(r["prevalencia_pct"], r["ic_inf"], r["ic_sup"], 1)
-            if sem_ic:
-                valor_ic += " (sem IC)"
-            prec = ROTULOS_PRECISAO.get(r["precisao"], str(r["precisao"]))
+            prec = rotulo_precisao(r["precisao"], desfecho)
             nome_val = "Prevalência % (IC 95%)"
         else:
             valor_ic = com_ic(r["phq9_media"], r["phq9_ic_inf"], r["phq9_ic_sup"], 2)
-            prec = ROTULOS_PRECISAO.get(r["phq9_precisao"], str(r["phq9_precisao"]))
+            prec = rotulo_precisao(r["phq9_precisao"], desfecho)
             nome_val = "PHQ-9 médio (IC 95%)"
+        if sem_ic:
+            valor_ic += " (sem IC)"
 
         linhas.append({
             "Ano": int(r["ano"]),
@@ -290,7 +375,7 @@ def tabela_associacao_formatada(df):
             "q (BH)": probabilidade(r["q_valor"]) if pd.notna(r["q_valor"]) else "–",
             "n (arred. dezena)": formatar_contagem_sigilo(r["n"]),
             "n no modelo": formatar_contagem_sigilo(r["n_modelo"]),
-            "Precisão": ROTULOS_PRECISAO.get(r["precisao"], str(r["precisao"])),
+            "Precisão": rotulo_precisao(r["precisao"], r["desfecho"]),
         })
     return pd.DataFrame(linhas)
 
@@ -336,21 +421,14 @@ def grafico_interativo_associacao(df_assoc, anos, desfecho, variavel):
     axes = axes[0]
     y_pos = np.arange(len(chaves))[::-1]
 
-    # Limites honestos e simétricos em torno da referência (1,0 na escala log; 0 na diferença)
+    # Limites tirados dos dados: nenhum intervalo fica cortado.
     validos = sub[["estimativa", "ic_inf", "ic_sup"]].dropna()
     if validos.empty:
         plt.close(fig)
         return None
 
     if eh_rp:
-        vmin = max(0.15, float(validos["ic_inf"].min()) * 0.88)
-        vmax = min(4.5, float(validos["ic_sup"].max()) * 1.12)
-        vmin = min(vmin, 0.72)
-        vmax = max(vmax, 1.38)
-        candidatos = [0.2, 0.3, 0.5, 0.7, 0.85, 1.0, 1.2, 1.5, 2.0, 3.0, 4.0]
-        ticks = [t for t in candidatos if vmin * 0.98 <= t <= vmax * 1.02]
-        if 1.0 not in ticks:
-            ticks = sorted([*ticks, 1.0])
+        vmin, vmax, ticks = limites_rp(validos)
     else:
         lim = max(0.55, float(validos[["ic_inf", "ic_sup"]].abs().max().max()) * 1.15)
 

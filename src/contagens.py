@@ -1,6 +1,7 @@
 """Contagens por camada e ano, sem peso, salvo a população representada.
 
-Não cruza religião com sintomas depressivos.
+Não cruza religião com sintomas depressivos. As contagens que, comparadas com as outras
+tabelas, dariam as poucas pessoas sem cor ou raça saem à dezena (ver `publicar`).
 """
 
 import csv
@@ -8,13 +9,15 @@ import csv
 from pyspark.sql import functions as F
 
 from src import bronze, ouro, prata
+from src.sigilo import MINIMO, contagem_publicavel
 from src.tabelas import ErroPipeline, ler
 
 COLUNAS = ("camada", "ano", "medida", "valor")
+NA_ANALISE = "na análise: "
 
 
 def contar(spark, config, conteudo):
-    """Lê as tabelas gravadas e devolve linhas (camada, ano, medida, valor)."""
+    """Lê as tabelas gravadas e devolve linhas (camada, ano, medida, valor), já publicáveis."""
     registros = ler(spark, config, "bronze", bronze.TABELA)
     entrevistas = ler(spark, config, "prata", prata.TABELA)
     base = ler(spark, config, "ouro", ouro.BASE)
@@ -33,7 +36,28 @@ def contar(spark, config, conteudo):
             for camada, medidas in por_camada.items()
             for medida, valor in medidas.items()
         ]
-    return linhas
+    return publicar(linhas, conteudo)
+
+
+def publicar(linhas, conteudo):
+    """Na análise: faixas etárias e ausências à dezena, e nenhuma parte de 1 a 9 pessoas.
+
+    A faixa etária exata menos o `n_modelo` da análise seriam as poucas pessoas da faixa
+    sem cor ou raça ou sem renda.
+    """
+    faixas = tuple(conteudo["derivadas"]["faixas_etarias"])
+
+    def valor_publicavel(medida, valor):
+        if not medida.startswith(NA_ANALISE):
+            return valor
+        nome = medida.removeprefix(NA_ANALISE)
+        if nome in faixas or nome.startswith("sem "):
+            return contagem_publicavel(valor)
+        poucas = nome.startswith("quem respondeu") and 0 < valor < MINIMO
+        return None if poucas else valor
+
+    return [(camada, ano, medida, valor_publicavel(medida, valor))
+            for camada, ano, medida, valor in linhas]
 
 
 def _agregar(dados, medidas):
@@ -89,7 +113,7 @@ def _contar_ouro(base, conteudo):
         "sem PHQ-9": F.count_if(F.col("phq9_total").isNull()),
     }
     na_analise = _agregar(base.where("na_analise"), analise)
-    return amostra | {f"na análise: {nome}": valor for nome, valor in na_analise.items()}
+    return amostra | {f"{NA_ANALISE}{nome}": valor for nome, valor in na_analise.items()}
 
 
 def _conciliar(numero, por_camada):

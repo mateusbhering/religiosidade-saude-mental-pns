@@ -65,7 +65,7 @@ def main():
     try:
         conteudo = conferir_variaveis.carregar_variaveis(config["caminhos"]["variaveis"])
         for camada, ano, medida, valor in executar(spark, config, conteudo):
-            print(f"{camada:<7} {ano}  {medida}: {valor}")
+            print(f"{camada:<7} {ano}  {medida}: {'menos de 10' if valor is None else valor}")
         analise.executar(spark, config, processos=2)
     except (ErroPipeline, ErroEstimacao) as erro:
         print(f"ERRO: {erro}", file=sys.stderr)

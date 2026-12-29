@@ -83,7 +83,7 @@ A PNS pergunta em ordem diferente da original:
 ## Renda
 
 - `VDF003` é a renda domiciliar per capita em reais. É a renda do domicílio (`VDF002`) dividida pelo número de componentes (`VDC001`), arredondada para o real mais próximo (meio real sobe). A conta foi refeita para todos os moradores com renda, nos dois anos, sem nenhuma diferença. É mantida como variável original.
-- Pensionistas, empregados domésticos e parentes destes ficam fora da conta e sem valor: 11 entrevistas em 2013 e 22 em 2019.
+- Pensionistas, empregados domésticos e parentes destes ficam fora da conta e sem valor: cerca de 10 entrevistas de adultos em 2013 e 20 em 2019.
 - Os valores são correntes, de julho de cada ano, sem correção de inflação. Os rendimentos que não vêm do trabalho têm julho como mês de referência (manual de 2013, p. 104; questionário de 2019, p. 12).
 - Há 923 entrevistas com renda zero em 2013 e 1.192 em 2019. O dicionário de 2013 diz que a faixa começa em 1; os dados mostram zeros.
 - **Zero falso em 2013**: os 16.839 domicílios sem entrevista trazem `VDF002` = 0, com `VDF003` e `VDC001` vazios. Não é renda zero. Ler `VDF002` só onde `V0015` = 01.
@@ -94,13 +94,13 @@ A PNS pergunta em ordem diferente da original:
 | 2013 | R$ 678 | Banco Central, SGS, [série 1619](https://api.bcb.gov.br/dados/serie/bcdata.sgs.1619/dados?formato=json&dataInicial=01/07/2013&dataFinal=31/07/2013) |
 | 2019 | R$ 998 | Banco Central, SGS, [série 1619](https://api.bcb.gov.br/dados/serie/bcdata.sgs.1619/dados?formato=json&dataInicial=01/07/2019&dataFinal=31/07/2019) |
 
-A faixa calculada assim é igual a `VDF004` em todos os 279.210 moradores com renda em 2019, entre eles as 88.509 pessoas entrevistadas de 18 anos ou mais. A conferência exige essa igualdade. Partir de `VDF003`, que está arredondada, erraria a faixa de 423 dessas pessoas em 2019; em 2013, mudaria a de 196. Em 2013 não há faixa oficial para comparar: a conta é a mesma, com R$ 678.
+A faixa calculada assim é igual a `VDF004` em todos os 279.210 moradores com renda em 2019, entre eles as pessoas entrevistadas de 18 anos ou mais que têm renda. A conferência exige essa igualdade. Partir de `VDF003`, que está arredondada, erraria a faixa de 423 dessas pessoas em 2019; em 2013, mudaria a de 196. Em 2013 não há faixa oficial para comparar: a conta é a mesma, com R$ 678.
 
 ## Outras variáveis
 
 - **Escolaridade**: `VDD004A` existe nos dois anos, com as mesmas sete categorias, padronizada para o ensino fundamental de nove anos. `VDD004`, no sistema de oito anos, só existe em 2013 e não é usada.
 - **Sexo**: mesmos códigos; o rótulo mudou de "Masculino/Feminino" para "Homem/Mulher".
-- **Cor ou raça**: mesmas categorias. "Ignorado" (9) aparece em 3 entrevistas em 2013 e 10 em 2019, das quais 9 de pessoas com 18 anos ou mais.
+- **Cor ou raça**: mesmas categorias. "Ignorado" (9) aparece em menos de 10 entrevistas de pessoas com 18 anos ou mais em cada ano.
 - **Região**: não existe pronta. Vem da UF, com a divisão da tabela 3 do Plano Amostral (p. 8).
 - **Escolaridade em branco**: só em menores de 5 anos, como diz o dicionário.
 

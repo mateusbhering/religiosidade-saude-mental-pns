@@ -4,8 +4,8 @@ Uso local (sem abrir navegador):
     .venv/bin/streamlit run app.py --server.headless true --browser.gatherUsageStats false
 
 Lê SOMENTE as tabelas publicadas da camada ouro via `ler_sem_spark` (sem Spark/Java).
-Nenhuma estimativa é recalculada a partir de microdados, preservando integralmente as
-regras de sigilo definidas em `src/sigilo.py`.
+Nenhuma estimativa é recalculada a partir de microdados: o painel não mostra nada além do
+que a precaução de `src/sigilo.py` liberou.
 """
 
 import matplotlib.pyplot as plt
@@ -13,21 +13,29 @@ import pandas as pd
 import streamlit as st
 
 from src.dashboard_dados import (
+    CRITERIO_IMPRECISA,
     FONTE_PADRAO,
     ROTULOS_AGRUPAMENTOS,
     ROTULOS_AMOSTRAS,
     ROTULOS_DESFECHOS,
+    ROTULOS_MEDIDAS,
     ROTULOS_VARIAVEIS,
+    ajuda_rp_ajustada,
+    alertas_precisao,
+    aviso_testes,
     carregar_tabelas_dashboard,
     diagnosticar_disponibilidade,
     filtrar_associacao,
+    filtrar_comparacoes,
     filtrar_prevalencia,
+    filtrar_testes,
     formatar_contagem_sigilo,
     grafico_interativo_associacao,
     grafico_interativo_prevalencia,
     listar_grupos,
     tabela_associacao_formatada,
     tabela_prevalencia_formatada,
+    texto_comparacoes,
 )
 from src.resumo import com_ic, numero, probabilidade
 
@@ -56,41 +64,23 @@ def _bloco_avisos_metodologicos():
     )
 
 
-def _exibir_alertas_precisao(df_prev, df_assoc):
-    sem_ic = pd.DataFrame()
-    if not df_prev.empty and "motivo_sem_ic" in df_prev.columns:
-        sem_ic = df_prev[
-            df_prev["motivo_sem_ic"].notna() & (df_prev["motivo_sem_ic"].astype(str).str.strip() != "")
-        ]
-    if not sem_ic.empty:
-        itens = ", ".join(
-            f"{int(r['ano'])} — {r['grupo']} ({r['participacao']}: {r['motivo_sem_ic']})"
-            for _, r in sem_ic.iterrows()
-        )
+def _exibir_alertas_precisao(df_prev, df_assoc, desfecho):
+    alertas = alertas_precisao(df_prev, df_assoc, desfecho)
+    if alertas["sem_ic"]:
         st.error(
-            "**Estimativa sem intervalo de confiança (não deve ser usada):** " + itens + "."
+            "**Estimativa sem intervalo de confiança (não deve ser usada):** "
+            + ", ".join(alertas["sem_ic"]) + "."
         )
-
-    imprecisas = set()
-    cautela = set()
-    for df in (df_prev, df_assoc):
-        if df.empty or "precisao" not in df.columns:
-            continue
-        for _, r in df[df["precisao"] == "imprecisa"].iterrows():
-            imprecisas.add(f"{int(r['ano'])} — {r['grupo']}")
-        for _, r in df[df["precisao"] == "cautela"].iterrows():
-            cautela.add(f"{int(r['ano'])} — {r['grupo']}")
-
-    if imprecisas:
+    if alertas["imprecisa"]:
         st.warning(
-            "**Estimativas marcadas como imprecisas** (< 30 casos na amostra ou CV > 30%): "
-            + ", ".join(sorted(imprecisas))
+            f"**Estimativas marcadas como imprecisas** ({CRITERIO_IMPRECISA[desfecho]}): "
+            + ", ".join(alertas["imprecisa"])
             + ". Interprete com máxima reserva."
         )
-    if cautela:
+    if alertas["cautela"]:
         st.warning(
             "**Estimativas com aviso de cautela** (CV > 15%): "
-            + ", ".join(sorted(cautela))
+            + ", ".join(alertas["cautela"])
             + "."
         )
 
@@ -134,11 +124,7 @@ def _renderizar_kpis(df_assoc, anos, desfecho):
                 if pd.isna(r["estimativa"])
                 else com_ic(r["estimativa"], r["ic_inf"], r["ic_sup"], 2)
             )
-            q_txt = f" | q = {probabilidade(r['q_valor'])}" if pd.notna(r["q_valor"]) else ""
-            ajuda_a = (
-                f"n no modelo ≈ {formatar_contagem_sigilo(r['n_modelo'])} | "
-                f"p = {probabilidade(r['p_valor'])}{q_txt}"
-            )
+            ajuda_a = ajuda_rp_ajustada(r)
 
         with cols[idx]:
             st.metric(f"PNS {ano} — {rot_bruta}", val_b, help=ajuda_b)
@@ -155,7 +141,7 @@ def main():
     st.title("Participação religiosa coletiva e sintomas depressivos no Brasil")
     st.caption(
         "Pesquisa Nacional de Saúde (PNS 2013 e 2019) — adultos de 18 anos ou mais, "
-        "com desenho amostral complexo e proteção de sigilo (`ouro.analise_*`)."
+        "com desenho amostral complexo (`ouro.analise_*`)."
     )
     _bloco_avisos_metodologicos()
 
@@ -221,8 +207,13 @@ def main():
     st.sidebar.divider()
     st.sidebar.caption(
         "Leitura exclusiva da camada **ouro** (Delta Lake via `deltalake`, sem Spark). "
-        "Contagens arredondadas à dezena; valores de 1 a 9 e variáveis que isolariam "
-        "menos de 10 pessoas ficam suprimidos conforme `src/sigilo.py`."
+        "Por precaução, as contagens saem à dezena, e ficam de fora valores de 1 a 9 e variáveis "
+        "cuja diferença direta para outra tabela isolaria menos de 10 pessoas. É uma proteção "
+        "parcial, explicada em `docs/analise.md`."
+    )
+    st.sidebar.caption(
+        "**Onde cada filtro vale.** Primeira aba: todos. Segunda aba: ano (só nos testes "
+        "conjuntos), desfecho e amostra. Terceira aba: nenhum."
     )
 
     aba_explorar, aba_testes, aba_sens_lit = st.tabs([
@@ -248,7 +239,7 @@ def main():
             dados, anos, amostra, agrupamento, variavel, desfecho, grupo_selecionado
         )
 
-        _exibir_alertas_precisao(df_prev, df_assoc)
+        _exibir_alertas_precisao(df_prev, df_assoc, desfecho)
         _renderizar_kpis(df_assoc, anos, desfecho)
 
         st.subheader("Associação (bruta e ajustada, IC 95%)")
@@ -291,15 +282,15 @@ def main():
             "entre eles. O teste conjunto avalia se a associação varia entre as categorias da variável. "
             "Idade é o teste principal; as demais variáveis são exploratórias (com correção q de Benjamini-Hochberg)."
         )
-        testes = dados["analise_testes"]
-        t_filt = testes[
-            testes["ano"].isin(anos)
-            & (testes["amostra"] == (amostra if amostra in testes["amostra"].unique() else "principal"))
-            & (testes["desfecho"] == desfecho)
-        ].copy()
-        if t_filt.empty:
-            st.info("Sem testes conjuntos para os filtros selecionados.")
-        else:
+        st.caption(
+            "Filtros que valem aqui: ano, desfecho e amostra. Variável, categoria e agrupamento não "
+            "mudam esta aba: a tabela traz todos."
+        )
+        aviso = aviso_testes(dados["analise_testes"], amostra)
+        if aviso:
+            st.info(aviso)
+        t_filt = filtrar_testes(dados, anos, amostra, desfecho)
+        if not t_filt.empty:
             t_exibir = pd.DataFrame({
                 "Ano": t_filt["ano"].astype(int),
                 "Agrupamento": t_filt["agrupamento"].map(
@@ -316,23 +307,17 @@ def main():
             st.dataframe(t_exibir, width="stretch", hide_index=True)
 
         st.subheader("Comparações múltiplas por família de testes")
-        st.caption(
-            "Com 54 testes nos subgrupos (27 em cada ano), cerca de 2,7 ficariam com p < 0,05 "
-            "apenas por acaso se não houvesse diferença alguma. A coluna q < 0,05 aplica a correção "
-            "de Benjamini-Hochberg."
-        )
-        comp = dados["analise_comparacoes"]
-        c_filt = comp[
-            (comp["amostra"] == (amostra if amostra in comp["amostra"].unique() else "principal"))
-            & (comp["desfecho"] == desfecho)
-            & (comp["nivel"] == "subgrupos")
-        ].copy()
-        if not c_filt.empty:
+        c_filt = filtrar_comparacoes(dados, amostra, desfecho)
+        if c_filt.empty:
+            st.info("Não há contagem de comparações para esta amostra e este desfecho.")
+        else:
+            st.caption(texto_comparacoes(c_filt))
+            st.caption("Filtros que valem aqui: desfecho e amostra. O ano não muda esta tabela.")
             c_exibir = pd.DataFrame({
                 "Agrupamento": c_filt["agrupamento"].map(
                     lambda a: ROTULOS_AGRUPAMENTOS.get(a, a)
                 ),
-                "Medida": c_filt["medida"],
+                "Medida": c_filt["medida"].map(lambda m: ROTULOS_MEDIDAS.get(m, m)),
                 "Testes": c_filt["testes"].astype(int),
                 "Esperados ao acaso (5%)": c_filt["esperados_ao_acaso"].map(lambda x: numero(x, 1)),
                 "p < 0,05 (menos sint.)": c_filt["p_menor_005_a_menos"].astype(int),
@@ -346,10 +331,11 @@ def main():
 
     # ---- Aba 3: Sensibilidade e literatura ----
     with aba_sens_lit:
+        st.caption("Os filtros da barra lateral não mudam esta aba.")
         st.subheader("Síntese das análises de sensibilidade")
         st.caption(
             "A repetição sem a entrevista de maior peso difere da amostra principal em apenas uma "
-            "pessoa por ano; por sigilo (`src/sigilo.py`), ela aparece somente nesta síntese agregada."
+            "pessoa por ano; por precaução (`src/sigilo.py`), ela aparece somente nesta síntese agregada."
         )
         sens = dados["analise_sensibilidade"].copy()
         rot_sens = {
@@ -367,28 +353,33 @@ def main():
         st.dataframe(s_exibir, width="stretch", hide_index=True)
 
         st.subheader("Comparação com a literatura publicada na PNS")
-        st.caption(
-            "Usando o corte que reproduz a distribuição publicada (pelo menos 2 a 3 vezes por mês). "
-            "Das 25 estimativas com o filtro de cada artigo, 24 são iguais após arredondamento. "
-            "A única diferença é a RP ajustada dos idosos (1,47 vs. 1,20), porque o artigo ajusta "
-            "também por saúde percebida, doenças, fumo, exercício e apoio social."
-        )
         lit = dados["analise_literatura"].copy()
+        do_artigo = lit[lit["filtro_do_artigo"].astype(bool)]
+        st.caption(
+            "O corte (pelo menos 2 a 3 vezes por mês) foi **inferido pelo projeto**, porque reproduz a "
+            "distribuição da participação publicada; os artigos não o informam. "
+            f"Das {len(do_artigo)} estimativas pontuais com o filtro de cada artigo, "
+            f"{int(do_artigo['valor_igual'].sum())} são iguais após arredondamento, e em "
+            f"{int(do_artigo['ic_igual'].sum())} o IC também é idêntico. "
+            "A diferença está na RP ajustada dos idosos (1,47 vs. 1,20): o artigo ajusta também por "
+            "saúde percebida, doenças, fumo, exercício e apoio social, o que pode responder por "
+            "grande parte dela."
+        )
         so_filtro = st.checkbox(
             "Mostrar apenas o filtro que reproduz o n de cada artigo",
             value=True,
             key="lit_so_filtro",
         )
         if so_filtro:
-            lit = lit[lit["filtro_do_artigo"].astype(bool)]
+            lit = do_artigo
         l_exibir = pd.DataFrame({
             "Estudo": lit["estudo"].map(lambda e: "Idosos (60+)" if e == "idosos" else "Jovens (18–24)"),
             "Ano": lit["ano"].astype(int),
-            "Medida": lit["medida"],
+            "Medida": lit["medida"].map(lambda m: ROTULOS_MEDIDAS.get(m, m)),
             "Sexo": lit["sexo"],
-            "Participação": lit["participacao"],
+            "Participação (corte inferido)": lit["participacao"],
             "Quem respondeu": lit["quem_respondeu"],
-            "n projeto": lit["n_projeto"].map(lambda x: numero(x, 0) if pd.notna(x) else "–"),
+            "n do grupo (antes do ajuste)": lit["n_projeto"].map(lambda x: numero(x, 0) if pd.notna(x) else "–"),
             "Publicado (IC 95%)": lit.apply(
                 lambda r: com_ic(
                     r["publicado"], r["publicado_ic_inf"], r["publicado_ic_sup"],
@@ -404,6 +395,7 @@ def main():
                 axis=1,
             ),
             "Valor igual?": lit["valor_igual"].map(lambda v: "sim" if v else "não"),
+            "IC igual?": lit["ic_igual"].map(lambda v: "sim" if v else "não"),
         })
         st.dataframe(l_exibir, width="stretch", hide_index=True)
 

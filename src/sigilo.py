@@ -1,19 +1,25 @@
-"""O que pode ser publicado: nenhuma tabela pode revelar uma pessoa ou poucas pessoas.
+"""Precaução de sigilo: o que sai das tabelas publicadas antes de gravar.
 
-O risco não está só em um grupo pequeno. Duas tabelas de grupos grandes, uma com e outra
-sem certas pessoas, revelam essas pessoas pela subtração. As regras:
+Os microdados do IBGE são públicos e sem nomes: quem quiser chegar a uma entrevista pode
+ler o arquivo original. Esta regra é uma precaução parcial, para que as tabelas do projeto
+não sejam o atalho mais fácil. Não é uma garantia de sigilo.
 
-1. Toda parte publicada tem pelo menos MINIMO pessoas, e a diferença entre duas partes
-   publicadas, uma dentro da outra, também (ou é zero). Se uma categoria não cumpre, a
-   variável inteira sai daquela repetição: com o total e as outras, daria para recuperá-la.
+O que ela faz:
+
+1. Nas tabelas da análise, toda parte publicada tem pelo menos MINIMO pessoas, e a
+   diferença entre duas partes publicadas, uma dentro da outra, também (ou é zero). Se uma
+   categoria não cumpre, a variável inteira sai daquela repetição: com o total e as
+   outras, daria para recuperá-la.
 2. A repetição sem a entrevista de maior peso difere da principal em uma pessoa por ano. Só
    sai a síntese (analise_sensibilidade), que junta os dois anos e vários grupos.
 3. Contagens saem arredondadas à dezena, a população a 10 mil e as estimativas com as
-   casas em que são lidas. Isso cobre o que a supressão não alcança: o total menos a soma
-   das categorias de cor ou raça (ou de renda) são as poucas pessoas sem a informação.
+   casas em que são lidas. Isso dificulta contas como o total menos a soma das categorias
+   de cor ou raça, que daria as poucas pessoas sem a informação. `contagem_publicavel` faz
+   o mesmo em contagens.csv e investigacao_idosos.csv.
 
-Os microdados do IBGE são públicos e sem nomes. A regra é um cuidado a mais: os
-resultados do projeto não devem servir de atalho para chegar a uma entrevista.
+O que ela não cobre: contas com três ou mais números. As margens do arredondamento,
+combinadas entre si ou com os n exatos dos artigos, ainda podem limitar um grupo a menos
+de 10 pessoas. Há um caso conhecido em docs/analise.md, na seção Sigilo.
 """
 
 import numpy as np
@@ -62,7 +68,7 @@ _SIGNIFICATIVOS = {
 
 
 def publicar(tabelas, base, plano):
-    """As tabelas exatas viram as publicáveis. Para se alguma ainda revelar poucas pessoas."""
+    """As tabelas exatas viram as publicáveis. Para se algum par de partes não cumprir a regra."""
     publicas = {
         nome: _arredondar(nome, tabela) for nome, tabela in _suprimir(tabelas).items()}
     problemas = conferir(publicas, base, plano)
@@ -133,6 +139,11 @@ def _pequena(n, casos):
 # Arredondamento -------------------------------------------------------------------
 
 
+def contagem_publicavel(valor):
+    """À dezena; de 1 a 9, None: arredondar para zero diria que não há ninguém."""
+    return None if 0 < valor < MINIMO else DEZENA * round(int(valor) / DEZENA)
+
+
 def _arredondar(nome, tabela):
     tabela = tabela.copy()
     for coluna in _CONTAGENS.get(nome, ()):
@@ -157,10 +168,11 @@ def _arredondar(nome, tabela):
 
 
 def conferir(publicas, base, plano):
-    """Refaz, a partir das pessoas, cada parte publicada e procura as que revelam alguém.
+    """Refaz, a partir das pessoas, cada parte publicada e procura as que não cumprem a regra.
 
-    Compara todos os pares de partes do mesmo ano, de qualquer tabela, e não só os que a
-    supressão conhece. Devolve a lista de problemas, vazia se estiver tudo certo.
+    Compara todos os pares de partes do mesmo ano, das tabelas da análise, e não só os que a
+    supressão conhece. Não procura combinações de três ou mais partes. Devolve a lista de
+    problemas, vazia se nenhum par falhar.
     """
     problemas = _conferir_arredondamento(publicas)
     for nome, tabela in publicas.items():

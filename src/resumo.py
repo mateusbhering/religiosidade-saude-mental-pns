@@ -85,6 +85,12 @@ def probabilidade(p):
     return "< 0,001" if p < 0.001 else numero(p, 3)
 
 
+def p_com_sinal(p, nome="p"):
+    """"p = 0,049" ou "p < 0,001", sem juntar os dois sinais."""
+    texto = probabilidade(p)
+    return f"{nome} {texto}" if texto.startswith("<") else f"{nome} = {texto}"
+
+
 def _tabela(cabecalho, linhas):
     linhas = [cabecalho, ["---"] * len(cabecalho), *linhas]
     return "\n".join("| " + " | ".join(map(str, linha)) + " |" for linha in linhas) + "\n"
@@ -126,7 +132,7 @@ Gerado por `python -m src.analise`. Não edite: os textos do projeto citam estes
 - **Frequente:** foi a atividades religiosas coletivas pelo menos uma vez por semana nos últimos 12 meses. **Infrequente:** todas as outras respostas, inclusive nenhuma vez.
 - **Razão de prevalência (RP):** frequente dividido por infrequente. Abaixo de 1, menos sintomas entre os frequentes; acima de 1, mais. A ajustada leva em conta idade, sexo, renda, escolaridade, cor ou raça e região.
 - **Limites:** é um retrato de um momento. Mostra associação, não causa: quem está com sintomas pode deixar de frequentar. A PNS não informa a religião da pessoa.
-- **Sigilo:** as contagens estão arredondadas à dezena, e partes que isolariam menos de 10 pessoas não aparecem. A regra está em `docs/analise.md`. Os n exatos por ano e faixa etária estão em `contagens.csv`.
+- **Sigilo:** as contagens estão arredondadas à dezena, e partes que isolariam menos de 10 pessoas não aparecem. É uma precaução parcial, não uma garantia: o que ela cobre e o que não cobre está em `docs/analise.md`. Os n exatos por ano estão em `contagens.csv`.
 """
 
 
@@ -369,11 +375,15 @@ def _literatura(literatura):
         ])
     iguais = int(literatura["valor_igual"].sum())
     return (
-        "Com o corte que reproduz os artigos (pelo menos 2 a 3 vezes por mês). A RP desta tabela é "
-        "infrequente dividido por frequente, como no artigo dos idosos.\n\n"
-        + _tabela(["Estudo", "Medida", "Sexo", "Participação", "n do projeto", "Publicado",
+        "O corte, pelo menos 2 a 3 vezes por mês, foi inferido pelo projeto: os artigos não "
+        "informam quais respostas entram em cada grupo, e este reproduz a distribuição que eles "
+        "publicaram. \"Infrequente\" é quem fica abaixo do corte. A RP desta tabela é infrequente "
+        "dividido por frequente, como no artigo dos idosos. O n é o do grupo, antes do ajuste: a RP "
+        "ajustada usa algumas pessoas a menos.\n\n"
+        + _tabela(["Estudo", "Medida", "Sexo", "Participação", "n do grupo", "Publicado",
                    "Projeto", "IC simétrico do projeto", "Valor igual?"], linhas)
-        + f"\nValores iguais, depois de arredondar: {iguais} de {len(literatura)}. "
+        + f"\nEstimativas pontuais iguais, depois de arredondar: {iguais} de {len(literatura)}. O "
+        f"intervalo de confiança também é idêntico em {int(literatura['ic_igual'].sum())}. "
         "O motivo da diferença está em `docs/analise.md`.\n"
         + _outro_filtro(literatura, outro))
 

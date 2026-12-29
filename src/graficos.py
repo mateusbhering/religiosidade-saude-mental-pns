@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 
 from src.config import RAIZ, carregar_config
-from src.resumo import numero, probabilidade
+from src.resumo import com_ic, numero, p_com_sinal
 from src.tabelas import ler_sem_spark
 
 # Configura o Matplotlib antes de importar pyplot: sem janela e cache dentro do projeto.
@@ -214,7 +214,9 @@ def _desenhar_ponto_ic(
     )
 
 
-def _teste_interacao_texto(testes, ano, variavel="faixa_etaria", agrupamento="principal"):
+def _teste_interacao_texto(testes, ano, modelo, escala, variavel="faixa_etaria",
+                           agrupamento="principal"):
+    """O p da interação na mesma medida que o gráfico mostra: quem chama escolhe qual."""
     linha = _buscar_linha(
         testes,
         ano=ano,
@@ -223,13 +225,10 @@ def _teste_interacao_texto(testes, ano, variavel="faixa_etaria", agrupamento="pr
         desfecho="sintomas",
         tipo="interacao",
         variavel=variavel,
-        modelo="ajustado",
-        escala="razao",
+        modelo=modelo,
+        escala=escala,
     )
-    if linha is None:
-        return ""
-    p_txt = probabilidade(linha["p_valor"])
-    return f"p {p_txt}" if p_txt.startswith("<") else f"p = {p_txt}"
+    return "" if linha is None else p_com_sinal(linha["p_valor"])
 
 
 # ---------------------------------------------------------------------------
@@ -297,8 +296,8 @@ def grafico_01_panorama_principal(dados, destino):
     for idx, (ax, ano) in enumerate(zip(axes, anos)):
         _limpar_eixo(ax, grade_eixo="x")
         _configurar_eixo_log_rp(ax, 0.52, 2.05, [0.55, 0.7, 0.85, 1.0, 1.25, 1.5, 1.9])
-        p_int = _teste_interacao_texto(testes, ano)
-        ax.set_title(f"PNS {ano}  (interação com idade: {p_int})", pad=22, fontsize=10.8)
+        p_int = _teste_interacao_texto(testes, ano, "ajustado", "razao")
+        ax.set_title(f"PNS {ano}  (RP ajustada × idade: {p_int})", pad=22, fontsize=10.8)
 
         # Cabeçalho da coluna numérica à direita do painel
         ax.text(
@@ -449,7 +448,7 @@ def grafico_01_panorama_principal(dados, destino):
         0.02,
         0.926,
         "Razão de prevalência (frequente ≥ 1x/sem. vs. infrequente) com IC 95%. "
-        "Associação nula na maioria dos grupos, menor prevalência em 60+ e resultados contrários na bruta (Norte 2013; até ¼ SM 2019).",
+        "Na maioria, sem evidência estatística de diferença; menor prevalência em 60+; mais sintomas na bruta em Norte 2013 e até ¼ SM 2019.",
         ha="left",
         fontsize=8.6,
         color=COR_SUBTEXTO,
@@ -457,9 +456,10 @@ def grafico_01_panorama_principal(dados, destino):
 
     _adicionar_rodape(
         fig,
-        "* q < 0,05 na RP ajustada (Benjamini-Hochberg, 54 subgrupos). "
+        "* q < 0,05 na RP ajustada (Benjamini-Hochberg, 54 testes). "
         "Critério dos outros grupos: todos os subgrupos fora de idade com q < 0,05 na RP bruta ou ajustada.\n"
-        "Dados transversais: indica associação, não causalidade. A PNS não informa a religião; 2013 e 2019 são analisados separadamente.",
+        "No título, p do teste conjunto de que a RP ajustada é igual nas quatro faixas etárias. "
+        "Dados transversais: associação, não causalidade. A PNS não informa a religião; anos analisados em separado.",
         y=0.010,
     )
 
@@ -501,8 +501,8 @@ def grafico_02_prevalencia_por_idade(dados, destino):
 
     for ax, ano in zip(axes, [2013, 2019]):
         _limpar_eixo(ax, grade_eixo="y")
-        p_int = _teste_interacao_texto(testes, ano)
-        ax.set_title(f"PNS {ano}  (interação com idade: {p_int})", pad=10, fontsize=10.8)
+        p_int = _teste_interacao_texto(testes, ano, "bruto", "diferenca")
+        ax.set_title(f"PNS {ano}  (diferença bruta × idade: {p_int})", pad=10, fontsize=10.8)
 
         for offset, part, cor, rotulo in [
             (-largura / 2, "frequente", COR_AZUL, "Frequente (≥ 1x/semana)"),
@@ -577,18 +577,22 @@ def grafico_02_prevalencia_por_idade(dados, destino):
         fontsize=12.8,
         fontweight="bold",
     )
+    idosos = _buscar_linha(
+        dados["analise_associacao"], ano=2019, amostra="principal", agrupamento="principal",
+        variavel="faixa_etaria", grupo="60 anos ou mais", medida="diferenca_pp")
     fig.text(
         0.02,
         0.918,
-        "Prevalência ponderada (%) com IC 95% e eixo iniciado em zero. "
-        "As diferenças absolutas são moderadas; em 2019, idosos frequentes têm 9,4% contra 11,6% dos infrequentes (−2,2 p.p.).",
+        "Prevalência ponderada (%) com IC 95% e eixo iniciado em zero. Nos idosos, em 2019, a diferença é de "
+        f"{com_ic(idosos['estimativa'], idosos['ic_inf'], idosos['ic_sup'], 1)} p.p.; "
+        f"com a correção por comparações múltiplas, {p_com_sinal(idosos['q_valor'], 'q')}.",
         ha="left",
         fontsize=8.8,
         color=COR_SUBTEXTO,
     )
     _adicionar_rodape(
         fig,
-        "Estimativas brutas ponderadas pelo desenho amostral complexo (adultos ≥ 18 anos). "
+        "Estimativas brutas ponderadas (adultos ≥ 18 anos). No título, p do teste conjunto de que a diferença bruta, em p.p., é igual nas quatro faixas.\n"
         "PHQ-9 ≥ 10 é rastreio, não diagnóstico. 2013 e 2019 têm redação ligeiramente diferente e não medem tendência.",
         y=0.015,
     )
@@ -794,7 +798,7 @@ def grafico_03_subgrupos_rp(dados, destino):
     fig.text(
         0.02,
         0.958,
-        f"Na família principal ({n_testes} testes de RP ajustada nos dois anos), a maioria inclui RP = 1; "
+        f"Na família principal ({n_testes} testes de RP ajustada nos dois anos), na maioria não há evidência estatística de diferença; "
         f"apenas {n_q_menos + n_q_mais} resistem à correção por comparações múltiplas (q < 0,05: {n_q_menos} a menos, {n_q_mais} a mais).",
         ha="left",
         fontsize=8.8,
@@ -949,12 +953,10 @@ def grafico_04_seis_frequencias(dados, destino):
             escala="razao",
         )
         if t_aj is not None:
-            p_txt = probabilidade(t_aj["p_valor"])
-            p_str = f"p {p_txt}" if p_txt.startswith("<") else f"p = {p_txt}"
             ax_bot.text(
                 0.02,
                 0.95,
-                f"Teste conjunto (RP ajustada): {p_str}",
+                f"Teste conjunto (RP ajustada): {p_com_sinal(t_aj['p_valor'])}",
                 transform=ax_bot.transAxes,
                 ha="left",
                 va="top",
@@ -1256,15 +1258,15 @@ def grafico_06_comparacao_literatura(dados, destino):
         ("secao", "Jovens 18–24, 2013 (Oliveira et al., 2024)"),
         ("item", "jovens", 2013, "total", "Todos os jovens"),
         ("item", "jovens", 2013, "frequente", "Participa (≥ 2–3x/mês)"),
-        ("item", "jovens", 2013, "infrequente", "Não participa"),
+        ("item", "jovens", 2013, "infrequente", "Abaixo do corte"),
         ("secao", "Jovens 18–24, 2019 (Oliveira et al., 2024)"),
         ("item", "jovens", 2019, "total", "Todos os jovens"),
         ("item", "jovens", 2019, "frequente", "Participa (≥ 2–3x/mês)"),
-        ("item", "jovens", 2019, "infrequente", "Não participa"),
+        ("item", "jovens", 2019, "infrequente", "Abaixo do corte"),
         ("secao", "Idosos 60+, 2019 (PMC11805524)"),
         ("item", "idosos", 2019, "total", "Todos os idosos"),
         ("item", "idosos", 2019, "frequente", "Frequente (≥ 2–3x/mês)"),
-        ("item", "idosos", 2019, "infrequente", "Infrequente"),
+        ("item", "idosos", 2019, "infrequente", "Abaixo do corte"),
     ]
 
     lit_prev = lit[(lit["medida"] == "prevalencia_pct") & (lit["sexo"] == "Todos")]
@@ -1419,7 +1421,7 @@ def grafico_06_comparacao_literatura(dados, destino):
 
     handles = [
         Line2D([0], [0], color=COR_AZUL, marker="o", markersize=6.2, linewidth=1.8,
-               label="Projeto (corte ≥ 2 a 3x/mês, IC 95% logito/log)"),
+               label="Projeto (corte inferido: ≥ 2 a 3x/mês, IC 95% logito/log)"),
         Line2D([0], [0], color=COR_LARANJA, marker="D", markerfacecolor="#FFFFFF",
                markeredgewidth=1.4, markersize=5.4, linewidth=1.6,
                label="Publicado nos artigos (IC 95% original)"),
@@ -1434,9 +1436,10 @@ def grafico_06_comparacao_literatura(dados, destino):
     )
 
     iguais = int(lit["valor_igual"].sum())
+    ics_iguais = int(lit["ic_igual"].sum())
     total_lit = len(lit)
     fig.suptitle(
-        f"Comparação com a literatura publicada na PNS: {iguais} de {total_lit} estimativas reproduzidas",
+        f"Comparação com a literatura publicada na PNS: {iguais} de {total_lit} estimativas pontuais iguais",
         x=0.02,
         y=0.97,
         ha="left",
@@ -1446,14 +1449,15 @@ def grafico_06_comparacao_literatura(dados, destino):
     fig.text(
         0.02,
         0.918,
-        "Todas as prevalências (inclusive por sexo) e a RP bruta dos idosos coincidem após arredondamento. "
-        "A única diferença é a RP ajustada dos idosos, em grande parte pelas variáveis de saúde do artigo.",
+        "Prevalências (inclusive por sexo) e RP bruta dos idosos têm o mesmo valor pontual após arredondar; "
+        f"o IC é idêntico em {ics_iguais}. A RP ajustada dos idosos difere: o artigo ajusta também por saúde.",
         ha="left",
         fontsize=8.7,
         color=COR_SUBTEXTO,
     )
     _adicionar_rodape(
         fig,
+        "O corte foi inferido pelo projeto a partir da distribuição da participação publicada: os artigos não o informam.\n"
         "No painel B, a razão está invertida (infrequente / frequente) para acompanhar o artigo PMC11805524. "
         "Em jovens, os n publicados usam todas as respostas em 2013 e só a própria pessoa em 2019.",
         y=0.014,
