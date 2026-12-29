@@ -1,0 +1,147 @@
+{
+  "arquivos": [
+    {
+      "arquivo": "2013/Chaves_PNS_2013.pdf",
+      "ano": 2013,
+      "tipo": "chaves dos registros",
+      "url": "https://ftp.ibge.gov.br/PNS/2013/Microdados/Documentacao/Chaves_PNS_2013.pdf",
+      "baixado_em": "2026-12-29T13:50:47Z",
+      "modificado_no_servidor": "2020-08-25T18:43:47Z",
+      "tamanho_bytes": 113997,
+      "tamanho_conferido_com_servidor": true,
+      "sha256": "9070df13454591c5cee1525b5c5b4ae2ee848cb1982c9ec62fad72ccffca88bb"
+    },
+    {
+      "arquivo": "2013/Dicionario_e_input_20200930.zip",
+      "ano": 2013,
+      "tipo": "dicionário e arquivos de leitura",
+      "url": "https://ftp.ibge.gov.br/PNS/2013/Microdados/Documentacao/Dicionario_e_input_20200930.zip",
+      "baixado_em": "2026-12-29T13:50:47Z",
+      "modificado_no_servidor": "2020-09-30T16:11:25Z",
+      "tamanho_bytes": 139560,
+      "tamanho_conferido_com_servidor": true,
+      "sha256": "df8c7df2223c3335076000016ef59e486d3a3a40914c5d3e6257a2b1d77b6624"
+    },
+    {
+      "arquivo": "2013/PNS_2013.zip",
+      "ano": 2013,
+      "tipo": "microdados",
+      "url": "https://ftp.ibge.gov.br/PNS/2013/Microdados/Dados/PNS_2013.zip",
+      "baixado_em": "2026-12-29T13:50:46Z",
+      "modificado_no_servidor": "2020-08-25T18:43:47Z",
+      "tamanho_bytes": 20519716,
+      "tamanho_conferido_com_servidor": true,
+      "sha256": "623137c58238293f065a51dc96c490656ce8fcbcfaa777abacc5aa5b94cfb913"
+    },
+    {
+      "arquivo": "2013/Plano_Amostral_PNS_2013.pdf",
+      "ano": 2013,
+      "tipo": "plano amostral",
+      "url": "https://ftp.ibge.gov.br/PNS/2013/Microdados/Documentacao/Plano_Amostral_PNS_2013.pdf",
+      "baixado_em": "2026-12-29T13:50:47Z",
+      "modificado_no_servidor": "2020-08-25T18:43:48Z",
+      "tamanho_bytes": 199249,
+      "tamanho_conferido_com_servidor": true,
+      "sha256": "3c0cec0015d7031c005b374560f328f2fe1899cda7af621764abb36a5a903b13"
+    },
+    {
+      "arquivo": "2013/Questionario_PNS_2013.pdf",
+      "ano": 2013,
+      "tipo": "questionário",
+      "url": "https://ftp.ibge.gov.br/PNS/2013/Microdados/Documentacao/Questionario_PNS_2013.pdf",
+      "baixado_em": "2026-12-29T13:50:48Z",
+      "modificado_no_servidor": "2020-08-25T18:43:47Z",
+      "tamanho_bytes": 507911,
+      "tamanho_conferido_com_servidor": true,
+      "sha256": "2838a1d1488342afa74e424b40b603c2aa1bf95d35052ea494f4e027b58d5e84"
+    },
+    {
+      "arquivo": "2013/doc2963.pdf",
+      "ano": 2013,
+      "tipo": "manual de entrevista",
+      "url": "https://biblioteca.ibge.gov.br/visualizacao/instrumentos_de_coleta/doc2963.pdf",
+      "baixado_em": "2026-12-29T13:50:48Z",
+      "modificado_no_servidor": "2015-11-03T11:54:06Z",
+      "tamanho_bytes": 2710968,
+      "tamanho_conferido_com_servidor": false,
+      "sha256": "b0be1f83c5e49ee4b4af62d81ef10008c4ca3e45758d816be25dc61309745c64"
+    },
+    {
+      "arquivo": "2013/historico_atualizacao_microdados_PNS_2013_20200825.txt",
+      "ano": 2013,
+      "tipo": "histórico de atualizações",
+      "url": "https://ftp.ibge.gov.br/PNS/2013/Microdados/historico_atualizacao_microdados_PNS_2013_20200825.txt",
+      "baixado_em": "2026-12-29T13:50:48Z",
+      "modificado_no_servidor": "2020-08-25T18:46:38Z",
+      "tamanho_bytes": 4993,
+      "tamanho_conferido_com_servidor": true,
+      "sha256": "a20784582f6e96565398e6d8d9df57be171133302cb9d7e89cceba3141b38f22"
+    },
+    {
+      "arquivo": "2019/Chaves_PNS_2019.pdf",
+      "ano": 2019,
+      "tipo": "chaves dos registros",
+      "url": "https://ftp.ibge.gov.br/PNS/2019/Microdados/Documentacao/Chaves_PNS_2019.pdf",
+      "baixado_em": "2026-12-29T13:50:50Z",
+      "modificado_no_servidor": "2020-11-18T13:00:20Z",
+      "tamanho_bytes": 113841,
+      "tamanho_conferido_com_servidor": true,
+      "sha256": "abf8cf0ab09791fa7daa094fd6d1dd332476c6a192428c4e848fb7aa7edb595a"
+    },
+    {
+      "arquivo": "2019/Dicionario_e_input_20220530.zip",
+      "ano": 2019,
+      "tipo": "dicionário e arquivos de leitura",
+      "url": "https://ftp.ibge.gov.br/PNS/2019/Microdados/Documentacao/Dicionario_e_input_20220530.zip",
+      "baixado_em": "2026-12-29T13:50:50Z",
+      "modificado_no_servidor": "2022-05-30T14:27:00Z",
+      "tamanho_bytes": 172422,
+      "tamanho_conferido_com_servidor": true,
+      "sha256": "bcfed57f8835c07cac38b7343950a500759692974359e007e43217904a2f78da"
+    },
+    {
+      "arquivo": "2019/PNS_2019_20220525.zip",
+      "ano": 2019,
+      "tipo": "microdados",
+      "url": "https://ftp.ibge.gov.br/PNS/2019/Microdados/Dados/PNS_2019_20220525.zip",
+      "baixado_em": "2026-12-29T13:50:49Z",
+      "modificado_no_servidor": "2022-05-25T13:03:28Z",
+      "tamanho_bytes": 29512476,
+      "tamanho_conferido_com_servidor": true,
+      "sha256": "a789f6b0cbf6057111939fb3d1fe62ad1d5e848ba9c1f7860d7b44daa4be6057"
+    },
+    {
+      "arquivo": "2019/doc5569.pdf",
+      "ano": 2019,
+      "tipo": "questionário",
+      "url": "https://biblioteca.ibge.gov.br/visualizacao/instrumentos_de_coleta/doc5569.pdf",
+      "baixado_em": "2026-12-29T13:50:50Z",
+      "modificado_no_servidor": "2022-09-15T15:24:40Z",
+      "tamanho_bytes": 573683,
+      "tamanho_conferido_com_servidor": false,
+      "sha256": "002375abd5f97d4c3caf6367c6a27c2a48d676549d5b333875facbf7757eb636"
+    },
+    {
+      "arquivo": "2019/doc5591.pdf",
+      "ano": 2019,
+      "tipo": "manual de entrevista",
+      "url": "https://biblioteca.ibge.gov.br/visualizacao/instrumentos_de_coleta/doc5591.pdf",
+      "baixado_em": "2026-12-29T13:50:50Z",
+      "modificado_no_servidor": "2022-04-19T12:56:48Z",
+      "tamanho_bytes": 4284756,
+      "tamanho_conferido_com_servidor": false,
+      "sha256": "6d99f0d67f7dc263a2e73eaa4ed1892b38023e1c3b888cb3c64b625c30e0b46e"
+    },
+    {
+      "arquivo": "2019/historico_de_atualizacoes_20220525.txt",
+      "ano": 2019,
+      "tipo": "histórico de atualizações",
+      "url": "https://ftp.ibge.gov.br/PNS/2019/Microdados/historico_de_atualizacoes_20220525.txt",
+      "baixado_em": "2026-12-29T13:50:50Z",
+      "modificado_no_servidor": "2022-05-25T13:03:18Z",
+      "tamanho_bytes": 8052,
+      "tamanho_conferido_com_servidor": true,
+      "sha256": "a534c56cb49ed8bcf8aa8d556b173398eea1fbbf455e8bda915c06c6e5cc5b3e"
+    }
+  ]
+}

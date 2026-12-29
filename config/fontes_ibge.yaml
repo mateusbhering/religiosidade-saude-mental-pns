@@ -1,0 +1,49 @@
+# Arquivos oficiais da PNS baixados por src/baixar_ibge.py.
+#
+# Só são aceitos endereços https dos sites do IBGE. O arquivo é salvo com o
+# nome que tem no servidor, na subpasta do ano. Todo .zip também é extraído.
+# O motivo de cada escolha está em DECISOES.md.
+
+arquivos:
+  # PNS 2013: microdados na versão de 25/08/2020, dicionário de 30/09/2020
+  - ano: 2013
+    tipo: microdados
+    url: https://ftp.ibge.gov.br/PNS/2013/Microdados/Dados/PNS_2013.zip
+  - ano: 2013
+    tipo: dicionário e arquivos de leitura
+    url: https://ftp.ibge.gov.br/PNS/2013/Microdados/Documentacao/Dicionario_e_input_20200930.zip
+  - ano: 2013
+    tipo: chaves dos registros
+    url: https://ftp.ibge.gov.br/PNS/2013/Microdados/Documentacao/Chaves_PNS_2013.pdf
+  - ano: 2013
+    tipo: plano amostral
+    url: https://ftp.ibge.gov.br/PNS/2013/Microdados/Documentacao/Plano_Amostral_PNS_2013.pdf
+  - ano: 2013
+    tipo: questionário
+    url: https://ftp.ibge.gov.br/PNS/2013/Microdados/Documentacao/Questionario_PNS_2013.pdf
+  - ano: 2013
+    tipo: histórico de atualizações
+    url: https://ftp.ibge.gov.br/PNS/2013/Microdados/historico_atualizacao_microdados_PNS_2013_20200825.txt
+  - ano: 2013
+    tipo: manual de entrevista
+    url: https://biblioteca.ibge.gov.br/visualizacao/instrumentos_de_coleta/doc2963.pdf
+
+  # PNS 2019: microdados na versão de 25/05/2022, dicionário de 30/05/2022
+  - ano: 2019
+    tipo: microdados
+    url: https://ftp.ibge.gov.br/PNS/2019/Microdados/Dados/PNS_2019_20220525.zip
+  - ano: 2019
+    tipo: dicionário e arquivos de leitura
+    url: https://ftp.ibge.gov.br/PNS/2019/Microdados/Documentacao/Dicionario_e_input_20220530.zip
+  - ano: 2019
+    tipo: chaves dos registros
+    url: https://ftp.ibge.gov.br/PNS/2019/Microdados/Documentacao/Chaves_PNS_2019.pdf
+  - ano: 2019
+    tipo: histórico de atualizações
+    url: https://ftp.ibge.gov.br/PNS/2019/Microdados/historico_de_atualizacoes_20220525.txt
+  - ano: 2019
+    tipo: questionário
+    url: https://biblioteca.ibge.gov.br/visualizacao/instrumentos_de_coleta/doc5569.pdf
+  - ano: 2019
+    tipo: manual de entrevista
+    url: https://biblioteca.ibge.gov.br/visualizacao/instrumentos_de_coleta/doc5591.pdf

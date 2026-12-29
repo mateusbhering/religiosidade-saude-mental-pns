@@ -5,6 +5,9 @@
 pyspark==4.1.1
 delta-spark==4.3.1
 
+# Download dos arquivos do IBGE
+requests==2.34.2
+
 # Dados e estatística: mesmas versões do ambiente serverless 6 do Databricks.
 numpy==2.3.4
 pandas==2.3.3
