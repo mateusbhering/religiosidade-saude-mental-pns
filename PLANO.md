@@ -64,6 +64,7 @@ Regras do time:
 
 - A exposição do artigo é "sim/não". O trecho de métodos não diz quais categorias de frequência formam cada grupo.
 - O total de 18 a 24 anos em 2019 é 10,9% (IC 9,6 a 12,2).
+- Na etapa 2, inferimos pela distribuição da participação que os dois artigos chamam de participante ou frequente quem vai pelo menos duas a três vezes por mês. Os autores não confirmaram. Ver `docs/comparabilidade_religiao.md`.
 
 ## 6. Riscos a resolver na construção
 
